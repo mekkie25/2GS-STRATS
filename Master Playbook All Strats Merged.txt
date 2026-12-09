@@ -1,0 +1,4251 @@
+Master Playbook
+
+This master playbook compiles, reconciles, and cross-references every trading
+strategy, rule, level, indicator setting, risk parameter, and guideline found
+across all provided report sets and live-session transcripts.
+
+The source material represents transcripts of live trading streams rather than
+structured written manuals. As a result, instructions vary from rigorous
+mathematical and statistical models to casual remarks, discretionary commentary,
+and humorous banter. In accordance with the preparation instructions:
+
+  - No missing numbers, times, indicators, or rules have been invented.
+  - Where specific details appear in only one report or session, they are
+    explicitly designated as stated in one report only.
+  - Trade-specific examples are strictly separated from standing, permanent
+    rules.
+  - Conflicting versions between reports or mentors are fully documented,
+    detailing how many sessions support each version without arbitrarily
+    selecting one.
+  - Joking remarks, banter, and transcription errors are explicitly flagged.
+  - No code and no tables are used anywhere in this playbook.
+
+Individual Strategy Sections
+
+1. OES / OBS / 4-Hour Play Family
+
+What It Is and Other Names Used
+
+This family of setups appears under multiple interchangeable or
+transcription-garbled names across dozens of sessions: OES, OBS, OS, 4-Hour
+Play, 4-Hour Strat, 4-Hour Zones, Mechanical Three-Box Strategy, 4-Hour OES, OES
+One Entry System, OES Special, OES Continuation, EES, and "O yes."
+
+The core concept is a mechanical, rule-based continuation or reversal model
+built around 4-hour market structure, 4-hour candles that broke structure, or
+opening 5-minute candle ranges. In one session, it is described as a mechanical
+setup: "if I've got three boxes that ever get ticked, if those boxes get ticked,
+I enter stop loss is this side, TP is this size." In opening-range contexts, it
+is described as marking the first 5-minute candle after the open: "whichever
+side breaks first, you do the opposite." In other sessions, it is treated as
+a 4-hour zone break-and-retest or continuation play exclusive to the mentors'
+Project G community.
+
+Market Conditions to Use It and to Avoid It
+
+Use during trending conditions where 4-hour structure has broken cleanly, or at
+the open of the London and New York sessions when initial volume drives price
+into key zones. It is designed to capture market opens and continuations after
+manipulation.
+
+Avoid choppy, directionless sessions, bank holidays, and pre-market
+consolidation. If price breaks back inside the Asia range or fails to hold
+outside a 4-hour zone, the setup must be skipped. Multiple reports specifically
+note that US indices should be avoided during the London session.
+
+Instruments
+
+Gold (XAUUSD) is the primary instrument described across most sessions. It is
+also applied to indices, specifically NASDAQ (NAS100), US30 (Dow Jones), and the
+DAX (German 30/40).
+
+Timeframes
+
+  - 4-hour chart for higher-timeframe bias, marking OES/OBS zones, and
+    identifying the structural breakout candle.
+  - 5-minute and 15-minute charts for entry confirmation, candle closes, and
+    execution.
+  - 1-minute chart is occasionally referenced for immediate entry triggers and
+    aggressive trade management.
+
+Days and Exact Times with the Time Zone
+
+Active during the London and New York sessions. Alerts are cited as being sent
+at 6:35 a.m., and mentors state that "2 hours before the open" a trader can
+establish the 4-hour game plan. The London session is cited as starting
+around 8:30 a.m. or 9:00 a.m. South African Standard Time (SAST / UTC+2 /
+GMT+2), with New York starting around 3:00 p.m. or 3:30 p.m. SAST. However,
+exact clock times for entries and fixed time zones are not systematically
+defined.
+
+What to Mark on the Chart
+
+  - The 4-hour candle that broke structure, marking its high, low, and
+    equilibrium (EQ / 50% midpoint).
+  - 4-hour supply/demand zones (the "gold ones").
+  - The first 5-minute candle's high and low after market open.
+  - Asia session high and low, previous daily high and low, daily open (daily
+    flip), and daily pivot levels (R1, R2, S1, S2).
+  - The 200 EMA and session volume profile.
+
+The Entry Step by Step
+
+Because multiple variations exist in the text, the entry sequences depend on the
+sub-variation:
+
+  - Opening 5-Minute Candle Variation: Mark the high and low of the
+    first 5-minute candle after market open. If price breaks the high first,
+    enter short on the break. If price breaks the low first, enter long on the
+    break.
+  - 4-Hour Zone Continuation Variation: Establish 4-hour directional bias. Wait
+    for price to test the 4-hour OBS zone or break above/below the Asia range.
+    Confirm a 5-minute or 15-minute candle close outside the range or bouncing
+    off the zone. If the candle closes bullish above the level, enter long; if
+    bearish below, enter short.
+  - Mechanical Three-Box Variation: Wait for three proprietary criteria
+    ("boxes") to be checked on the 4-hour and lower timeframe alignment. Once
+    checked, execute immediately.
+
+The Stop Loss
+
+Reports provide contradictory stop-loss figures across sessions:
+
+  - Version 1: Placed directly on the opposite side of the 4-hour structural
+    zone, candle high/low, or SuperTrend line.
+  - Version 2: A fixed 50-pip stop loss, occasionally adjusted to 52 or 54 pips
+    to accommodate broker spread on gold.
+  - Version 3: Wider stops of 100 pips, 150 pips, or 200 pips depending on
+    market volatility.
+
+The Take Profit
+
+  - Standing target: 1:1 risk-to-reward ratio for quick scalp execution, or 1:2
+    risk-to-reward as the standard structural target.
+  - Zone targets: Daily R1, Daily R2, Daily S1, Daily S2, or the Average Daily
+    Range (ADR). In extended runners, mentors cite catching 100 to 200 pips.
+
+Trade Management
+
+  - Move stop loss to break even once the trade reaches 80% of the distance to
+    take profit, or upon reaching a 1:1 reward ratio.
+  - If a candle closes back inside the broken range or inside the Asia range,
+    close the trade immediately.
+  - In 1:2 or 1:3 setups, partial profits are taken at 1:1 or at structural
+    pivot levels while trailing the remainder behind market structure or moving
+    averages.
+
+When to Cancel or Exit Early
+
+Cancel the pending order or exit early if price fails to break the designated
+candle within the session window, if price re-enters and closes back inside the
+breakout range, or if volume stalls and candles begin overlapping.
+
+Position Size and Risk
+
+Prop-firm guidelines cited across sessions mandate risking no more than 1% to 2%
+per instrument. For personal accounts, mentors mention risking 0.5% to 1%, with
+aggressive scaling on small personal accounts reaching 5%.
+
+Tools and Settings
+
+  - 4-hour and 5-minute candlestick charts.
+  - Equilibrium (50% Fibonacci retracement of the reference candle/range).
+  - 200 Exponential Moving Average (EMA).
+  - Session Volume Profile and daily/weekly pivot indicators.
+  - SuperTrend indicator (factor 1.6 or 1.25 with ATR length 10).
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: First 5-minute high and low; whichever side breaks first,
+    trade the opposite; 1:1 target minimum; move stop to break even at 80% to
+    target; 50-pip standard stop on gold.
+  - This trade only: 200-pip stop; 150-pip stop; 300-pip take profit; 308-point
+    target; alert sent at 6:35 a.m.
+  - Stated data/claims: "86% hit rate"; "went two for two yesterday"; "passed
+    two funded accounts in about two weeks."
+
+Results the Mentors Quote
+
+  - "It’s got an 86% hit rate."
+  - "OES did a TP yesterday. Both of them made TP gigs."
+  - "Caught 200 pips now to start off the day."
+
+Tips
+
+  - "Wait for that OES entry."
+  - "It's an absolute monster."
+  - "If you don't know what the OES is, you're missing out."
+  - "Keep it mechanical to remove human emotion."
+
+Judgment Calls
+
+  - Deciding whether a breakout past the 5-minute candle or 4-hour zone is
+    genuine or a low-volume wick trap.
+  - Deciding whether to take a quick 1:1 profit ("50 is 50") or hold for a 1:2
+    or ADR runner.
+
+Conflicts
+
+  - Naming: Variously called OES, OBS, OS, EES, and "O yes."
+  - Directional trigger: The 5-minute opening rule says to fade the breakout (if
+    it breaks the high first, go short), whereas the 4-hour zone rule says to
+    follow the breakout with trend continuation. Across the reports, 4 sessions
+    detail the opening reversal model, while over 12 sessions describe the trend
+    continuation model.
+  - Stop losses: Stated variously as 50 pips (supported by 6 sessions),
+    structural zone placement (supported by 5 sessions), and 100 to 200 pips
+    (supported by 3 sessions).
+
+What Is Still Missing
+
+  - The precise identity of the "three mechanical boxes" that must be ticked.
+  - The full meaning of the acronym OES (or OBS/EES).
+  - Exact clock times and standard time zones for session execution.
+  - Precise invalidation criteria if both the high and low of the 5-minute
+    candle are broken in rapid succession.
+
+Appearances and Confidence Level
+
+Appeared in more than 20 sessions across all report bundles. Consistency is
+medium-low because the name is used frequently but the mechanical entry criteria
+vary between opening fades, 4-hour zone breakouts, and private Discord signals.
+Confidence level: Medium.
+
+Best Quotes
+
+  - "Your first five minute, okay, after the market has opened up... That
+    first 5 minute candle, you mark the high and the low. Whichever side breaks
+    first, you do the opposite."
+  - "It’s full of mechanical. It’s if I’ve got three boxes that ever get ticked,
+    if those boxes get ticked, I enter stop loss is this side, TP is this size."
+
+Flagged Joking Remarks
+
+The statement that "OES will change your life in 90 days" is marketing humor and
+hyperbole.
+
+2. The Cracker / Crack Attack
+
+What It Is and Other Names Used
+
+Also referred to as "the Cracker," "Cracker trade," "Cracker play," "Cracker
+bias," "Crack Attack," "Sniper Cracker," and "Cracker Extended Edition."
+
+The Cracker is an aggressive, high-speed intraday scalping strategy engineered
+primarily for US equity indices. It operates around key session reference levels
+(such as the 200 EMA, market open, and equilibrium), utilizing a strict
+time-based invalidation mechanism known as the 90-second rule.
+
+Market Conditions to Use It and to Avoid It
+
+Use during high-momentum market opens, especially the New York opening bell,
+when impulsive volume enters the market.
+
+Avoid on choppy, directionless days, days ahead of major economic releases like
+CPI or NFP, and during bank holidays. It must be skipped if price invalidates
+key reference levels prior to the market open.
+
+Instruments
+
+Explicitly built for US indices, specifically US30 (Dow Jones). While several
+sessions note that "the Cracker was actually built for US, not NAS," other
+sessions show mentors taking or monitoring it on NASDAQ (NAS100) and Gold
+(XAUUSD).
+
+Timeframes
+
+Operates on the 1-minute chart for execution, with the 5-minute chart used for
+trend alignment and reference structure.
+
+Days and Exact Times with the Time Zone
+
+Traded around market opens, particularly the New York cash open (15:30 SAST
+/ 9:30 a.m. EST). Mentors note that Fridays and Mondays historically produce a
+higher rate of losses for the Cracker and are frequently avoided.
+
+What to Mark on the Chart
+
+  - The 200 EMA on the 1-minute chart.
+  - The Asia session high and low.
+  - The Equilibrium (EQ) level.
+  - The previous 1-minute candle's bottom or upper wick.
+  - Buy and sell trigger levels established prior to the open.
+
+The Entry Step by Step
+
+Reports contain three distinct versions of the entry trigger:
+
+  - Version A (1-minute 200 EMA fade): Wait for the designated 1-minute candle
+    to close above the 200 EMA. If it closes bullish above the 200 EMA, execute
+    a sell order immediately on the close.
+  - Version B (1-minute 200 EMA continuation): If the 1-minute candle closes
+    above the 200 EMA, execute a buy order immediately.
+  - Version C (Wick breakout): If price closes underneath the previous candle's
+    bottom wick, execute a long position with a 60-pip stop.
+  - General Signal Trigger: Mentors identify pre-market levels ("buys above
+    here, sells below there"). If price breaks and closes past the trigger level
+    at the open, execute market orders in that direction.
+
+The Stop Loss
+
+  - Standing rule: A fixed 60-pip (or 60-point) stop loss.
+  - In several trade-specific sessions, mentors describe moving stops to half
+    risk or trailing to break even once price moves into immediate profit.
+
+The Take Profit
+
+  - Standing rule: A 1:1 or 1:2 risk-to-reward ratio, equating to a 60-pip
+    or 120-pip take profit.
+  - Secondary targets: Equilibrium (EQ), Asia lows, or closing fully at 20, 50,
+    or 60 pips depending on momentum.
+
+Trade Management
+
+  - The 90-Second Rule: If the trade is not in profit within 90 seconds of
+    execution, exit immediately at market. Mentors emphasize that statistics
+    prove if it does not pop into profit within 90 seconds, the trade has a high
+    probability of failing.
+  - Move stop loss to break even once price achieves 80% of target.
+  - "Cracker Extended Edition" refers to discretionary instances where mentors
+    violate the 90-second rule and hold the trade for extended targets.
+
+When to Cancel or Exit Early
+
+  - Exit immediately if 90 seconds elapse without the trade being in profit.
+  - Cancel the setup if the pre-market setup level is breached or invalidated
+    before the market officially opens.
+  - If no breakout occurs within the first 5 minutes of the open, cancel all
+    orders.
+
+Position Size and Risk
+
+Standard risk parameters apply (0.5% to 2% account equity). The trade utilizes
+fixed stop distances (60 pips), requiring lot sizes to be calculated against
+the 60-pip risk amount.
+
+Tools and Settings
+
+  - 1-minute chart.
+  - 200 EMA.
+  - Stopwatch / execution timer for the 90-second window.
+  - Proprietary Cracker alerts/levels provided via Prodigy / Project G.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: 60-pip stop loss; 120-pip take profit; 90-second exit rule;
+    cancel if no trigger within the first 5 minutes.
+  - This trade only: 20-pip scalp exit; 8-pip manual kill; 150-pip
+    runner; 400-point win.
+  - Stated data/claims: "Taken only one loss since last week"; "3 and 1 for the
+    week"; "Cracker had maybe two or three losses in a month."
+
+Results the Mentors Quote
+
+  - "Cracker don't miss."
+  - "Cracker has only taken one loss."
+  - "Nice 60 pips on Tuesday."
+
+Tips
+
+  - "Cracker is super fast. It is super fast. It is aggressive."
+  - "If you're not in profits by the end of 90 seconds, kill the trade."
+  - "When the Cracker and Bonang are going the same direction, you know it's a
+    banger trade."
+
+Judgment Calls
+
+  - Deciding whether to obey the 90-second cut rule or hold into "Extended
+    Edition" mode.
+  - Assessing whether pre-market price action has invalidated the setup levels.
+
+Conflicts
+
+  - Directional bias relative to the 200 EMA: One session explicitly states that
+    a 1-minute close above the 200 EMA triggers a sell, while another states
+    that a close above the 200 EMA triggers a buy. Supported by 2 sessions for
+    Version A and 2 sessions for Version B.
+  - Instrument suitability: Stated in one report as built strictly for US30 and
+    not NASDAQ, whereas 4 other sessions feature mentors executing or analyzing
+    the Cracker on NASDAQ and Gold.
+
+What Is Still Missing
+
+  - Complete resolution of the 200 EMA directional trigger conflict.
+  - The exact mathematical formula used to establish the pre-open buy and sell
+    barrier lines.
+  - Precise confirmation of whether the 90-second rule applies to candle close
+    or elapsed clock time.
+
+Appearances and Confidence Level
+
+Appeared across more than 18 separate sessions. The 60-pip stop, 120-pip target,
+and 90-second management rule are consistent, but the entry trigger rules
+contain direct conflicts. Confidence level: Medium.
+
+Best Quotes
+
+  - "The rule of the cracker is if you're not in profits by the end of 90
+    seconds, uh there's a very very good chance the trade is going to go against
+    you."
+  - "The cracker is always a 60... 60 pips stop with a 120 TP."
+
+Flagged Joking Remarks
+
+Mentors holding beyond 90 seconds calling themselves "DJs" and claiming the
+Cracker is "100% win rate" when statistical losses are acknowledged elsewhere.
+
+3. Grabber / Reverse Grabber / Grabber Kick Family
+
+What It Is and Other Names Used
+
+Also referred to as Grabber, A-Tier Grabber, Grabber Play, Grabber Kick, Proper
+Grabber Kick, Reverse Grabber, Reverse Grabber Kick, EQ Grabber, and "Grubber."
+
+The Grabber is an intraday liquidity-sweep and mean-reversion setup. It is
+predicated on price sweeping an established session extreme (typically the Asia
+session high or low), breaking back inside the range, tapping the Equilibrium
+(EQ / 50% retracement) level, and rejecting away from it to target the opposite
+extreme or key pivot levels.
+
+Market Conditions to Use It and to Avoid It
+
+Use during range-bound market conditions, consolidation days, or immediately
+following an aggressive liquidity sweep where price fails to sustain momentum
+outside the range.
+
+Avoid during strong, one-way trending days where price expands continuously
+without returning to equilibrium. Avoid if price breaks outside the range and
+holds without closing back inside.
+
+Instruments
+
+Most frequently executed on US30 and NASDAQ (NAS100). Mentors state that "you
+can use the Grabber on anything," with applications documented on Gold (XAUUSD),
+the DAX (German 30/40), and the US Dollar Index (DXY).
+
+Timeframes
+
+  - 4-hour and daily charts for identifying the broader range and macro
+    equilibrium.
+  - 15-minute and 5-minute charts for tracking the sweep, candle close back
+    inside the range, and EQ tap.
+  - 1-minute chart occasionally used for entries.
+
+Days and Exact Times with the Time Zone
+
+Active across London and New York sessions. Mentors note occurrences at 2:45
+a.m., 6:00 a.m., and during morning London open. No strict clock time is
+mandated.
+
+What to Mark on the Chart
+
+  - Asia session high and low.
+  - Equilibrium (EQ): 50% Fibonacci retracement of the prior daily range,
+    session range, or 4-hour reference candle.
+  - Daily pivot, Daily S1, Daily R1.
+  - Previous daily high and low.
+  - The precise candle that sweeps the extreme and closes back inside the range.
+
+The Entry Step by Step
+
+The setup follows a 3-step sequence:
+
+  - Rule 1 (The Range and Retest): Identify Asia highs and lows. Watch for price
+    to retest one of the boundaries.
+  - Rule 2 (The Sweep and Close Back Inside): Price must sweep beyond the Asia
+    high or low. A pure wick that stays outside does not qualify; the candle
+    must physically close back inside the Asia range.
+  - Rule 3 (The EQ Interaction):
+      - Standard Grabber: Following a sweep of Asia low and a close back inside,
+        price trades up to the EQ. If it holds support at the EQ, enter long.
+      - Reverse Grabber / Grabber Kick: Price sweeps Asia high (or low), closes
+        back into the range, and rallies toward the EQ above. If price rejects
+        underneath the EQ, enter short immediately on the rejection.
+      - Confirmation Entry: Wait for the first confirming candle closing away
+        from the EQ level before entering.
+
+The Stop Loss
+
+  - Standing rule: Placed above the swing high (for shorts) or below the swing
+    low (for longs) created by the sweep.
+  - Fixed pip variations: Stated as a "normal 30 pip stop on a Grabber" in
+    multiple sessions, with trade-specific examples citing 25, 50, or 60 pips.
+
+The Take Profit
+
+  - Standard target: 1:1 risk-to-reward for the first partial, running to 1:2
+    or 1:3 for the full target.
+  - Structural targets: Opposite Asia extreme (e.g., targeting Asia lows on a
+    short from EQ), Daily S1, Daily R1, or previous daily high/low.
+
+Trade Management
+
+  - Move stop loss to break even upon reaching 1:1 reward or when price
+    reaches 80% of the distance to the target.
+  - Take partial profits at structural levels (EQ or first pivot) and let a
+    runner target the opposite boundary.
+
+When to Cancel or Exit Early
+
+  - Cancel if price sweeps the level but continues to trade and close outside
+    the range rather than returning inside.
+  - Invalidate the setup if price trades through the EQ without showing any
+    rejection or confirmation candle away from the level.
+
+Position Size and Risk
+
+Standard account risk of 1% to 2% per trade, scaled according to the stop-loss
+distance (typically 30 pips on US30/NAS).
+
+Tools and Settings
+
+  - Fibonacci retracement tool set to 50% (0.5) to identify EQ.
+  - Asia range high/low indicators.
+  - Daily pivot indicator (Standard Daily Pivots).
+  - 200 EMA for directional confluence.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: 3-step sequence; candle must close back inside range; EQ
+    is 50%; normal 30-pip stop; 1:1 first target; 1:2 standard target.
+  - This trade only: 55-pip win; 1:4 runner; 25-pip stop on US30.
+  - Stated data/claims: "A-Tier grabber play"; "grabber sniped yesterday";
+    "caught a 1 to 3 R on US city."
+
+Results the Mentors Quote
+
+  - "Grabber hit TP again today."
+  - "Perfect grabber play in a nutshell. Uh trade into it, there’s your
+    confirmation."
+  - "The grabber has actually been playing us quite nicely the last few weeks."
+
+Tips
+
+  - "A sweep has to mean that it closes back in. Why? Because it needs to close
+    back in."
+  - "Grabber is still a very very good strat in ranging markets."
+  - "Don't get greedy; the Grabber is a one-to-two, not an all-time-high
+    runner."
+
+Judgment Calls
+
+  - Determining whether a rejection at the EQ is clean enough to warrant entry.
+  - Deciding whether a wick beyond the Asia high represents a valid sweep or an
+    aggressive trend breakout.
+
+Conflicts
+
+  - Directional targeting on buys: In one session, the transcript states "target
+    being Asia lows first and then your next target Asia highs," which is a
+    verbal error for a long trade. Across 8 other sessions, longs correctly
+    target EQ and Asia highs, while shorts target EQ and Asia lows.
+  - Stop-loss sizing: Stated as 30 pips in 4 sessions, while 3 other sessions
+    cite 50 or 60 pips based on volatility.
+
+What Is Still Missing
+
+  - The precise timeframe required for the confirmation candle closing away from
+    the EQ.
+  - Standardized rules for calculating EQ when multiple competing reference
+    ranges exist.
+  - Mathematical threshold for minimum and maximum permissible sweep depth
+    beyond the range boundary.
+
+Appearances and Confidence Level
+
+Appeared in over 25 separate sessions across all report collections. The 3-step
+sweep, close inside, and EQ reaction rules are described with high structural
+consistency. Confidence level: High.
+
+Best Quotes
+
+  - "Sweep of Asia low, perfect bounce on the EQ. So again, if you’ve been
+    around, you know there’s a grabber play."
+  - "And if it rejects under the EQ, that is your entry point for a short."
+
+Flagged Joking Remarks
+
+References to "the Grubber" or "Keenan will grab a play" are nicknames and
+lighthearted banter.
+
+4. Bonang’s Mathematics / Hybrid Math Strategy / CV-PRV Family
+
+What It Is and Other Names Used
+
+Also referred to as The Mathematics, The Maths, The Meds, MS, Mets, Hybrid Math
+Strategy, PRV-CV-TP, Value-to-Value, Bonang Financial Institute (BFI), Book of
+Experience, and "1 + 1 = TP."
+
+A proprietary numerical forecasting methodology developed and taught by mentor
+Bonang. The strategy treats financial markets as an exact mathematical
+calculation where price moves systematically from value to value. It operates
+around calculated daily values including Current Value (CV), Previous Value /
+Previous Close (PRV), calculated Take Profit (TP), Key Zones, and Daily Trading
+Ranges.
+
+Market Conditions to Use It and to Avoid It
+
+Use during stable, orderly market regimes where price respects calculated
+institutional value levels. It is applied to both trending and sideways markets.
+
+Avoid during volatile opening transitional periods (specifically the New York
+opening bell transactions), when running data fluctuates wildly. Avoid when the
+market is making "illegal moves" (trading outside the calculated daily trading
+range). If the mathematical TP has already been fulfilled for the day, the
+market is avoided as it enters choppy retests.
+
+Instruments
+
+US30, NASDAQ (NAS100), and Gold (XAUUSD). US Dollar Index (USD/DXY) is used for
+reference.
+
+Timeframes
+
+Operates primarily on the 1-hour (H1) timeframe for structural calculations and
+projections. The 15-minute, 5-minute, and 1-minute timeframes are used for entry
+execution and scaling.
+
+Days and Exact Times with the Time Zone
+
+Calculations are derived from session closing data, specifically the New York
+session close at 11:00 p.m. SAST (UTC+2 / GMT+2). Trading occurs across the
+subsequent London and New York sessions. Mentors prefer trading the closed
+market data rather than volatile open data.
+
+What to Mark on the Chart
+
+  - Current Value (CV): Described as where the index or instrument is currently
+    valued by institutional data; acts as a powerful price magnet.
+  - Previous Value / Previous Close (PRV): The closing value from the prior
+    session (e.g., Friday's close for Monday's trade).
+  - Daily Trading Zone / Range: Upper and lower boundary calculated for the day.
+  - Key Zone: Significant mathematical support or resistance area.
+  - Calculated Take Profit levels: Buy TP and Sell TP.
+  - Projected Change / Overall Change.
+
+The Entry Step by Step
+
+1.  Calculate the day's mathematical parameters: CV, PRV, Key Zone, Trading Zone
+    boundaries, and TP.
+2.  Establish directional bias based on whether value was added or subtracted.
+3.  Wait for price to reach the calculated area of interest:
+      - For Longs: Buy from the Key Zone, support area, or PRV at a discount.
+        Never buy from the highs. Place buy limit orders or market execution
+        upon entering the zone.
+      - For Shorts: Sell from the Key Zone, resistance area, or when CV aligns
+        with resistance. Never sell from the lows.
+4.  Scale into the position: Execute Trade 1 at the initial boundary. If price
+    draws down to the secondary zone, execute Trade 2. If it reaches the final
+    Key Zone, execute Trade 3.
+5.  Pending Orders: Mentors frequently place pending Sell Limits or Buy Limits
+    at the opposite TP projection to catch the mean reversion back to CV.
+
+The Stop Loss
+
+  - Standing method: Bonang repeatedly states that he does not use stop losses.
+    Risk is controlled through position sizing, account equity allocation, and
+    mental exits ("I close when I see that I'm overwhelmed").
+  - Platform/Broker exceptions: On prop firms requiring a hard stop loss (such
+    as Vault Funder), wide structural stops are placed outside the previous
+    close, outside the Key Zone, or set to a wide discretionary level
+    (e.g., 23482 or 46268).
+
+The Take Profit
+
+Take profit is non-negotiable and strictly fixed to the mathematical
+calculation:
+
+  - TP 1: The Current Value (CV) or Previous Value (PRV).
+  - TP 2: The calculated daily expansion level (e.g., specific quoted levels
+    like 24797.60 on NAS, 45270.47 on US30, or 3599.21 on Gold).
+  - Once price reaches the calculated TP, positions must be closed fully.
+    Mentors do not take partials on mathematical targets.
+
+Trade Management
+
+  - Positions are held through drawdown without panic, under the premise that
+    the market must fulfill its mathematical value.
+  - Scaling in (Martingale-style equity distribution): Enter small on the
+    initial position and add secondary positions at deeper mathematical levels.
+    If price moves 50% toward the trade, the combined position reaches break
+    even.
+  - If price reaches 50% of the distance to TP and stalls or rejects, mentors
+    note a historical tendency to lock in profit or move stops to break even.
+  - When TP is fulfilled, all positions are closed immediately.
+
+When to Cancel or Exit Early
+
+  - Exit immediately if the mathematical target is reached.
+  - Close manually if price breaches the Key Zone and initiates sustained
+    "illegal moves" outside the trading range.
+  - Exit if the market transitions into new transactional data that invalidates
+    the prior session's closed numbers.
+
+Position Size and Risk
+
+  - Position sizing is the primary risk management tool. Lot sizes must be
+    calculated small enough to survive deep adverse drawdown across multiple
+    scaled entries.
+  - Daily loss caps: Mentors operate with a strict 4% to 5% maximum daily loss
+    limit on prop-firm accounts.
+  - Prop firm rules: 2% maximum risk per instrument on funded live accounts.
+
+Tools and Settings
+
+  - External institutional data reports and proprietary calculation formulas
+    (kept private within mentorship).
+  - Handheld calculator / spreadsheet.
+  - Standard charting platform (TradingView / MetaTrader 5) with custom
+    horizontal price coordinates.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: 1 + 1 = TP; price moves from value to value; never buy from
+    highs, never sell from lows; no partials on TP; 5% maximum daily drawdown
+    limit; 2% max per instrument on prop accounts.
+  - This trade only: US30 TP 45270.47; NAS TP 24797.60; Gold TP 3599.21; Gold
+    target 4992; US30 TP 44932.72; 50.0 and 100.0 lot size examples; 24454.90
+    PRV; 46160.3 resistance.
+  - Stated data/claims: "September has been my best month to date";
+    "made 561,000 using strict moving averages"; "over 15 million USD on demo."
+
+Results the Mentors Quote
+
+  - "Meet Bonang who paid 8,400 and made 561,000."
+  - "TP number one smashed. We are extending this TP to TP number two."
+  - "This market cannot reverse up until reaching take profit."
+
+Tips
+
+  - "Hope has never been a strategy. Know what you're doing."
+  - "CV works like a magnet."
+  - "The safest area to buy from is the lower price. I do not sell from the low;
+    I sell from the high."
+  - "Use real data, not broker-mocked data. Price feeds may differ, but raw data
+    never lies."
+
+Judgment Calls
+
+  - Deciding whether price action outside the boundary constitutes an "illegal
+    move" that will revert or a genuine structural breakout requiring a manual
+    exit.
+  - Determining when to scale in with Trade 2 and Trade 3.
+
+Conflicts
+
+  - Stop loss usage: Bonang repeatedly asserts "I don't use stop losses," while
+    general prop-firm rules cited across the same reports mandate a hard stop
+    loss and strict risk per trade. In 2 sessions, Bonang provides specific
+    stop-loss numbers to satisfy prop-firm platform requirements.
+  - Partials vs. Full Exit: Mathematical rules mandate full exit at TP with no
+    partials, whereas standard mentor rules across other strategies advocate
+    moving to break even and taking partial profits.
+
+What Is Still Missing
+
+  - The mathematical formula used to calculate CV, PRV, and TP from market close
+    data.
+  - The precise definition and formula for "value added" and "value subtracted."
+  - Rules governing the exact spacing and capital allocation for scaled-in
+    entries.
+
+Appearances and Confidence Level
+
+Appeared in over 30 sessions across all report bundles. While the core
+philosophy (value-to-value, CV magnet, no stop loss, scaling) is repeated
+constantly, the underlying calculation formulas are deliberately withheld.
+Confidence level: Medium (high for concept, low for mechanical robot execution).
+
+Best Quotes
+
+  - "This is the mathematical method of trading. 1 + 1 is equals to TP. Market
+    analyzed in a very simple manner."
+  - "Previous close is a value. From this previous close we are going to the
+    value of the day and then to the next new value of the index from value to
+    value."
+
+Flagged Joking Remarks
+
+Statements such as "I will retire if it doesn't come back," "I lose when I
+want," and describing scaling into drawdown as "a sickness that can only be
+healed by capital" are personal humor and bravado.
+
+5. Opening Range Breakout (ORB) / Pre-ORB / Power Ranger Family
+
+What It Is and Other Names Used
+
+Also referred to as Opening Range Breakout (ORB), Pre-ORB, Pre-Market ORB,
+SuperTrend Box, Power Ranger, 15-Minute ORB, 30-Minute ORB, 5-Minute ORB, Open
+Range Play, and TikTok Box.
+
+A mechanical range-breakout system designed to capture the opening expansion of
+equity indices. A box is drawn around the consolidation range immediately
+preceding the session open (typically 15 to 30 minutes prior to the bell). When
+price breaks out of the box, trades are executed in the breakout direction with
+a stop loss placed at the opposing boundary or trailed via the SuperTrend
+indicator.
+
+Market Conditions to Use It and to Avoid It
+
+Use on high-volume days when an explosive opening expansion is expected,
+particularly following economic data releases or during earnings volume.
+
+Avoid on high-impact news days where wild whipsaws occur ("High impact news, you
+sit on your hands"). Avoid choppy, low-volume environments and bank holidays. It
+must be avoided when price remains trapped inside the opening box.
+
+Instruments
+
+Optimized and tested extensively on NASDAQ (NAS100). Also applied to US30, the
+DAX, Gold, and SPY. Mentors explicitly note in one report that the
+SuperTrend 1.6 pre-market ORB was backtested and optimized strictly on NASDAQ,
+not US30.
+
+Timeframes
+
+  - Range construction: 30-minute pre-market range, or the first 15 minutes of
+    the cash session.
+  - Execution chart: 5-minute or 2-minute chart for confirming breakouts and
+    retests. 15-minute chart used for higher-level management.
+
+Days and Exact Times with the Time Zone
+
+Operates around the New York cash open (15:30 SAST / 9:30 a.m. EST) and London
+cash open (9:00 a.m. SAST / 8:00 a.m. London). The pre-ORB range is drawn during
+the half-hour immediately preceding the market open.
+
+What to Mark on the Chart
+
+  - A rectangle box enclosing the high and low of the 30-minute pre-market range
+    (or first 15-minute range).
+  - SuperTrend indicator set to factor 1.6.
+  - Average Daily Range (ADR) and session VWAP.
+
+The Entry Step by Step
+
+  - Pre-Market SuperTrend ORB Variation:
+    1.  Draw a box around the 30-minute range prior to the market open.
+    2.  Wait for a candle to close outside the box.
+    3.  If a candle closes above the box, execute a buy order. If a candle
+        closes below, execute a sell order.
+    4.  Place the stop loss on the SuperTrend line (factor 1.6).
+    5.  If the breakout candle closes back inside the box, kill the trade
+        immediately.
+    6.  The Two-Bullet Rule: If Trade 1 is stopped or killed, wait for a
+        breakout to the opposite side of the box and execute Trade 2. Maximum
+        two trades per session.
+  - Power Ranger Variation:
+    1.  Mark the high and low of the first 15 minutes of the cash open.
+    2.  On the 5-minute chart, wait for a candle to break out and close outside
+        the range.
+    3.  Wait for the subsequent 5-minute candle to retest the broken range
+        boundary and close in the breakout direction.
+    4.  Place a buy stop order above the retest candle high (for longs) or sell
+        stop below (for shorts).
+
+The Stop Loss
+
+  - Pre-Market ORB: Stop loss is placed directly on the SuperTrend (factor 1.6)
+    line and trailed dynamically. Alternatively, placed just outside the
+    opposite boundary of the pre-market box.
+  - Power Ranger: Placed below the retest candle structure or beneath the
+    opposite side of the 15-minute range.
+  - Trade-specific stops cited: 60, 70, 94, and 150 points on NASDAQ.
+
+The Take Profit
+
+  - Pre-Market ORB: Target is left open. The trade is trailed behind the
+    SuperTrend line until stopped out, allowing winners to run
+    for 3R, 5R, 7R, 8R, or 9R.
+  - Power Ranger: Standard structural target of 1:3 reward-to-risk.
+  - Discretionary targets: 2R provisional target, the Average Daily Range
+    boundary, or specific points (e.g., 308 points).
+
+Trade Management
+
+  - Pre-Market ORB: Trail the stop loss behind the SuperTrend line on every
+    candle close.
+  - Invalidation cut: If any candle closes back inside the box after entry, exit
+    the trade immediately at market.
+  - Two-bullet maximum: If the first trade is stopped out or killed, only take
+    one more trade if the opposite side of the box breaks. If the second trade
+    fails, stop trading for the day.
+
+When to Cancel or Exit Early
+
+  - Exit immediately if a candle closes back inside the opening box.
+  - Cancel the setup if the opening range is excessively large (greater than 100
+    pips) or if price chops sideways within the range without breaking out.
+
+Position Size and Risk
+
+Standard risk of 1% per trade. If allocating across two bullets, risk 0.5% to 1%
+per bullet. On small personal accounts, mentors mention 5% risk.
+
+Tools and Settings
+
+  - SuperTrend indicator set to factor 1.6 (with ATR length 10 or default).
+  - Pre-market rectangle drawing tool (30-minute window).
+  - 5-minute and 15-minute candlestick charts.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: 30-minute pre-market range; first 15-minute cash range;
+    SuperTrend factor 1.6; maximum 2 bullets per session; kill trade if candle
+    closes inside box; Power Ranger 1:3 target.
+  - This trade only: 70-point stop; 60-point stop; 94-point stop; 150-point
+    stop; 308-point target.
+  - Stated data/claims: "Win rate about 48% with winners running 7, 8, 9R";
+    "Power Ranger has a 55% hit rate and 1:3 RR for the whole of 2024"; "average
+    loss $100, average win $188."
+
+Results the Mentors Quote
+
+  - "Power Ranger has a 55% hit rate... I can afford to lose 70% of the time and
+    still be profitable on the strat."
+  - "Last week there was one trade that did 5R. The previous week there was a
+    trade that did 9R."
+  - "Opening range trade paid three for three this week."
+
+Tips
+
+  - "You got to let the trade run. Your winners you let them run and your losers
+    you cut short."
+  - "The fake out before the breakout. Breakout trades usually don't pause."
+  - "High impact news, you sit on your hands."
+
+Judgment Calls
+
+  - Deciding whether a pre-market range is too wide or too narrow to trade.
+  - Differentiating between a brief wick probe and a decisive candle close
+    outside the range.
+
+Conflicts
+
+  - Range duration: Different sessions specify a 30-minute pre-market range
+    (supported by 6 sessions), a 15-minute open range (supported by 5 sessions),
+    or a 5-minute range (supported by 2 sessions).
+  - Retest requirement: The SuperTrend Pre-ORB executes immediately on breakout
+    without waiting for a retest, whereas the Power Ranger mandates waiting for
+    a 5-minute retest and close.
+
+What Is Still Missing
+
+  - Exact server open time and time zone for drawing the pre-market box.
+  - Standardized rule for determining whether the opening range is too wide to
+    offer a favorable risk-to-reward ratio.
+  - Precise SuperTrend ATR length setting to accompany factor 1.6 across all
+    platforms.
+
+Appearances and Confidence Level
+
+Appeared in over 20 sessions across all report bundles. The core mechanical
+framework (box breakout, SuperTrend 1.6 trail, cancel on close inside, 2
+bullets) is among the most complete and precise in the entire transcript
+archive. Confidence level: High.
+
+Best Quotes
+
+  - "It’s not the orb, brother. It’s the pre-orb... We’re going to take this 30
+    minute range before market opens... Use your super trend right on 1.6."
+  - "When you execute and a candle closes back inside of the range, you kill the
+    trade right there."
+
+Flagged Joking Remarks
+
+Mentors joking about "30-second ORB," "1-second ORB," and "selling a course in
+Miami" are playful banter.
+
+6. Average Daily Range (ADR) & Standard Deviation Scaling Model
+
+What It Is and Other Names Used
+
+Also referred to as Average Daily Range, ADR, ADR Strat, Average Wicks and Daily
+Range, AVGLW Indicator, Two Standard Deviations Play, and 75% ADR Model.
+
+A statistical swing and day-trading methodology that utilizes the 20-day
+historical average daily range and average upper/lower wicks to establish
+mathematical stop losses, profit targets, and scale-in zones. It treats the
+market like an investment portfolio, dollar-cost averaging into positions near
+average wick extremes.
+
+Market Conditions to Use It and to Avoid It
+
+Use on directional days where a clear daily bias is established, allowing
+traders to enter on pullbacks to key levels (point of control or daily flip) and
+target daily expansion.
+
+Avoid when price is already extended at or beyond the full Average Daily Range.
+Avoid on choppy, compressed inside days or ahead of massive economic news
+releases like CPI unless scaling with reduced risk.
+
+Instruments
+
+Gold (XAUUSD), US30, and NASDAQ (NAS100).
+
+Timeframes
+
+Daily chart for calculating the 20-day ADR, average wicks, and daily
+flip. 1-hour, 15-minute, and 5-minute charts for identifying entry confluences
+and scaling.
+
+Days and Exact Times with the Time Zone
+
+Calculated daily from the daily open candle. No strict entry clock time is
+mandated, though trades are typically initiated during London and New York
+sessions.
+
+What to Mark on the Chart
+
+  - Average Daily Range (ADR) projected from the daily open to the upside and
+    downside.
+  - Average Lower Wick and Average Upper Wick lengths (derived from the 20-day
+    lookback).
+  - Daily Flip (daily candle open price).
+  - First and Second Standard Deviations (Two Standard Deviations = Double ADR).
+  - Session Point of Control (POC) and Equilibrium (EQ).
+
+The Entry Step by Step
+
+1.  Determine daily bias (bullish or bearish).
+2.  Measure the 20-day ADR and average wicks using the ADR indicator.
+3.  If bullish: Wait for price to pull back from the open into the average
+    bottom wick zone, point of control, or daily flip.
+4.  Scaling in (Three Positions):
+      - Position 1: Enter near the point of control or average wick entry zone.
+      - Position 2: Enter if price pulls back further (e.g., in 50-point
+        increments or at the next structural level).
+      - Position 3: Enter at the deepest projected wick level.
+      - All three positions use the exact same lot size. The effective entry
+        price is calculated as the average price of all filled entries.
+
+The Stop Loss
+
+  - Standing mathematical rule: Stop Loss = Average Daily Range × 1.25 (or
+    Average Bottom Wick × 1.5).
+  - The stop loss is fixed and measured from the first entry, placed safely
+    outside the full daily range.
+  - Quoted stop examples: 310 points, 393 points, 233 points on US30; 21.71
+    or 25 points on Gold.
+
+The Take Profit
+
+  - Standing mathematical rule: Take Profit = 75% of the Average Daily Range.
+  - Extended trend-day target: If price holds the first ADR / first standard
+    deviation, target the Second Standard Deviation (Double ADR).
+  - Structural targets: Daily R1, Daily R2, Daily S1, Daily S2, or previous
+    daily extremes.
+
+Trade Management
+
+  - Calculate risk so that if all three scaled positions are filled, total risk
+    does not exceed the predefined account risk limit.
+  - Move stop loss to break even on all positions once the average price moves
+    into profit and reaches the daily flip or 80% to target.
+  - Take partial profits upon reaching the 75% ADR target; trail remaining
+    runners if standard deviation extension is expected.
+
+When to Cancel or Exit Early
+
+  - Cancel the setup if the daily candle closes against the established daily
+    bias.
+  - Exit early if price breaches the opposite ADR boundary or if key structural
+    levels (POC/daily flip) fail to hold.
+
+Position Size and Risk
+
+  - Total risk across all scaled positions should not exceed 1% to 2% of account
+    equity (or max 5% daily drawdown limit).
+  - Lot Size Calculation Formula: Total Dollar Risk ÷ Stop Loss in Points =
+    Total Lots. Total Lots ÷ 3 = Lot Size per Position.
+  - Adjust for broker contract specifications (e.g., 1:1, 1:10, or 1:100
+    contract size multipliers).
+
+Tools and Settings
+
+  - Custom Average Daily Range indicator (lookback period set to 20 trading
+    days).
+  - Standard Deviation bands.
+  - Session Volume Profile (POC).
+  - Daily Pivot indicator.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: Stop Loss = ADR × 1.25; Take Profit = 75% of ADR; 20-day
+    lookback; Three-position scale-in; Equal lot sizes on all entries; Two
+    Standard Deviations = 2× ADR.
+  - This trade only: ADR 292 points; ADR 315 points; 225-point target; 310-point
+    stop; $1,000 risk; 4.29 total lots (1.43 lots per position); Gold ADR $60
+    (or 20.7 points); Gold average wick 14.54 points.
+
+Results the Mentors Quote
+
+  - "In 3 months I did almost 5,000% with it."
+  - "Those average daily ranges proving to be well respected."
+  - "75% of ADR is the low hanging fruit."
+
+Tips
+
+  - "Stop loss is not risk management. Position sizing is risk management."
+  - "Big range days equal small range days. After a massive day, expect smaller
+    range."
+  - "Think like investors. We're scaling in our position; we're not trying to be
+    snipers here."
+
+Judgment Calls
+
+  - Deciding whether a day has the momentum to expand into two standard
+    deviations.
+  - Determining whether to enter all three positions or take a single entry if
+    price fails to pull back deeply.
+
+Conflicts
+
+  - Stop multiplier: One session cites Stop Loss = Average Bottom Wick × 1.5,
+    while 8 sessions explicitly establish Stop Loss = ADR × 1.25.
+  - Target sizing: Discretionary targets range from 1:2 R:R to full 100% ADR,
+    though 75% ADR is the primary standing rule.
+
+What Is Still Missing
+
+  - Exact candle-close confirmation rule for executing each scaled entry.
+  - Precise standard deviation calculation formula (standard statistical
+    dispersion vs. simple ADR multiples).
+  - Automated handling rules when only 1 of the 3 scaled orders is filled before
+    price runs to target.
+
+Appearances and Confidence Level
+
+Appeared in over 20 sessions across all report collections. The mathematical
+formulas (ADR × 1.25 stop, 75% ADR target, 3-position equal-lot scaling) are
+exceptionally consistent and fully detailed. Confidence level: High.
+
+Best Quotes
+
+  - "Stop loss is your average daily range times 1.25... TP is 75% of ADR."
+  - "Your lot size is going to be based upon how much you want to risk... you
+    calculate risk with the idea that all three trades get filled."
+
+Flagged Joking Remarks
+
+Mentors joking about "moving stops like a pansy" or turning small accounts into
+millions overnight are humor.
+
+7. 513 Strategy / Method
+
+What It Is and Other Names Used
+
+Also referred to as the 513, the 513 Method, 513 Strategy, 513 Entry, 513
+Script, 513 Flowchart, Project 5130, 513A, and "Five Lines, One Direction,
+Maximum Three Positions."
+
+A structured, rule-based scaling strategy built around five key daily price
+levels. It combines higher-timeframe daily bias with session levels (Asia
+highs/lows, daily flip, point of control) to take trades in one direction with a
+maximum of three scaled entries, targeting average daily range expansions.
+
+Market Conditions to Use It and to Avoid It
+
+Use during trending or clear directional market regimes where daily bias is
+aligned. It is designed to capture moves when price tests Asia session
+boundaries or the daily flip.
+
+Avoid during directionless, choppy, inside days where both Asia high and Asia
+low have been taken and price returns to the middle. Avoid if price action is
+trapped in low-volume consolidation.
+
+Instruments
+
+Gold (XAUUSD), US30, NASDAQ (NAS100), and the DAX (German 30/40).
+
+Timeframes
+
+Daily chart for establishing bias and identifying the 5 key
+lines. 1-hour, 15-minute, and 5-minute charts for monitoring entry zones and
+trade execution.
+
+Days and Exact Times with the Time Zone
+
+Traded across London and New York sessions, Monday through Friday. No specific
+entry clock time is mandated.
+
+What to Mark on the Chart
+
+  - The "Five Lines": The five key reference levels (Daily Flip, Point of
+    Control, Asia High, Asia Low, and Average Daily Range boundaries).
+  - Equilibrium (EQ / 50% of range).
+  - Previous daily high and previous daily low.
+  - 200 EMA.
+
+The Entry Step by Step
+
+1.  Establish daily bias: Determine whether the daily candle structure is
+    bullish or bearish.
+2.  Mark the 5 key levels on the chart.
+3.  If Bearish: Wait for price to trade higher first into Asia highs or the
+    Point of Control. Execute sell entries on rejection or on a candle close
+    back below the level.
+4.  If Bullish: Wait for price to trade lower first into Asia lows or the Point
+    of Control. Execute buy entries on rejection or on a candle close back above
+    the level.
+5.  Scaling rule: Enter Position 1 at the initial level. If price pulls back
+    further into the zone, add Position 2 and Position 3. Maintain identical lot
+    sizes across all three entries. Maximum three positions allowed.
+
+The Stop Loss
+
+  - Standing rule: Placed outside the Average Daily Range boundary, measured
+    from the first entry position.
+  - Trade-specific examples cited: Fixed 50-pip stop on Gold; 60-point stop on
+    US30; 100-pip stop on Gold; 310 points based on ADR × 1.25.
+
+The Take Profit
+
+  - Standing rule: 75% of the Average Daily Range.
+  - Structural targets: Opposite Asia extreme (e.g., target Asia lows from Asia
+    high entry), Point of Control, or specific point targets (e.g., 200 or 225
+    points).
+
+Trade Management
+
+  - Move stop loss to break even once the position reaches 80% of the distance
+    to the target or reaches a 1:1 reward ratio.
+  - If short and price holds above the previous daily high or daily flip, close
+    the trade immediately at break even or slight loss.
+  - If price fails to hold below the PC or daily flip, manage or cut the
+    position.
+
+When to Cancel or Exit Early
+
+  - Exit early if price breaches the key level and holds on the opposite side.
+  - Cancel the setup if both Asia highs and lows are taken and price chops
+    inside the middle of the range.
+  - Cancel if volume fails to materialize upon testing the level.
+
+Position Size and Risk
+
+  - Calculated assuming all three positions get filled.
+  - Maximum risk of 2% per instrument, strictly respecting a 5% maximum daily
+    account loss.
+  - Daily trade frequency: "Rule of the day is two trades."
+
+Tools and Settings
+
+  - 513 Script / Indicator (proprietary TradingView code).
+  - Average Daily Range indicator (20-day lookback setting).
+  - Session Volume Profile (Point of Control).
+  - 200 EMA.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: 5 lines, 1 direction, maximum 3 positions; 75% ADR target;
+    break even at 80% to target; 2 trades per day limit; 2% risk limit; 20-day
+    lookback setting on 513 indicator.
+  - This trade only: 50-pip stop; 100-pip stop; 60-point stop; 225-point
+    target; 200-point target; 310-point stop.
+  - Stated data/claims: "82% of people in Project 5130 became funded";
+    "took 1,000 rand to almost 100,000 rand."
+
+Results the Mentors Quote
+
+  - "The 513 entry would have been there... And there your target 225."
+  - "513 on DAX worked beautifully."
+  - "US30 was absolute fire."
+
+Tips
+
+  - "Five lines, one direction, maximum three positions."
+  - "You want that daily flip area and then you want price to actually trade
+    higher first."
+  - "Stop loss is not risk management. Position sizing is risk management."
+
+Judgment Calls
+
+  - Interpreting whether price has "failed to hold" above/below the level.
+  - Deciding whether market volume is sufficient to trigger the scale-in
+    entries.
+
+Conflicts
+
+  - Stop-loss sizing varies across sessions: 50 pips (supported by 3
+    sessions), 100 pips (supported by 2 sessions), and ADR-based 310 points
+    (supported by 4 sessions).
+  - Breakeven trigger: Stated as 80% to target in 4 sessions, and after
+    reaching 1:1 in 2 sessions.
+
+What Is Still Missing
+
+  - The exact mathematical formula used by the proprietary 513 script to
+    calculate the five lines.
+  - Precise candle-close timeframe required to confirm entry at the levels.
+  - Specific rules governing order type (limit orders vs. market execution).
+
+Appearances and Confidence Level
+
+Appeared in over 20 sessions across all report bundles. While the conceptual
+framework (5 lines, 1 direction, max 3 positions, 75% ADR) is consistent, the
+exact indicator source code and trigger rules are proprietary. Confidence level:
+Medium.
+
+Best Quotes
+
+  - "513, five lines, one direction, maximum three positions."
+  - "Target 75% of your average daily range."
+
+Flagged Joking Remarks
+
+Mentors joking that the 513 was named after an arbitrary area code or that it
+"can turn 100 rand into millions" are banter.
+
+8. 200 EMA Rule & Moving Average Strategies
+
+What It Is and Other Names Used
+
+Also referred to as the 200 EMA Rule, 200 EMA Filter, Daily Flip Filter, 200 EMA
++ 9/25 Crossover Trend Strategy, and Strict Moving Averages (Genesis Wave).
+
+The 200 EMA is utilized as the primary directional bias filter across all
+trading activities. The universal rule is: while price trades above the 200 EMA,
+look strictly for buys; while price trades below the 200 EMA, look strictly for
+sells. In one specific session, it is expanded into a complete trend-following
+system using a 9 and 25 moving average crossover.
+
+Market Conditions to Use It and to Avoid It
+
+Use in trending, directional markets to align trades with institutional order
+flow.
+
+Avoid when price is chopping back and forth directly across the moving average,
+or when price is trapped in the narrow corridor between the 200 EMA and the
+Daily Flip.
+
+Instruments
+
+Universal across all instruments: Gold (XAUUSD), US30, NASDAQ, DAX, US Dollar
+Index, and currency pairs. Mentors state that "the 200 EMA on gold is an
+absolute monster."
+
+Timeframes
+
+Applied across all timeframes. Mentors state they personally favor the 5-minute
+chart for intraday stream execution, while referencing
+the 15-minute, 1-hour, 4-hour, and Daily 200 EMA for macro trend context.
+
+Days and Exact Times with the Time Zone
+
+Active across all trading days and sessions. No specific clock times apply.
+
+What to Mark on the Chart
+
+  - 200 Exponential Moving Average (EMA). In one report, the exact TradingView
+    configuration is specified: Length 200, Source (Open + High + Low + Close)
+    / 4 [OHLC4], Offset 0, Type EMA.
+  - For the Crossover Variation: Add the 9-period moving average and
+    the 25-period moving average.
+
+The Entry Step by Step
+
+  - Standalone Filter Application:
+    1.  Plot the 200 EMA on the chart.
+    2.  If price is above the 200 EMA, filter for long setups only. Do not take
+        short trades.
+    3.  If price is below the 200 EMA, filter for short setups only. Do not take
+        long trades.
+    4.  Wait for price to pull back, test, and reject the 200 EMA, entering in
+        the trend direction upon a confirming candle close.
+  - 9/25 Crossover System Variation:
+    1.  Price must be trading above the 200 EMA (for longs).
+    2.  Wait for the 9 moving average to cross bullishly above the 25 moving
+        average.
+    3.  Execute long upon the crossover. (The 25 MA can be used as a secondary
+        retest entry).
+
+The Stop Loss
+
+  - Standalone Filter: Placed beyond the 200 EMA, below swing structure, or
+    trailed using the SuperTrend indicator (factor 1.6).
+  - 9/25 Crossover: Placed below the local market structure low.
+
+The Take Profit
+
+  - Standalone Filter: Structural targets (Asia extremes, Daily Pivots, ADR).
+  - 9/25 Crossover: Minimum target of 2R (1:2 reward-to-risk ratio).
+
+Trade Management
+
+  - Standalone Filter: If price crosses and closes on the opposite side of
+    the 200 EMA against the trade, exit immediately or manage aggressively.
+  - 9/25 Crossover: Move stop loss to break even once the trade achieves 1R of
+    profit. Trail stops dynamically along the 9 moving average until closed.
+
+When to Cancel or Exit Early
+
+Exit or cancel if price closes on the opposite side of the 200 EMA, invalidating
+the directional premise.
+
+Position Size and Risk
+
+Standard account risk parameters (1% to 2% per trade).
+
+Tools and Settings
+
+  - 200 EMA (Source: Close or OHLC/4).
+  - 9 MA and 25 MA (for crossover variation).
+  - SuperTrend line (factor 1.6).
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: 200 EMA period; Above = buys only, Below = sells only; 9/25
+    crossover period; 2R minimum target on crossover; Break even at 1R on
+    crossover; Trail on the 9 MA.
+  - Stated data/claims: "Will filter out 50% of your losing trades"; "Bonang
+    made 561,000 using strict moving averages."
+
+Results the Mentors Quote
+
+  - "Above the 200 EMA, we buy, below, we sell."
+  - "The 200 EMA on its own is a monster."
+  - "Go check some of your losses, and I can almost guarantee you a lot of your
+    losses came from you selling above the 200 and buying below the 200."
+
+Tips
+
+  - "Keep it simple. That is one simple filter."
+  - "Even if you miss some of the sells, you are not going to get yourself into
+    trouble."
+  - "Do not trade both sides of the coin."
+
+Judgment Calls
+
+  - Deciding whether a test of the 200 EMA constitutes a clean rejection or an
+    impending breakout.
+  - Resolving conflicts when higher-timeframe 200 EMA conflicts with
+    lower-timeframe 200 EMA.
+
+Conflicts
+
+  - Strict filter vs. counter-trend trades: While the standing rule says never
+    buy below or sell above the 200 EMA, mentors in several sessions execute
+    counter-trend scalps back toward the 200 EMA, labeling them "aggressive
+    plays."
+  - Calculation Source: One session specifies source as OHLC4, while others
+    utilize standard Close. Supported by 1 session for OHLC4, and standard
+    default in others.
+
+What Is Still Missing
+
+  - Hierarchy rules when lower-timeframe 200 EMA (5-minute) opposes
+    higher-timeframe 200 EMA (1-hour/daily).
+  - Exact candle-close confirmation requirements for moving average crossover
+    triggers.
+
+Appearances and Confidence Level
+
+Appeared in nearly every trading session across all report collections. The
+directional filter rule is completely uniform and unambiguous. Confidence level:
+High as a filter; Medium as a standalone entry system.
+
+Best Quotes
+
+  - "When you are below the 200, purely looking for sells, above the 200, purely
+    looking for buyers. Keep it simple."
+  - "If there’s only one thing you take away from these streams for the rest of
+    your life, it’s using the 200 EMA as your directional indicator."
+
+Flagged Joking Remarks
+
+Mentors joking that selling above the 200 EMA is a "U problem" and "a buy
+straight into poverty" are humorous expressions.
+
+9. Asia Range / Asia High-Low Play Family
+
+What It Is and Other Names Used
+
+Also referred to as Asia Range, Asia Highs, Asia Lows, Asia High Play, Asia Low
+Play, Asia Range Breakout, Asia Fakeout/Continuation, and Outside-Inside-Outside
+(OI OI Strat).
+
+A session-based breakout and mean-reversion methodology built around the high
+and low established during the Asian trading session. The strategy capitalizes
+on the liquidity accumulated at the Asian boundaries, trading either the
+breakout continuation into London/New York or the fakeout sweep back inside the
+range.
+
+Market Conditions to Use It and to Avoid It
+
+Use during the London open and early New York session when institutional volume
+expands beyond the overnight Asian consolidation.
+
+Avoid during the middle of the Asian session itself, when markets are compressed
+in low volume. Avoid trading inside the middle of the Asia range ("nothing in
+between here is for me"). Avoid if both Asia high and Asia low have been swept
+and price has returned to chop in the center.
+
+Instruments
+
+Gold (XAUUSD), US30, NASDAQ, DAX, GBPUSD, and EURUSD.
+
+Timeframes
+
+  - Range definition: Asian trading hours.
+  - Execution charts: 15-minute, 5-minute, and 1-minute.
+
+Days and Exact Times with the Time Zone
+
+Asia range operating hours contain minor discrepancies across transcripts:
+
+  - Version 1: 1:00 a.m. to 6:00 a.m. SAST (UTC+2 / GMT+2).
+  - Version 2: Midnight to 5:00 a.m. due to daylight savings shifts.
+  - Version 3: Range is marked as finalized at 6:00 a.m. London session
+    execution begins between 8:30 a.m. and 9:00 a.m. SAST.
+
+What to Mark on the Chart
+
+  - Asia High and Asia Low (highest wick and lowest wick between session hours).
+  - Equilibrium (EQ / 50% midpoint of the Asia range).
+  - Previous daily high and previous daily low.
+  - Daily Flip and Daily Pivots.
+
+The Entry Step by Step
+
+  - Breakout Continuation Variation:
+    1.  Identify Asia high and low.
+    2.  Wait for a candle to close outside the range with volume.
+    3.  If a candle closes above Asia high, enter long (or wait for a retest of
+        Asia high that holds as support).
+    4.  If a candle closes below Asia low, enter short (or wait for a retest of
+        Asia low that holds as resistance).
+  - Fakeout / Sweep Mean-Reversion Variation:
+    1.  Price breaks beyond Asia high or low, sweeps liquidity, and fails to
+        sustain momentum.
+    2.  Wait for a candle to close back inside the Asia range.
+    3.  Enter in the opposite direction of the sweep, targeting the Equilibrium
+        (EQ) and the opposite Asia extreme.
+  - Outside-Inside-Outside (OI OI) Variation:
+    1.  Candle closes outside the Asia range.
+    2.  Subsequent candle closes back inside the Asia range.
+    3.  Third candle closes back outside the Asia range.
+    4.  Execute immediately in the direction of the final outside close.
+
+The Stop Loss
+
+  - Placed outside the breakout/sweep structure.
+  - Trade-specific numbers cited: 30 pips for index scalps; 50 pips on Gold; 100
+    pips on Gold wide-range setups.
+
+The Take Profit
+
+  - Breakout continuation: Daily R1, Daily R2, previous daily highs, or 75% ADR.
+  - Fakeout / mean reversion: Equilibrium (EQ), opposite Asia extreme (Asia
+    low/high), or Daily Pivot.
+
+Trade Management
+
+  - Move stop loss to break even once price reaches the EQ or achieves 80% of
+    the target distance.
+  - If a breakout trade closes back inside the Asia range, close the position
+    immediately.
+
+When to Cancel or Exit Early
+
+  - Exit immediately if price breaks back inside the Asia range after a breakout
+    entry.
+  - Cancel the setup if volume dries up and candles begin overlapping inside the
+    boundaries.
+
+Position Size and Risk
+
+Standard risk rules: 1% to 2% per trade, respecting daily drawdown limits.
+
+Tools and Settings
+
+  - Asia session high/low indicator box (1:00 to 6:00 SAST).
+  - Equilibrium tool (50% Fibonacci).
+  - Session Volume Profile.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: Asia range marked between 1:00 and 6:00 SAST; Break and
+    close outside for continuation; Close inside for invalidation; EQ is 50%;
+    Move to break even at 80% to target.
+  - This trade only: 50-pip stop; 100-pip stop; 30-pip stop; 72-pip win; 200-pip
+    run.
+
+Results the Mentors Quote
+
+  - "Asia range play for the W."
+  - "Asia range on its own can pay you for the rest of your life if you have
+    discipline."
+  - "We were still able to catch 200 pips now to start off the day."
+
+Tips
+
+  - "Asia highs and previous daily high. Those are the two things you need to
+    focus on."
+  - "If we trade back in break into the Asia range, it invalidates the trade."
+  - "What do you do with something that’s inside of the Asia range in the
+    middle? Nothing."
+
+Judgment Calls
+
+  - Deciding whether a wick beyond Asia high represents a genuine breakout with
+    volume or an institutional manipulation sweep.
+  - Differentiating between a normal retest and a failed breakout.
+
+Conflicts
+
+  - Session hours: Stated as 1:00 to 6:00 in 12 sessions, midnight to 5:00 in 2
+    sessions, and ending at 6:00 a.m. in 3 sessions.
+  - Execution style: Continuation breakout (supported by 14 sessions) versus
+    mean-reversion fade (supported by 10 sessions).
+
+What Is Still Missing
+
+  - Exact time-zone alignment during daylight saving transitions between London,
+    New York, and South Africa.
+  - Minimum volume delta threshold required to validate a breakout.
+
+Appearances and Confidence Level
+
+Appeared in over 35 sessions across all report bundles. Core reference levels
+are universally tracked. Confidence level: High for levels; Medium for execution
+triggers.
+
+Best Quotes
+
+  - "First the fake out above Asia range closure back into the Asia range and
+    then the next closure back above Asia range is where I will execute."
+  - "If we stay under Asia lows, we’re just going to see that drive to the
+    downside."
+
+Flagged Joking Remarks
+
+Comments that "Asia session is where dreams come to die" or "Asian specialist
+range" are lighthearted banter.
+
+10. Daily Flip, Daily Bias, & Range Continuation / Fill
+
+What It Is and Other Names Used
+
+Also referred to as Daily Flip, Daily Flip Level, Daily Open Level, Daily Bias
+Rule, Daily Trends (Two Green Days Equals a Red Day), and Range Fill.
+
+A structural price-action methodology centered on the Daily Open price (the
+"Daily Flip"). The Daily Flip acts as a major intraday support and resistance
+line that divides bullish and bearish market regimes. Combined with daily
+candlestick anatomy and range-fill theory, price is expected to traverse from
+range extreme to range extreme.
+
+Market Conditions to Use It and to Avoid It
+
+Use on trending and clear directional days where price opens and trades cleanly
+away from the daily open.
+
+Avoid when price chops back and forth across the daily open level, generating
+overlapping doji candles with zero volume follow-through.
+
+Instruments
+
+Universal across Gold, US30, NASDAQ, DAX, and currency pairs.
+
+Timeframes
+
+Daily chart for marking the Daily Flip (daily candle open/body). 5-minute
+and 15-minute charts for monitoring reactions and execution.
+
+Days and Exact Times with the Time Zone
+
+Established at the opening of each new daily trading candle (typically 00:00
+server time / midnight). Operates across all subsequent sessions.
+
+What to Mark on the Chart
+
+  - Daily Flip: The horizontal line marking the exact opening price of the
+    current daily candle.
+  - Previous daily high and previous daily low.
+  - Daily range boundaries.
+
+The Entry Step by Step
+
+1.  Mark the Daily Flip at the daily open.
+2.  Establish daily bias from higher-timeframe structure.
+3.  If Bullish: Price trades above the Daily Flip. Wait for a pullback to test
+    the Daily Flip. If it holds as support, enter long targeting previous daily
+    high or Asia high.
+4.  If Bearish: Price trades below the Daily Flip. Wait for a pullback to test
+    the Daily Flip. If it holds as resistance, enter short targeting previous
+    daily low or Asia low.
+5.  Invalidation Flip: If price trades cleanly through the Daily Flip and holds
+    on the opposite side, the intraday bias flips, and traders target the
+    opposite spectrum of the chart.
+6.  Range Fill: If price re-enters a previously established range, execute in
+    the direction of the re-entry targeting the complete fill of the range to
+    the opposite boundary.
+
+The Stop Loss
+
+Placed beyond the Daily Flip level or behind the local swing structure.
+Trade-specific examples range from 30 to 60 pips.
+
+The Take Profit
+
+  - Structural targets: Previous daily high, previous daily low, Asia highs,
+    Asia lows, or Daily R1/S1 pivots.
+
+Trade Management
+
+  - Move stop loss to break even once price reaches the Point of Control or
+    breaks session highs/lows.
+  - If price fails to hold above/below the Daily Flip, close or manage the
+    position immediately.
+
+When to Cancel or Exit Early
+
+Exit immediately if price breaks back across the Daily Flip against your
+position and begins accepting volume.
+
+Position Size and Risk
+
+Standard account risk of 1% to 2% per trade.
+
+Tools and Settings
+
+  - Horizontal line tool placed at the daily candle open.
+  - Daily candlestick chart.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: Daily Flip = Daily Open price; Above = Bullish bias, Below =
+    Bearish bias; Price fills ranges.
+  - This trade only: "Two green days equals a red day" pattern on Gold
+    (observational tendency, not a hard standing rule).
+
+Results the Mentors Quote
+
+  - "Your daily flip is a massive support and resistance area."
+  - "Price will either find support at your daily flip, come back to that
+    previous daily high, or trade through to the other spectrum."
+
+Tips
+
+  - "Choose a daily bias. You stick with that. Even if you’re wrong on the day,
+    you don’t flip your bias back and forth."
+  - "If there’s no volume on the flip, then the buys are on."
+  - "It’s just a visual, boys. Day 622 of explaining the daily flip."
+
+Judgment Calls
+
+  - Assessing whether a pullback to the Daily Flip represents a valid bounce or
+    an aggressive absorption breakdown.
+
+Conflicts
+
+None regarding definition. In practice, mentors occasionally trade counter-trend
+pullbacks into the Daily Flip before trading away from it.
+
+What Is Still Missing
+
+  - Precise candle-close criteria (1-minute vs. 5-minute vs. 15-minute) required
+    to confirm that the Daily Flip has held.
+
+Appearances and Confidence Level
+
+Appeared in nearly every trading session across all report collections.
+Confidence level: High.
+
+Best Quotes
+
+  - "That daily open level also becomes your daily flip. And your daily flip is
+    a massive support and resistance area."
+  - "Where you open up, you can just mark it out... It’s just a visual."
+
+Flagged Joking Remarks
+
+Mentors joking about "Day 675 of explaining the daily flip" reflects
+lighthearted exasperation at stream viewers.
+
+11. Pivots System (Daily, Weekly, Monthly, Yearly Pivots & S1/S2/R1/R2 Break-Retest)
+
+What It Is and Other Names Used
+
+Also referred to as the Pivot System, Pivot Ladder, Daily S1 to S2 Strategy,
+Daily R1 to R2 Strategy, Weekly Pivot Play, Monthly Pivot Play, and Yearly Pivot
+Play.
+
+A mechanical support and resistance framework based on standard mathematical
+pivot points calculated across daily, weekly, monthly, and yearly time horizons.
+The strategy operates on sequential expansion: if price breaks and holds beyond
+one pivot level (e.g., S1 or R1), it possesses a high statistical probability of
+advancing to the next sequential pivot level (e.g., S2 or R2).
+
+Market Conditions to Use It and to Avoid It
+
+Use during trending and strong momentum days where price trades cleanly through
+pivot thresholds.
+
+Avoid during narrow, range-bound consolidation days where price oscillates
+indecisively around the central daily pivot without clear direction.
+
+Instruments
+
+Gold (XAUUSD), US30, NASDAQ, DAX, US Dollar Index (DXY), and major Forex pairs.
+
+Timeframes
+
+  - Pivot calculation timeframes: Daily, Weekly, Monthly, and Yearly.
+  - Execution charts: 15-minute, 5-minute, and 1-minute.
+
+Days and Exact Times with the Time Zone
+
+Pivots reset daily at the start of the trading day. Weekly pivots reset at the
+Monday market open. No specific clock times apply.
+
+What to Mark on the Chart
+
+  - Central Daily Pivot (P), Daily Support 1 (S1), Daily Support 2 (S2), Daily
+    Support 3 (S3).
+  - Daily Resistance 1 (R1), Daily Resistance 2 (R2), Daily Resistance 3 (R3),
+    Daily Resistance 4 (R4).
+  - Weekly Pivot, Weekly S1/S2, Weekly R1/R2/R3.
+  - Monthly Pivot, Monthly S1/S2, Monthly R1.
+  - Yearly Pivot, Yearly S1, Yearly R1/R2.
+
+The Entry Step by Step
+
+  - Bearish Continuation Sequence:
+    1.  Price breaks below Daily S1.
+    2.  Wait for price to pull back and retest Daily S1 from below.
+    3.  If Daily S1 holds as resistance, execute a short position.
+    4.  Target Daily S2.
+    5.  If Daily S2 breaks and holds as resistance, hold or re-enter short
+        targeting Daily S3.
+  - Bullish Continuation Sequence:
+    1.  Price breaks above Daily R1.
+    2.  Wait for price to pull back and retest Daily R1 from above.
+    3.  If Daily R1 holds as support, execute a long position.
+    4.  Target Daily R2.
+    5.  If Daily R2 holds, hold or re-enter long targeting Daily R3, then Daily
+        R4.
+  - Macro Pivot Bounces: If price tests a higher-timeframe pivot (Monthly S1 or
+    Weekly Pivot) and displays a clean reversal candle rejection, enter
+    targeting the central pivot or opposite level.
+
+The Stop Loss
+
+Placed beyond the retested pivot level or behind the local swing high/low.
+Trade-specific examples range from 30 to 60 pips.
+
+The Take Profit
+
+Strictly defined as the next sequential pivot level (e.g., Daily S2 on an S1
+break; Daily R2 on an R1 break; Weekly S2 on a Weekly S1 break).
+
+Trade Management
+
+  - Move stop loss to break even once price reaches 80% of the distance to the
+    target pivot or upon clearing intermediate session highs/lows.
+  - Trail stops behind each successively broken pivot level as the trend
+    expands.
+
+When to Cancel or Exit Early
+
+  - Invalidate the short setup if price breaks back above Daily S1 during the
+    retest.
+  - Invalidate the long setup if price breaks back below Daily R1 during the
+    retest.
+
+Position Size and Risk
+
+Standard account risk of 1% to 2% per trade.
+
+Tools and Settings
+
+  - Standard Pivot Points indicator (Daily, Weekly, Monthly, Yearly).
+  - Candlestick chart for verifying retests and holds.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: S1 break and hold targets S2; S2 break targets S3; R1 break
+    and hold targets R2; R2 break targets R3; Break even at 80% to target.
+  - This trade only: Specific quoted pivot prices across sessions
+    (e.g., 4703, 4720, 4900, 5000, 3357, 3285).
+  - Stated data/claims: Mentors cite Chicago Mercantile Exchange statistical
+    studies showing the vast majority of daily ranges terminate between R1/R2 or
+    S1/S2.
+
+Results the Mentors Quote
+
+  - "We've been preaching this for the last 3 years: daily S1 breaks and holds,
+    daily S2 is your target."
+  - "Daily R1 holds, daily R2 is going to become that next target."
+  - "If we've broken the weekly S1, we are pulling back, and we are holding as
+    resistance, where do you think we’re going to go? Weekly S2."
+
+Tips
+
+  - "Pivots stagnant. They don’t move. So the minute daily opens, your daily
+    pivots S1, S2, R1, R2 are set and they don’t move."
+  - "If you start trading through your pivots, it is most likely going to be a
+    trend day."
+
+Judgment Calls
+
+  - Deciding whether a pivot retest has "held" or is failing into a false
+    breakout.
+
+Conflicts
+
+None regarding rules. Mentors debate whether Standard, Fibonacci, or Camarilla
+pivots are superior, but consistently execute using Standard Daily Pivots.
+
+What Is Still Missing
+
+  - Exact candle-close timeframe required to confirm that a pivot level is
+    holding as support or resistance.
+
+Appearances and Confidence Level
+
+Appeared in over 30 sessions across all report bundles. Core logic is highly
+mechanical and uniform. Confidence level: High.
+
+Best Quotes
+
+  - "Breaks underneath the daily S1 retest hold underneath daily S1 where are
+    you going daily S2 is your target."
+  - "If you break a daily S1 and it holds as resistance, where you going? Daily
+    S2."
+
+Flagged Joking Remarks
+
+Mentors mocking retail traders who say "pivots don't work" while banking wins on
+S1/S2 retests.
+
+12. Volume Profile, Point of Control (POC), Value Area & EQ Framework
+
+What It Is and Other Names Used
+
+Also referred to as Session Volume Profile, Point of Control (POC), Value Area
+High (VAH), Value Area Low (VAL), Developing POC, Weekly POC, Icebergs and
+Valleys, and Equilibrium (EQ).
+
+An institutional volume-distribution methodology based on Auction Market Theory.
+It identifies where trading volume is concentrated (Point of Control) and
+where 70% of trading activity occurred (Value Area). Price is traded either back
+toward high-volume nodes (mean reversion to the POC magnet) or away from
+high-volume areas through low-volume "valleys" (trend expansion).
+
+Market Conditions to Use It and to Avoid It
+
+Use during ranging, consolidating, or balanced market regimes to fade Value Area
+boundaries back to POC. Use on breakout days when price breaks and accepts
+outside the Value Area.
+
+Avoid entering trades directly at the Point of Control itself, as price is at
+fair value and offers no statistical edge. Avoid when volume is evenly
+distributed across the entire range with no distinct high-volume nodes.
+
+Instruments
+
+Universal across Gold (XAUUSD), US30, NASDAQ, DAX, SPY, Crude Oil, and Bitcoin.
+
+Timeframes
+
+Session Volume Profile applied intraday (15-minute, 5-minute, 1-minute). Fixed
+Range Volume Profile applied across daily and weekly charts.
+
+Days and Exact Times with the Time Zone
+
+Active across all trading sessions. Volume profiles calculate dynamically across
+the session.
+
+What to Mark on the Chart
+
+  - Point of Control (POC): The exact price level where the greatest number of
+    contracts traded during the session (the white line).
+  - Value Area High (VAH): The upper boundary of the 70% value area.
+  - Value Area Low (VAL): The lower boundary of the 70% value area.
+  - Icebergs (High Volume Nodes) and Valleys (Low Volume Nodes).
+  - Developing POC and Prior Week's POC.
+  - Equilibrium (EQ): 50% midpoint of the reference range.
+
+The Entry Step by Step
+
+  - Value Area Mean Reversion (Ranging Days):
+    1.  Price tests Value Area Low (VAL). If it rejects VAL and closes back
+        inside, enter long targeting the Point of Control (POC) and Value Area
+        High (VAH).
+    2.  Price tests Value Area High (VAH). If it rejects VAH and closes back
+        inside, enter short targeting POC and VAL.
+  - Value Area Breakout (Trending Days):
+    1.  Price breaks cleanly above VAH or below VAL.
+    2.  Wait for a retest of the broken boundary. If it holds outside, enter in
+        the breakout direction targeting the next volume node or iceberg.
+  - Trade Away from POC:
+    1.  Price consolidates around the POC, building volume.
+    2.  If price breaks out and structure shifts away from the POC, execute in
+        the breakout direction, accelerating through the low-volume "valleys."
+  - Rule on Trading at POC: Never initiate new entries while price sits directly
+    on the POC.
+
+The Stop Loss
+
+Placed outside the opposite Value Area boundary, beyond the swing high/low, or
+trailed along low-volume valley edges.
+
+The Take Profit
+
+  - Primary target: The Point of Control (POC).
+  - Secondary targets: Value Area High, Value Area Low, or the next high-volume
+    iceberg.
+
+Trade Management
+
+  - Move stop loss to break even once price reaches the Point of Control.
+  - If the Point of Control shifts position during the session, update targets
+    immediately or close if price struggles to expand away from the new POC.
+
+When to Cancel or Exit Early
+
+  - Exit immediately if price breaks back inside the Value Area following an
+    attempted breakout.
+  - Invalidate the trade if volume dries up inside a valley or if price hovers
+    indecisively on the POC.
+
+Position Size and Risk
+
+Standard account risk of 1% to 2% per trade.
+
+Tools and Settings
+
+  - Session Volume Profile indicator (standard 70% Value Area calculation).
+  - Fixed Range Volume Profile tool.
+  - TradingView built-in Volume Profile tools.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: 70% Value Area calculation; POC is the volume peak; EQ
+    is 50%; Never buy at VAH or sell at VAL without breakout confirmation; Move
+    to break even at POC.
+  - This trade only: "Almost 80% of volume spread across range today"
+    (unfavorable session); 4078 tap; 4039 tap.
+
+Results the Mentors Quote
+
+  - "Point of control holding beautifully."
+  - "Price will always want to gravitate to where the willing buyers and sellers
+    are sitting."
+  - "You're either trading back to the point of control or trading away from the
+    point of control."
+
+Tips
+
+  - "Think of it from iceberg to iceberg or iceberg to valley. The valley is
+    where price should really move."
+  - "When liquidity dries up... when you go through a low volume area, price
+    will move quite quickly."
+  - "Do not trade at POC because there is no statistical advantage."
+
+Judgment Calls
+
+  - Determining whether an iceberg will absorb incoming volume or be blown
+    through.
+  - Distinguishing between a Value Area rejection and a breakout retest.
+
+Conflicts
+
+None regarding theory. Discretionary decisions arise on whether to trade mean
+reversion to POC or trade expansion away from POC.
+
+What Is Still Missing
+
+  - Specific mathematical delta or volume thresholds required to validate that
+    an iceberg has absorbed price.
+  - Exact candle-close rules for confirming Value Area rejection.
+
+Appearances and Confidence Level
+
+Appeared in over 30 sessions across all report bundles. The core concepts are
+completely standardized across modern auction market theory. Confidence level:
+High for levels; Medium for mechanical entry execution.
+
+Best Quotes
+
+  - "Point of control is literally where we are trading at now... that point of
+    control is almost like a magnet for you."
+  - "Remember, if you are trading above a previous day’s value area, you are
+    effectively bullish up until you start trading back inside here."
+
+Flagged Joking Remarks
+
+Mentors joking about "the crux of volume" or "icebergs sinking the Titanic" are
+lighthearted expressions.
+
+13. VWAP / VWOP Trading Framework
+
+What It Is and Other Names Used
+
+Also referred to as VWAP, VWOP, Volume Weighted Average Price, Anchored VWAP,
+Multi-Anchored VWAP, Session VWOP, London VWOP, Current Day VWOP, New York VWAP,
+Daily VWOP, and VWAP Tick.
+
+A volume-weighted technical framework utilized as an institutional benchmark and
+dynamic mean-reversion level. The spelling "VWOP" represents a frequent mentor
+spelling or transcription variation of VWAP. Price is evaluated relative to
+perceived institutional fair value across various anchor periods (Session open,
+London open, New York open, Daily, or major economic news releases).
+
+Market Conditions to Use It and to Avoid It
+
+Use during ranging or normal balanced market regimes where price regularly
+reverts to fair value.
+
+Avoid using mean-reversion VWAP strategies during runaway, one-way trending
+markets ("Don’t trade it when it’s trending; when it’s trending, it won’t come
+back to your VWAP").
+
+Instruments
+
+Universal across Gold (XAUUSD), DAX, US30, NASDAQ, Crude Oil, and US Dollar
+Index.
+
+Timeframes
+
+Operates across all intraday timeframes (1-minute, 5-minute, 15-minute). The
+VWAP line itself is calculated from tick volume and price, making it
+timeframe-independent.
+
+Days and Exact Times with the Time Zone
+
+Active across all trading days. Anchors reset at session opens: London cash
+open, New York cash open, or anchored specifically to high-impact news releases
+(e.g., NFP release time).
+
+What to Mark on the Chart
+
+  - Current Day VWAP / Daily VWAP.
+  - Session VWAP (London VWAP, New York VWAP).
+  - Anchored VWAP (anchored to swing highs/lows or news events).
+  - Upper and lower standard deviation bands.
+
+The Entry Step by Step
+
+  - Range Mean-Reversion: If price is extended from VWAP in a ranging market and
+    prints a reversal candle, enter targeting a return to VWAP.
+  - Break and Retest Continuation:
+    1.  Price breaks decisively above Current Day VWAP or London VWAP.
+    2.  Wait for a pullback to retest the VWAP line from above.
+    3.  If VWAP holds as support, enter long targeting session highs or the next
+        pivot.
+    4.  If price breaks below and retests from below, enter short targeting
+        session lows.
+  - Open Range Context (DAX): If VWAP sits inside the opening range, look for
+    reversals; continuation trades are only valid once VWAP sits outside the
+    opening range.
+
+The Stop Loss
+
+Placed beyond the recent swing structure, outside the opening range box, or
+placed safely on the opposite side of the VWAP line. Trade-specific examples
+range from 47 to 90 points.
+
+The Take Profit
+
+  - Mean reversion: The VWAP line itself.
+  - Breakout continuation: Session high, previous daily high, or opposite
+    standard deviation band. 1:1 risk-to-reward is frequently cited on DAX VWAP
+    scalps.
+
+Trade Management
+
+  - Move stop loss to break even upon reaching the VWAP line or upon a 15-minute
+    candle close below/above London VWAP.
+  - If price consolidates on the VWAP line for longer than 13 minutes without
+    moving, exit the trade immediately at market.
+
+When to Cancel or Exit Early
+
+  - Exit immediately if price closes back on the opposite side of the VWAP line
+    against the trade direction.
+  - Exit if price stalls and consolidates on VWAP without momentum.
+
+Position Size and Risk
+
+Standard account risk of 0.5% to 2% per trade.
+
+Tools and Settings
+
+  - Custom 2G's Trading VWOP / Multi-Anchored VWAP indicator.
+  - Standard TradingView VWAP.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: Timeframe-independent; Don't trade mean reversion when
+    trending; 1:1 minimum on DAX scalps; Invalidate on close across VWAP.
+  - This trade only: 90-point stop on DAX; 13-minute consolidation exit
+    rule; 250-pip target on DAX; "70% win rate" correlation claim.
+
+Results the Mentors Quote
+
+  - "VWOP is not affected by your time frame... it is based on volume and
+    price."
+  - "A little daxi for the boys... beautiful, beautiful, beautiful."
+  - "We got more or less a 70% win rate which correlates with the stat that
+    markets are rangebound 70% of the time."
+
+Tips
+
+  - "VWAP forms a baseline for all institutional algorithms because that is your
+    perceived fair value."
+  - "Don't overmanage. If we get a candle closure below London VWOP, I'll go
+    break even."
+
+Judgment Calls
+
+  - Determining whether an incoming market regime is trending (requiring
+    breakout rules) or ranging (requiring mean-reversion rules).
+
+Conflicts
+
+Spelling fluctuates between VWAP and VWOP across transcripts. Mentors use VWAP
+both as a mean-reversion target and as a directional breakout filter.
+
+What Is Still Missing
+
+  - Specific volume threshold required to validate a break-and-retest bounce off
+    VWAP.
+  - Standardized rule for which anchor (Session, Daily, or Weekly) takes
+    precedence when they diverge.
+
+Appearances and Confidence Level
+
+Appeared in over 25 sessions across all report bundles. Core mathematical
+concept is standard. Confidence level: High for indicator logic; Medium for
+mechanical entry execution.
+
+Best Quotes
+
+  - "This pretty much is the type of area and time you’d want to be trading the
+    VWOP strategy... Don’t trade it when it’s trending, but when it’s ranging,
+    it does do very, very well."
+  - "If we can break strongly above the current day VWOP and hold there, this is
+    quite an easy trade into that session high."
+
+Flagged Joking Remarks
+
+Mentors telling viewers "please don't use VWAP if you are confused" or joking
+about "VWOP sauce" are conversational comments.
+
+14. Type Candlestick Setups & MFX Scalping Family
+
+What It Is and Other Names Used
+
+Also referred to as Type Setups, Type 2, Type 3, Type 4, Type 5, 10 Is 10,
+Tennis 10, MFX Scalping, MFX Way, and Miles Strategy.
+
+A specialized price-action and candlestick scalping methodology taught primarily
+by mentor Miles (MFX). It classifies market-structure continuations and
+reversals into distinct numbered "Type" setups following liquidity grabs,
+operating with a fixed 10-pip profit objective ("10 is 10") and fixed stop
+losses.
+
+Market Conditions to Use It and to Avoid It
+
+Use during active market sessions (London and New York) when liquidity has been
+swept from a structural level.
+
+Avoid during dead, low-volume bank holidays or late-session drift. Skip if
+candlestick anatomy is invalid (e.g., candles closing back inside ranges rather
+than holding breaks).
+
+Instruments
+
+Gold (XAUUSD), GBPJPY (GJ), US30, and NASDAQ.
+
+Timeframes
+
+Operates on 30-minute, 15-minute, and 5-minute charts for candle anatomy and
+confirmation.
+
+Days and Exact Times with the Time Zone
+
+Active across London and New York sessions. London execution begins at 9:00 a.m.
+SAST (GMT+2); New York execution begins at 15:00 SAST.
+
+What to Mark on the Chart
+
+  - Current Daily High and Low; Previous Daily High and Low.
+  - Quarter Pip / Quarter Point levels (QP / psychological round numbers).
+  - Flat Body Support and Resistance lines (levels drawn across candle bodies,
+    ignoring wicks).
+  - Asia Session High and Low.
+
+The Entry Step by Step
+
+  - Type 2 Setup (Pullback and Hold Continuation): Wait for a structural
+    breakout, a shallow pullback that holds flat-body support/resistance, and
+    enter upon the rebreak of the micro high or low.
+  - Type 3 Setup (Engulfing Reversal): Wait for a liquidity sweep of a key level
+    followed by a decisive 15-minute or 30-minute engulfing candle close. Enter
+    on the close or on a buy/sell stop at the candle extreme.
+  - Type 4 Setup (Breakout from Flat Body): Wait for a 30-minute candle to close
+    cleanly beyond flat-body support or resistance. Place a pending Sell Stop at
+    the low (for shorts) or Buy Stop at the high (for longs).
+  - Type 5 Setup (Pause Candle in Liquidity): Following an aggressive expansion
+    into liquidity, wait for a weak pause candle. If shorting, place a Sell Stop
+    at the low of the weak candle; enter immediately when price rebreaks the
+    low.
+
+The Stop Loss
+
+  - GBPJPY: Strict standing rule of a fixed 30-pip stop loss.
+  - Gold: Fixed stop loss of 55 to 60 pips (or 61 pips to account for spread).
+  - Stops are placed above the high of the setup candle (for shorts) or below
+    the low (for longs).
+
+The Take Profit
+
+  - Standing rule: Fixed 10 pips ("10 is 10") for Take Profit 1 (TP1).
+  - Extended targets: TP2 at 20 to 48 pips; TP3 at 30 to 89 pips; TP4 /
+    structural runner at 110 to 125 pips or current daily extremes.
+
+Trade Management
+
+  - Positions are designed to hit TP1 within 5 minutes.
+  - Discretionary management: Close 50% of the position at 6 pips to eliminate
+    risk.
+  - Upon reaching TP1 (10 pips), close the majority of the position and move the
+    stop loss to break even immediately.
+  - In low-volume conditions, close the entire position at 10 pips and exit the
+    market.
+
+When to Cancel or Exit Early
+
+  - Cancel pending Buy/Sell Stops if the setup candle closes back inside the
+    range.
+  - Exit early if volume stalls completely and candle anatomy breaks down.
+
+Position Size and Risk
+
+Risk 1% to 1.5% account equity per trade, calculated against the fixed 30-pip
+or 60-pip stop loss.
+
+Tools and Settings
+
+  - Quarter Pip indicator / horizontal lines.
+  - Candlestick anatomy charts (15-minute and 30-minute).
+  - Iron 2000 indicator (used as confluence).
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: 10-pip TP1 ("10 is 10"); 30-pip fixed stop on GJ; 60-pip
+    fixed stop on Gold; Close 50% at 6 pips option; Move to break even at TP1.
+  - This trade only: 110-pip TP; 125-pip TP; 48-pip TP2; 750-point target; entry
+    at 192.229.
+  - Stated data/claims: "April had an 89% win rate and 717 pips net"; "GJ had 10
+    wins in a row."
+
+Results the Mentors Quote
+
+  - "10 is 10. I get my bag, I'm done."
+  - "Simple rebreak the low. Boom. Bob’s your uncle."
+  - "If we close somewhat like this, a weak bullish candle in liquidity, I will
+    still take it cuz then it’s going to be a type five."
+
+Tips
+
+  - "Do not overmanage. Let the trade play out."
+  - "If you miss the bus, wait for the next one. Do not chase price."
+  - "Do not buy at session highs unless there is high-impact news."
+
+Judgment Calls
+
+  - Identifying whether a candle qualifies as a "weak pause candle in
+    liquidity."
+  - Determining whether to close fully at 10 pips or let runners ride.
+
+Conflicts
+
+  - Fixed 10-pip scalping vs. running winners: Other mentors frequently
+    mock 10-pip scalping, advocating for 1:2 or 3R targets. Within Miles'
+    methodology, 10 pips is a sacred rule.
+  - Stop losses on Gold: Stated as 30 pips in one session, but extended to 55-60
+    pips in 5 other sessions to prevent premature wick-outs.
+
+What Is Still Missing
+
+  - Precise anatomical definition of Type 1 (omitted entirely from transcripts).
+  - Explicit pip-height parameters defining a "weak pause candle" for Type 5.
+
+Appearances and Confidence Level
+
+Appeared in over 15 sessions across all report bundles. The rules (10-pip
+target, 30-pip stop on GJ, 60-pip stop on Gold, break-even at TP1) are
+exceptionally precise and mechanical. Confidence level: High.
+
+Best Quotes
+
+  - "10 is 10."
+  - "Sell stopping GJ at 192 229. Stop loss 30 pips... TP1 will be 10 and then
+    TP2 will be the flat body over here."
+
+Flagged Joking Remarks
+
+Miles joking about "Tennis 10" and mentors teasing that 10 pips is "chicken
+change" are running inside jokes.
+
+15. Iron 2000 / IN2K / I2K Indicator Strategy
+
+What It Is and Other Names Used
+
+Also referred to as Iron 2000, IN2K, I2K, Iron, Iron 2K, Iron 2000 OG,
+Cribo 2000, and Kibonaki 2000.
+
+A proprietary indicator and algorithmic assistant developed for TradingView and
+MetaTrader. It analyzes price momentum, volume, and daily bias to print
+automated Buy and Sell alert signals accompanied by dynamic Stop Loss and
+multi-stage Take Profit (TP1, TP2, TP3, TP4) coordinates.
+
+Market Conditions to Use It and to Avoid It
+
+Use during active market sessions with established volume. Best applied to CFDs
+on recommended brokers (BlackBull Markets for Gold, FP Markets for US indices).
+
+Avoid taking signals printed directly into major session highs or lows without
+news volume. Avoid taking signals that contradict the higher-timeframe daily
+bias.
+
+Instruments
+
+Gold (XAUUSD), US30, NASDAQ, and GBPJPY.
+
+Timeframes
+
+Operates primarily on the 1-minute and 5-minute charts. Mentors state that for
+forward testing and stats, the 5-minute chart with the filter enabled is the
+safest, while the 1-minute chart is used strictly with daily bias alignment.
+
+Days and Exact Times with the Time Zone
+
+Active Monday through Friday across all sessions. No clock times apply.
+
+What to Mark on the Chart
+
+Indicator generates automated chart markings: entry arrows/buttons, stop-loss
+line, and TP1 through TP4 target lines.
+
+The Entry Step by Step
+
+1.  Load Iron 2000 indicator on the chart.
+2.  Confirm the Trade Filter setting (Filter ON is standard).
+3.  On the 1-minute chart, ensure the signal direction matches the
+    higher-timeframe Daily Bias. On the 5-minute chart, take the printed signal
+    directly.
+4.  Execute market order immediately upon the close of the signal candle.
+
+The Stop Loss
+
+  - Automated setting: Placed at the dynamic stop-loss coordinate printed by the
+    indicator.
+  - Manual discretionary variations: Mentors frequently override the indicator
+    stop and apply a fixed 30-pip, 40-pip, or 60-pip stop.
+  - Automated EA controversy: In one session, mentors state that when running
+    automated tests, "just remove stop losses... it hits TPs and run."
+
+The Take Profit
+
+  - Pre-programmed targets: TP1 (conservative scalp), TP2 (standard statistical
+    target), TP3 (extended target), and TP4 (full runner).
+  - Mentors record official performance statistics based strictly on price
+    reaching TP2.
+
+Trade Management
+
+  - Move stop loss to break even once price reaches TP1.
+  - Close 50% to 80% of the position at TP1 or TP2; trail remaining runners to
+    TP3 and TP4.
+
+When to Cancel or Exit Early
+
+  - Skip or cancel the signal if it prints late after price has already moved
+    significantly.
+  - Exit if an opposing signal prints.
+
+Position Size and Risk
+
+Standard account risk of 1% to 2% per trade.
+
+Tools and Settings
+
+  - Iron 2000 indicator script.
+  - Trade Filter toggle (ON/OFF).
+  - Recommended broker feeds: BlackBull Markets and FP Markets.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: Filter ON for safety; Stats tracked to TP2; Move to break
+    even at TP1; Fixed 2R target in forward tests.
+  - This trade only: 60-pip stop; 40-pip stop; 80-point stop; 12-point
+    stop; 100-pip run.
+  - Stated data/claims: "8R in 3 weeks"; "26 wins, 6 break evens, 18 losses (71%
+    win rate / 61% win rate)"; "12R in a week and a half."
+
+Results the Mentors Quote
+
+  - "Iron 2000 did 8R in 3 weeks."
+  - "The Iron 2000 is obliterating gold."
+  - "Strategy-based indicators are the best."
+
+Tips
+
+  - "The filter is there to protect you. The safest is to trade with the filter
+    on."
+  - "It’s an indicator. It’s not a trading bot. Backtest it."
+  - "Do not take signals straight into session highs or lows."
+
+Judgment Calls
+
+  - Deciding whether a signal is printing too late after an impulse move.
+  - Overriding indicator stops with discretionary structural stops.
+
+Conflicts
+
+  - Stop Loss usage: Standard manual trading mandates utilizing the indicator
+    stop, whereas one automated discussion advises removing stop losses because
+    trades hit TP after drawdowns. (Removing stops is flagged as high-risk).
+  - Timeframe: Mentors debate 1-minute vs. 5-minute execution. Supported by 8
+    sessions for 5-minute and 6 sessions for 1-minute.
+
+What Is Still Missing
+
+  - Underlying mathematical algorithm (RSI, ADX, moving average periods)
+    embedded inside the proprietary Iron 2000 script.
+  - Standardized criteria for the Trade Filter logic.
+
+Appearances and Confidence Level
+
+Appeared in over 25 sessions across all report bundles. Indicator usage is
+consistent, but parameters vary between manual discretion and automated signals.
+Confidence level: Medium.
+
+Best Quotes
+
+  - "It’s called iron 2000... absolutely destroying gold."
+  - "The filter is there to protect you... don't take it, Chad, a buy here is a
+    buy straight into poverty."
+
+Flagged Joking Remarks
+
+Mentors joking that "Iron 2000 is a fake indicator" or calling it
+"Kibonaki 2000" are jokes aimed at chat trolls.
+
+16. ICT / SMC Concepts & Inverse Fair Value Gap (IFVG)
+
+What It Is and Other Names Used
+
+Also referred to as Inverse Fair Value Gap (IFVG), Inverse FVG, Liquidity
+Sweeps, Accumulation-Manipulation-Distribution (AMD / Power of 3), Order Block
+(OB), Mitigation, and SMC External/Internal Liquidity.
+
+Institutional price-action concepts borrowed from Inner Circle Trader (ICT) and
+Smart Money Concepts (SMC). The primary setup detailed across sessions is the
+Inverse Fair Value Gap: a 3-candle imbalance (FVG) that fails to hold as
+support/resistance, is aggressively violated, and on the retest flips polarity
+to act as the opposite force, triggering a fakeout continuation back into the
+range.
+
+Market Conditions to Use It and to Avoid It
+
+Use around the edges of established ranges following a liquidity sweep of a
+session high or low.
+
+Avoid in low-volume, choppy, directionless environments where fair value gaps
+are repeatedly sliced without respect.
+
+Instruments
+
+US30, Gold (XAUUSD), and GBPJPY.
+
+Timeframes
+
+2-minute chart is explicitly highlighted for IFVG execution, alongside 5-minute
+and 15-minute charts.
+
+Days and Exact Times with the Time Zone
+
+Active across London and New York sessions. No specific clock times apply.
+
+What to Mark on the Chart
+
+  - Fair Value Gap (3-candle imbalance zone).
+  - Liquidity Sweep level (session highs, session lows, or previous daily
+    extremes).
+  - Order Blocks (the last opposing candle before an impulsive displacement).
+
+The Entry Step by Step
+
+1.  Price sweeps external liquidity above a session high or below a session low.
+2.  Price displaces aggressively, leaving a Fair Value Gap.
+3.  Instead of respecting the gap, price violently violates and closes through
+    the FVG, turning it into an Inverse Fair Value Gap (IFVG).
+4.  Wait for price to pull back and retest the violated IFVG.
+5.  On the 2-minute chart, enter immediately "off the rip" upon tapping the
+    IFVG, targeting internal liquidity or the opposite side of the range.
+
+The Stop Loss
+
+Placed just outside the boundaries of the order block or IFVG candle extreme.
+Trade-specific examples cite tight stops of 12 points or 50 points.
+
+The Take Profit
+
+  - 1:2 risk-to-reward ratio.
+  - Structural targets: Opposite liquidity pool (internal/external liquidity),
+    session low/high, or 50% Equilibrium.
+
+Trade Management
+
+  - Move stop loss to break even once price achieves a 1:1 reward ratio.
+
+When to Cancel or Exit Early
+
+Cancel the setup if price trades through the IFVG without displaying any
+reaction, invalidating the polarity flip.
+
+Position Size and Risk
+
+Standard account risk of 1% to 2% per trade.
+
+Tools and Settings
+
+  - 2-minute and 5-minute candlestick charts.
+  - Rectangle tool for drawing FVG boxes.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: 2-minute chart preference; Polarity flip on FVG
+    violation; 1:2 standard target; Break even at 1:1.
+  - This trade only: 12-point stop; 50-point stop; 50/50 target; "FA five"
+    target.
+
+Results the Mentors Quote
+
+  - "There’s your inverse fair value gap... after swiping this liquidity right
+    there."
+  - "It becomes an inverse and you take it straight off the rip."
+
+Tips
+
+  - "First test on your order block is the valid one. After that, delete the
+    order block."
+  - "External liquidity sits at the wider extent of the range; internal
+    liquidity sits within the range."
+
+Judgment Calls
+
+  - Determining whether an FVG violation represents genuine institutional
+    displacement or an erratic news wick.
+
+Conflicts
+
+Mentors frequently troll and mock the "ICT cult" and complex terminology while
+simultaneously trading the setups on stream.
+
+What Is Still Missing
+
+  - Precise pip-size threshold defining a valid Fair Value Gap on index charts.
+
+Appearances and Confidence Level
+
+Appeared in over 15 sessions across all report bundles. The IFVG concept and
+order block rules are clear. Confidence level: Medium.
+
+Best Quotes
+
+  - "We’re trading into that fair value gap... this might become an inverse fair
+    value gap."
+  - "External liquidity would sit at the wider extent of this range. Internal
+    liquidity is within the bigger range."
+
+Flagged Joking Remarks
+
+Mentors joking about "74R trades," "two-pip stops," and calling ICT setups
+"child's play" or "inverse Cribo trade" are satirical remarks.
+
+17. All-Time High (ATH) Breakout Play
+
+What It Is and Other Names Used
+
+Also referred to as All-Time High Play, ATH Strategy, and Price Discovery
+Momentum.
+
+A specialized momentum breakout strategy applied when an asset (specifically
+Gold or US30) breaks into uncharted historical territory. The cardinal rule of
+the strategy is: never short all-time highs. Instead, traders wait for a
+decisive breakout above historical highs and trade long into price discovery.
+
+Market Conditions to Use It and to Avoid It
+
+Use strictly during hyper-bullish, high-volume market regimes where an
+instrument breaches its all-time high.
+
+Avoid entirely on the short side ("You never short all-time highs because
+there's nothing to your left"). Avoid buying if the breakout is an exhausted,
+low-volume probe that immediately wicks back below.
+
+Instruments
+
+Gold (XAUUSD), US30, and NASDAQ.
+
+Timeframes
+
+Daily and 4-hour charts for identifying the historical level; 5-minute
+and 1-minute charts for entry execution.
+
+Days and Exact Times with the Time Zone
+
+Active across London and New York sessions. No specific clock times apply.
+
+What to Mark on the Chart
+
+  - Previous All-Time High level (the highest historical wick and highest
+    historical candle body).
+  - Daily Pivot R3 and R4 levels.
+  - Volume expansion indicators.
+
+The Entry Step by Step
+
+  - Variation 1 (Breakout Momentum): Wait for price to break the all-time high.
+    Confirm a 1-minute or 5-minute candle close above the bodily high and above
+    Daily R3. Enter long immediately with momentum.
+  - Variation 2 (Break and Retest): Wait for price to break the all-time high,
+    pull back to retest the previous ATH level from above, and enter long when
+    the level holds as new support.
+
+The Stop Loss
+
+Placed tightly below the breakout structure or beneath the bottom wick of the
+breakout candle. Stated numbers: tight 30-pip stop on Gold; 30 to 40-point stop
+on indices.
+
+The Take Profit
+
+  - Scalp target: A quick, typical 50-pip exit ("Didn't even go for that massive
+    jump, just a 50-pip move").
+  - Price discovery runner: Trail stops dynamically, targeting 150 to 200 pips,
+    or Daily R4.
+
+Trade Management
+
+Because there is no historical resistance overhead, mentors recommend taking a
+quick 50-pip partial and trailing the remainder behind market structure.
+
+When to Cancel or Exit Early
+
+Exit immediately if price fails to hold above the historical bodily high and
+closes back underneath, signaling a catastrophic fakeout.
+
+Position Size and Risk
+
+Conservative risk (0.5% to 1%) due to elevated volatility in uncharted price
+territory.
+
+Tools and Settings
+
+  - Candlestick charts with historical horizontal level coordinates.
+  - Daily Pivot indicator (extended to R3/R4).
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: Never short all-time highs; Path of least resistance is up;
+    Trend is more likely to continue than reverse; Tight 30-pip stop on indices.
+  - This trade only: 30-pip stop; 50-pip target; 150 to 180-pip runner; just shy
+    of 200 pips.
+
+Results the Mentors Quote
+
+  - "Two trades today, two winning trades... that was a beautiful trade."
+  - "Bulls are back, baby... path of least resistance is up."
+
+Tips
+
+  - "You never short all-time highs because there’s nothing to your left."
+  - "Trend is more likely to continue than to reverse."
+  - "If you are looking for sells at all-time highs, good luck."
+
+Judgment Calls
+
+  - Deciding whether to take the immediate breakout impulse or wait for a retest
+    that may never materialize.
+
+Conflicts
+
+One mentor notes personal hesitation to take ATH breakout plays due to
+overextension fears, while other mentors actively execute and advocate the
+strategy.
+
+What Is Still Missing
+
+  - Objective volume indicator settings to confirm that an ATH break is
+    institutionally supported.
+
+Appearances and Confidence Level
+
+Appeared in over 12 sessions across all report bundles. The core principle
+(never short ATH, buy breaks/retests with tight stops) is uniform. Confidence
+level: Medium.
+
+Best Quotes
+
+  - "After breaking all-time high with the expectation of volume to come in... I
+    ran a tight stop. I think I ran a 30 pip stop and just a typical 50."
+  - "Perfect retest of the all time high level. And then, hold, and that would
+    have been your move."
+
+Flagged Joking Remarks
+
+Mentors joking that shorting all-time highs is "donating money to Wall Street"
+or "the third quadrant to poverty."
+
+18. $5 Grids Strategy (Gold)
+
+What It Is and Other Names Used
+
+Also referred to as $5 Grids, Gold Grids, and Brian Strat.
+
+A mechanical grid-trading framework applied exclusively to Gold (XAUUSD). The
+price of Gold is mapped into fixed $5.00 horizontal price intervals. Price is
+observed to oscillate systematically between these grid levels, allowing traders
+to enter near grid boundaries, place tight stops halfway through the grid, and
+target the adjacent grid line.
+
+Market Conditions to Use It and to Avoid It
+
+Use during normal, orderly market conditions and balanced intraday sessions.
+
+Avoid during violent, uncontained fundamental news events (e.g., emergency
+geopolitical announcements or massive NFP deviations) that blow through multiple
+grids without pausing.
+
+Instruments
+
+Gold (XAUUSD) exclusively.
+
+Timeframes
+
+Operates across all intraday timeframes (1-minute, 5-minute, 15-minute).
+
+Days and Exact Times with the Time Zone
+
+Active across all trading sessions (Asia, London, New York).
+
+What to Mark on the Chart
+
+  - Horizontal lines plotted at every $5.00 increment across the Gold chart
+    (e.g., 3290, 3295, 3300, 3305, 3310).
+  - Major round numbers and quarter levels ($25 and $50 increments, such
+    as 3300, 3325, 3350) marked in distinctive colors.
+  - The 50% midpoint between each 5 grid line (2.50 level).
+
+The Entry Step by Step
+
+1.  Map out the $5 grid lines.
+2.  Wait for price to approach as close as possible to a $5 grid line.
+3.  If price rejects and holds a grid line as support, enter long.
+4.  If price rejects and holds a grid line as resistance, enter short.
+
+The Stop Loss
+
+  - Standing rule: Stop loss is placed strictly beyond the 50% midpoint of the
+    grid interval (a maximum stop distance of $2.50, equating to 25 to 35 pips).
+  - Quoted stop examples: 30 pips, 35 pips, 47 pips.
+
+The Take Profit
+
+  - Standing rule: The next sequential
+    5 grid line, delivering an exact 50-pip (5.00) move, or a 1:1 risk-to-reward
+    ratio.
+
+Trade Management
+
+Trades are executed as 1:1 scalps. Once the adjacent grid is tapped, exit fully.
+
+When to Cancel or Exit Early
+
+Exit if price breaks past the 50% grid midpoint, as the premise is invalidated.
+
+Position Size and Risk
+
+Standard account risk of 1% per trade.
+
+Tools and Settings
+
+  - Horizontal line tool configured to exact $5.00 price increments with thin
+    line formatting.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: Fixed $5.00 grid intervals; Stop loss placed beyond 50% of
+    the grid; Take profit at the next $5 grid; 1:1 R:R target.
+  - This trade only: 35-pip stop; 47-pip stop; entry at 3295.
+
+Results the Mentors Quote
+
+  - "Gold just usually moves in these $5 grids."
+  - "Stop just below that 50% of the grid."
+
+Tips
+
+  - "Keep your chart clean; use thin line thickness so the grids don't clutter
+    your visual field."
+  - "Enter as close as humanly possible to the grid line to minimize risk."
+
+Judgment Calls
+
+  - Deciding whether a grid touch constitutes an immediate rejection or an
+    impending breakout.
+
+Conflicts
+
+None. The rules are mathematically fixed to $5.00 intervals.
+
+What Is Still Missing
+
+  - Specific candlestick trigger required to confirm a grid bounce before
+    clicking entry.
+
+Appearances and Confidence Level
+
+Appeared in 3 sessions in complete detail. The mathematical parameters are
+simple, fixed, and unambiguous. Confidence level: High.
+
+Best Quotes
+
+  - "Gold just usually moves in these $5 grids... That’s actually how the $5
+    grid was initially I had it say on the round numbers and the half round."
+  - "Take trade as close as possible to $5 grid level... stop just below
+    that 50% of the grid."
+
+Flagged Joking Remarks
+
+Mentors joking about halving the grids into infinite fractal pieces until
+"trading 10 cents."
+
+19. Fibonacci Scale-In / Quadrants Method
+
+What It Is and Other Names Used
+
+Also referred to as Fibonacci Scale-In, Four Quadrants, Barcode Scaling, and Fib
+Retracement Strategy.
+
+A mathematical position-building framework developed by Chris. Rather than
+executing a single full-sized position, the trader maps the distance between the
+initial entry level and the final structural stop loss using the Fibonacci
+retracement tool, dividing the zone into four equal quadrants
+(25%, 50%, 75%, 100%). Equal lot sizes are entered at each quadrant level as
+price moves into drawdown, reducing the effective average risk while improving
+the break-even threshold.
+
+Market Conditions to Use It and to Avoid It
+
+Use when establishing swing or intraday positions in anticipation of a major
+reversal or expansion, where the trader has sufficient account equity to
+withstand adverse excursions.
+
+Avoid during choppy, compressed conditions or on accounts with strict tight
+trailing drawdown limits that cannot accommodate scaling.
+
+Instruments
+
+US30, NASDAQ, and Gold (XAUUSD).
+
+Timeframes
+
+5-minute, 15-minute, and 1-hour charts.
+
+Days and Exact Times with the Time Zone
+
+Active across London and New York sessions.
+
+What to Mark on the Chart
+
+  - Initial entry price coordinate.
+  - Final structural stop loss coordinate.
+  - Fibonacci retracement tool plotted between entry and stop loss, configured
+    with levels: 0.0, 0.25, 0.50, 0.75, and 1.00.
+
+The Entry Step by Step
+
+1.  Establish directional trade idea and identify structural stop loss.
+2.  Enter Position 1 at the market price (0.0% Fib level).
+3.  Place limit orders (or execute market orders) with the identical lot size at
+    each quadrant retracement level:
+      - Position 2 at the 25% Fib level.
+      - Position 3 at the 50% Fib level.
+      - Position 4 at the 75% Fib level.
+4.  All positions maintain the exact same lot size. Total risk decreases with
+    each subsequent fill.
+
+The Stop Loss
+
+  - Standing rule: Placed strictly at the 100% Fibonacci coordinate. If price
+    touches the 100% line, all positions are stopped out simultaneously.
+  - Fixed stop distances cited: 250 points on US30; 165 points on NASDAQ; 50
+    points on Gold.
+
+The Take Profit
+
+Point of Control (POC), Asia session extremes, Daily Flip, or the Average Daily
+Range boundary.
+
+Trade Management
+
+  - As price draws down and fills lower positions, the blended average entry
+    price drops significantly.
+  - Move stop loss on all open positions to the lowest entry coordinate or to
+    the blended break-even line once price rebounds.
+  - Close 50% of the accumulated volume at the Point of Control; let the
+    remainder run.
+
+When to Cancel or Exit Early
+
+Exit all positions immediately if the 100% Fibonacci stop-loss level is
+breached.
+
+Position Size and Risk
+
+  - Total cumulative risk across all four positions is capped at 2.5% of account
+    equity.
+  - Mathematical risk progression: Position 1 risks 1.00%; Position 2
+    risks 0.75%; Position 3 risks 0.50%; Position 4 risks 0.25%. Total
+    cumulative loss if stopped out = 2.50%.
+
+Tools and Settings
+
+  - Fibonacci tool custom configured to 0%, 25%, 50%, 75%, and 100%.
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: 4 quadrants (25% increments); Equal lot sizes across all
+    entries; Total risk capped at 2.5%; Risk steps 1.0%, 0.75%, 0.50%, 0.25%;
+    Stop at 100% Fib.
+  - This trade only: 250-point US30 stop; 165-point NAS stop; 50-pip Gold stop.
+
+Results the Mentors Quote
+
+  - "Same lot size. You’re not scaling in bigger. Risk reduces as you drop
+    lower."
+  - "I pull it from where my first entry is and I pull it to where my stop loss
+    is."
+
+Tips
+
+  - "Do not increase lot size on lower entries; that is gambling. Keep the lot
+    size identical."
+  - "This method creates a blended average that allows you to reach profit on a
+    minor 38.2% bounce."
+
+Judgment Calls
+
+  - Deciding whether market conditions warrant opening all four quadrants or
+    closing after two fills.
+
+Conflicts
+
+None. The mathematical quadrant structure is internally consistent.
+
+What Is Still Missing
+
+  - Precise rules for moving stop losses to break even when only 2 of the 4
+    quadrant orders are filled.
+
+Appearances and Confidence Level
+
+Appeared in 6 sessions in complete detail. Fully mechanical mathematical scaling
+framework. Confidence level: High.
+
+Best Quotes
+
+  - "I pull it from where my first entry is and I pull it to where my stop loss
+    is... divide into four quadrants."
+  - "Same lot size. You’re not scaling in bigger... total risk is about 2.5% if
+    all positions fill."
+
+Flagged Joking Remarks
+
+Mentors referring to the chart looking like a "barcode" when multiple limit
+orders are drawn.
+
+20. Trend Line Break & Third Touch Strategy
+
+What It Is and Other Names Used
+
+Also referred to as Trend Lines, Third Touch, Counter Trend Line Breaks, and
+Trend Line Liquidity.
+
+A classic structural trend-following and breakout methodology. It involves
+drawing objective trend lines across swing highs or lows on 4-hour charts,
+waiting for the third structural touch to initiate continuation trades, or
+waiting for a counter-trend line break to signal a trend resumption.
+
+Market Conditions to Use It and to Avoid It
+
+Use during clear, established trending market regimes.
+
+Avoid during messy, sideways, range-bound consolidation where trend lines cannot
+be drawn cleanly without cutting through candle bodies.
+
+Instruments
+
+Gold (XAUUSD), US30, and currency pairs.
+
+Timeframes
+
+4-hour chart for structural trend-line mapping and anchor points; 15-minute
+and 5-minute charts for entry execution.
+
+Days and Exact Times with the Time Zone
+
+Active across London and New York sessions.
+
+What to Mark on the Chart
+
+  - Major trend lines connecting at least two prior swing points (drawn either
+    across candle bodies or wick tips).
+  - The Third Touch point.
+  - Counter-trend lines drawn across corrective pullbacks.
+
+The Entry Step by Step
+
+  - Third Touch Continuation:
+    1.  Identify an established trend line with two confirmed touches.
+    2.  Wait for price to pull back and touch the trend line for the third time.
+    3.  Enter in the direction of the macro trend upon confirmation of a
+        rejection candle.
+  - Counter-Trend Line Breakout:
+    1.  In a bullish market, wait for price to initiate a corrective downward
+        pullback.
+    2.  Draw a counter-trend line across the descending swing highs of the
+        pullback.
+    3.  When price breaks cleanly above the counter-trend line, enter long
+        immediately.
+
+The Stop Loss
+
+Placed below the swing low of the third touch (for longs) or above the swing
+high (for shorts).
+
+The Take Profit
+
+Previous swing high/low, Daily Pivots, or extended structural Fibonacci levels.
+
+Trade Management
+
+Move stop loss to break even once price breaks local market structure in the
+trade direction.
+
+When to Cancel or Exit Early
+
+Cancel if price breaks through the trend line and closes on the opposite side,
+invalidating structural support/resistance.
+
+Position Size and Risk
+
+Standard account risk of 1% to 2% per trade.
+
+Tools and Settings
+
+  - Trend line drawing tool on 4-hour charts.
+  - Brian's proprietary trend line indicator (referenced but not detailed).
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: Minimum 3 touches for validation; 4-hour timeframe for macro
+    lines.
+  - This trade only: "Analyzed 30 charts on the 4-hour"; "Within seconds I’m up
+    like 80,000 rand."
+
+Results the Mentors Quote
+
+  - "The easiest money I’ve ever made was trading trend lines."
+  - "That’s the third play with the third touch."
+
+Tips
+
+  - "Don't sleep on trend lines."
+  - "Do not look for sells when markets are bullish and buys when markets are
+    bearish. Use counter-trend lines to join the trend."
+
+Judgment Calls
+
+  - Deciding whether to anchor trend lines strictly to wick extremes or candle
+    bodies.
+
+Conflicts
+
+Mentors disagree on whether trend lines should be drawn on candle bodies or
+candle wicks.
+
+What Is Still Missing
+
+  - Strict mathematical definition of what constitutes a confirmed swing point
+    for anchoring lines.
+
+Appearances and Confidence Level
+
+Appeared in 8 sessions. The third-touch and counter-trend break concepts are
+standard. Confidence level: Medium.
+
+Best Quotes
+
+  - "The craziest thing is we analyzed 30 charts on the 4-hour, we drew our
+    trend lines... third touch, that was the play."
+  - "Wait for a counter trend line break and then buy."
+
+Flagged Joking Remarks
+
+Mentors joking that "everything became a flag" or that trend lines are "retro
+trading" are humor.
+
+21. Specific Instrument Plays & Swing Holds
+
+What It Is and Other Names Used
+
+This section compiles distinct, recurring setups tied to specific individual
+instruments:
+
+  - Gold Swing / Long-Term Hold (Investor Mode).
+  - DAX Opening Range & VWAP Trade.
+  - GBPJPY (GJ) 30-Minute Breakout.
+  - Dollar Index (DXY) Anchor Play.
+  - Bitcoin (BTC) Yearly S1 / 44,222 Macro Play.
+  - Bonang 750-Point US30 Trade.
+
+Market Conditions to Use It and to Avoid It
+
+  - Gold Swing: Macro bullish trends; hold through multi-day pullbacks.
+  - DAX Open: First 15 minutes of the London cash open; avoid during bank
+    holidays.
+  - GBPJPY 30-Minute: Trending or high-momentum London sessions; avoid during
+    low-volume Asian drift.
+  - DXY Anchor: Directional dollar trends; avoid during indecisive FOMC rate
+    decisions.
+  - BTC Macro: Long-term bearish/consolidation structures below key pivots.
+
+Instruments
+
+Gold (XAUUSD), DAX (German 30/40), GBPJPY (GJ), US Dollar Index (DXY), Bitcoin
+(BTC), and US30.
+
+Timeframes
+
+  - Gold Swing: Daily and Weekly charts.
+  - DAX Open: 15-minute and 5-minute charts.
+  - GBPJPY: 30-minute chart strictly.
+  - DXY: Daily and 4-hour charts.
+  - BTC: Weekly and Daily charts.
+
+Days and Exact Times with the Time Zone
+
+  - DAX Open: London open at 9:00 a.m. SAST (8:00 a.m. London).
+  - GBPJPY: 30-minute candle closes throughout London and New York.
+  - Gold Swing: Continuous holding over days or weeks.
+
+What to Mark on the Chart
+
+  - DAX: First 15-minute opening range box, London VWAP, Current Day VWAP, Daily
+    Pivot.
+  - GBPJPY: 30-minute candle high and low, Quarter Pip levels
+    (192.500, 195.000).
+  - DXY: 97.000 and 98.000 psychological targets, Monthly Pivot.
+  - BTC: Yearly S1, Macro Anchored VWAP, 44,222 level.
+
+The Entry Step by Step
+
+  - DAX Opening Range Trade:
+    1.  Wait for the first 15 minutes of the London open to establish the high
+        and low.
+    2.  If the 15-minute candle closes bullish above the range and VWAP sits
+        outside the box, enter long.
+    3.  If price breaks low and VWAP sits inside, look for mean-reversion
+        shorts.
+  - GBPJPY 30-Minute Breakout:
+    1.  Wait for a 30-minute candle to close cleanly below support (for shorts)
+        or above resistance (for longs).
+    2.  Place a pending Sell Stop at the low of the 30-minute candle (or Buy
+        Stop at the high).
+    3.  Enter immediately when price breaks the candle extreme.
+  - Gold Swing:
+    1.  Identify higher-timeframe bullish daily/weekly market structure.
+    2.  Enter long on dips into daily support or 200 EMA.
+    3.  Disable short-term chart notifications and hold for macro targets.
+
+The Stop Loss
+
+  - DAX: Stated as 80 to 90 points.
+  - GBPJPY: Strict fixed 30-pip stop loss placed above/below the setup candle.
+  - Gold Swing: Wide discretionary stop (e.g., 200 to 300 pips) or mental stop.
+
+The Take Profit
+
+  - DAX: 1:1 risk-to-reward ratio, or targeting London VWAP / 250 pips.
+  - GBPJPY: 10-pip scalp target (TP1), running to current daily extremes or 30
+    pips.
+  - Gold Swing: Macro targets (3344, 3400, 3500, 37000).
+  - DXY: 97.000 macro target.
+  - BTC: 44,222 macro downside target.
+  - US30: 750 points fixed target (Bonang).
+
+Trade Management
+
+  - DAX: If price consolidates for 13 minutes without moving, exit immediately.
+    Move stop to break even at VWAP.
+  - GBPJPY: Close 50% at 6 pips; close full at 10 pips in low volume; trail
+    runners.
+  - Gold Swing: Position trader mindset; hold through intraday noise; scale on
+    major pullbacks.
+
+When to Cancel or Exit Early
+
+  - DAX: Invalidate if price closes back inside the 15-minute opening range.
+  - GBPJPY: Invalidate if subsequent candle closes back inside the broken level
+    before triggering the pending stop.
+
+Position Size and Risk
+
+  - GBPJPY: Standard 1% account risk.
+  - Gold Swing: Reduced position sizing (0.25% to 0.5%) to accommodate wide
+    macro stops.
+  - 750-Point US30: Risk calculated at 1.7% to 1.8% of account equity with no
+    break-even adjustment.
+
+Tools and Settings
+
+  - 30-minute charts (GBPJPY).
+  - 15-minute opening range box and VWAP (DAX).
+  - Daily/Weekly charts (Gold Swing / BTC / DXY).
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: GJ 30-pip stop, 10-pip TP1; DAX first 15 minutes; DXY 97.000
+    level.
+  - This trade only: DAX 90-point stop, 250-pip target, 13-minute
+    exit; 750-point US30 TP; BTC 44,222 target; Gold 3344/3500 targets.
+
+Results the Mentors Quote
+
+  - "A little daxi for the boys... we got paid."
+  - "I'm an investor on gold... holding those longs from Friday, going
+    for 3500."
+  - "Sell stopping GJ at 192.229, stop loss 30 pips."
+
+Tips
+
+  - "Set an alert, switch the chart off. Don't micromanage position trades."
+  - "DAX and NAS are the same thing; trade them with the same respect."
+
+Judgment Calls
+
+  - Deciding whether market conditions on GJ are too low-volume to justify
+    holding past 10 pips.
+
+Conflicts
+
+Day-trading scalpers advocate cutting trades within 5 minutes, while swing
+mentors advocate holding Gold over weeks. Both coexist as separate operational
+styles.
+
+What Is Still Missing
+
+  - Complete rule set for the 750-point US30 entry mechanism.
+
+Appearances and Confidence Level
+
+Appeared across more than 20 sessions. GBPJPY and DAX rules are highly specific.
+Confidence level: High for GBPJPY/DAX; Medium for macro swings.
+
+Best Quotes
+
+  - "Sell stopping GJ at 192 229. Stop loss 30 pips... TP1 will be 10 and then
+    TP2 will be the flat body."
+  - "I am an investor on gold holding in those long positions... set an alert,
+    switch the chart off."
+
+Flagged Joking Remarks
+
+Mentors joking about "Gold target 37,000" or calling themselves "institutional
+investors" while holding 0.01 micro lots.
+
+22. Automated Bots, EAs & Commercial Products
+
+What It Is and Other Names Used
+
+This section compiles all references to automated expert advisors (EAs) and
+commercial algorithmic systems developed by or associated with the mentors:
+
+  - Gold Sentinel / Gold Scalper / IN2000 Improved EA.
+  - Asia Automation / Asian EA.
+  - NAS Sentinel / Sentinel EA / NAS Machine / New Naz Machine.
+  - NAS Investor / Investment Strats.
+
+These systems represent automated algorithmic software programmed to execute
+specific mechanical strategies without human intervention.
+
+Market Conditions to Use It and to Avoid It
+
+  - Gold Sentinel / Scalper: Operates in high-volatility Gold regimes. Mentors
+    explicitly mandate shutting the software off during extreme geopolitical
+    crises, war outbreaks, or major macroeconomic instability ("We shut it off
+    for this period... your money is safe").
+  - Asia Automation: Operates during Asian consolidation and mean reversion.
+  - NAS Investor: Long-term equity index accumulation.
+
+Instruments
+
+Gold (XAUUSD) and NASDAQ (NAS100).
+
+Timeframes
+
+Operates in automated environments linked to MetaTrader 4 and MetaTrader 5
+(MT4/MT5). Intraday scalping engines run on 1-minute and 5-minute charts.
+
+Days and Exact Times with the Time Zone
+
+Asia Automation runs during the Asian session. Gold Sentinel operates intraday.
+Specific server execution schedules are embedded within the software.
+
+What to Mark on the Chart
+
+Automated systems execute directly via API/terminal; manual chart markings are
+not required.
+
+The Entry Step by Step
+
+Internal source code is proprietary and not fully disclosed in the transcripts.
+The following mechanical characteristics are explicitly described:
+
+  - Gold Sentinel: Automatically identifies pullbacks to the 200 EMA and
+    momentum shifts from bearish to bullish, stacking into a maximum of three
+    positions.
+  - Asia Automation: Automatically trades the sweep and rejection of Asian
+    session boundaries.
+  - NAS Investor: Automated trend-following investment model.
+
+The Stop Loss
+
+  - Gold Sentinel: Automated dynamic stop loss.
+  - High-risk EA discussion: In one session, mentors state that automated
+    testing ran without stop losses because trades consistently hit TP after
+    drawdown, though standard product releases feature embedded risk caps.
+
+The Take Profit
+
+  - Pre-programmed multi-target take profits (TP1, TP2, TP3, TP4).
+  - 2R and 2.5R target examples cited on forward-tested accounts.
+
+Trade Management
+
+  - Maximum three positions: Gold Sentinel stacks into a maximum of 3 entries
+    during favorable setups.
+  - Automated breakeven and trailing-stop algorithms.
+  - Geopolitical shut-off: Manual override to deactivate automated trading
+    during macro crises.
+
+When to Cancel or Exit Early
+
+Automated risk protocols handle invalidations. Software is manually paused
+during bank holidays and war events.
+
+Position Size and Risk
+
+  - 1% risk per trade on forward-tested accounts.
+  - Proprietary leverage guidelines: Mentors warn against using high leverage
+    with EAs.
+
+Tools and Settings
+
+  - MetaTrader 4 / MetaTrader 5 terminal.
+  - VPS (Virtual Private Server) for continuous execution.
+  - Broker integration: Exclusively linked to XM broker feeds for specific
+    rebate programs ($5 back per lot).
+
+Numbers Labelled as Standing Rule or This Trade Only
+
+  - Standing rules: Maximum 3 stacked positions on Gold Sentinel; Shut off
+    during wars/crises; 1% standard risk.
+  - Stated data/claims:
+      - Gold Sentinel: Profit factor 2.25; 73% to 74% win rate; profit
+        factor 1.75; 146 trades in 8 weeks; maximum drawdown 8.59%.
+      - Asian EA: Profit factor 2.45.
+      - NAS Investor: 75% win rate; 62% return over 4 months; max drawdown 7%;
+        max consecutive losses 2; average 15.5% per month.
+      - Forward test: 12% gain in first month risking 1%.
+
+Results the Mentors Quote
+
+  - "Gold Sentinel caught this trade and he TP."
+  - "73 just under that 74% winning percentage profit factor 1.75... 146 trades
+    in 8 weeks... 8.59% draw down."
+  - "Asian EA runs at about 2.45 profit factor."
+
+Tips
+
+  - "Will it make you an overnight millionaire? No. Will it take losses? Yes.
+    Will there be periods of drawdown? Yes. But if you stick with it, high
+    probability of profitability."
+  - "The issue is not the system; the issue is us as humans."
+
+Judgment Calls
+
+  - Deciding when geopolitical or news risks warrant manually deactivating the
+    automated EA.
+
+Conflicts
+
+Mentors praise their automated EAs while frequently stating in general advice
+that "there are no good EAs" and "algorithmic trading will wreck beginners."
+
+What Is Still Missing
+
+  - Complete mathematical entry and exit source code for all automated systems.
+  - Specific indicator parameters embedded inside the compiled EX4/EX5 files.
+
+Appearances and Confidence Level
+
+Appeared in over 15 sessions across all report bundles. Performance claims and
+operational rules (max 3 positions, shut off in wars) are clear, but underlying
+algorithms are proprietary products. Confidence level: Low for manual robot
+reproduction; High for software existence and quoted performance stats.
+
+Best Quotes
+
+  - "Did we code a EA that caught this trade and he TP? Yes. Gold Sentinel."
+  - "We shut it off for this period. It doesn’t do anything. Your money is
+    safe."
+
+Flagged Joking Remarks
+
+Mentors joking about "the gold sentinel is this magical magical thing" and
+claiming an EA will "allow you to trade from a yacht in Miami."
+
+23. Named But Incompletely Defined Strategies & Banter
+
+This section documents all strategies, setups, patterns, and methods that are
+explicitly named across the transcripts but lack sufficient mechanical rules to
+program an automated trading robot.
+
+Puff Adder / Pufferino
+
+  - Other names: Puff Adder, Pufferino, Puff Daddy, The Puff Out of Play.
+  - Stated rules: Mentioned in 8 sessions on Gold as a signal setup ("the puff
+    adder just gave a signal"). No entry, stop, or target rules are stated.
+  - Confidence level: Low.
+
+Senate Tech / New Tech
+
+  - Other names: Senate Tech, New Tech, Adrian Newey Tech.
+  - Stated rules: Described on German 30 (DAX) and Gold. Step 1: Mark a
+    designated support level. Step 2: Wait for a 15-minute candle to tap into
+    it. Step 3: Wait for a 15-minute bullish engulfing candle to close. Enter
+    long targeting the session Point of Control. Stop loss is not defined.
+  - Confidence level: Medium-Low.
+
+Tory Trades / Tori Explory
+
+  - Other names: Tory Trades, Tori Explory, Tory Trades Levels, WWTD.
+  - Stated rules: Uses linear regression channels and counter-trend lines on
+    Gold. Bearish continuations are expected while price trades below the
+    counter-trend line. Entries taken at demand areas. Exact triggers, stops,
+    and targets are missing.
+  - Confidence level: Low.
+
+Big Dreamhouse (BDH)
+
+  - Other names: Big Dreamhouse Strat, BDH, Bigger BDH, Small BDH.
+  - Stated rules: Mentioned on Gold on the 15-minute chart as a counter-trend
+    play. Acts as a "magnet for price," after which price "propels." Mentors
+    note: "Don’t worry about the small BDH." All rules missing.
+  - Confidence level: Low.
+
+GlobeEx / Gloveex
+
+  - Stated rules: Listed as a setup in Project G. Mentors state it is designed
+    for ranging markets but gets demolished in trending markets. No rules given.
+  - Confidence level: Low.
+
+T Triple S (The Stupid Simple Strat)
+
+  - Stated rules: Described as a simplified evolution: "we have evolved to using
+    three lines... I don't mark levels anymore." What the three lines represent
+    is not disclosed.
+  - Confidence level: Low.
+
+McNugget / Three-Piece McNugget
+
+  - Stated rules: A breakout variation on NASDAQ on the 15-minute chart. Entry
+    taken at Asia highs. Stop loss is the Average Daily Range. Take profit is
+    placed above the previous daily high to capture wicks.
+  - Confidence level: Low.
+
+CRT (Candle Range Theory / 9:00 Hourly Candle Box)
+
+  - Stated rules: Draw a rectangle box around the 9:00 a.m. 1-hour candle. Use
+    the box boundaries as support or rejection zones, similar to a mini Asia
+    range. Invented live on stream; mentors explicitly noted they were
+    experimenting.
+  - Confidence level: Low (Experimental).
+
+Phoenix / Scaling In
+
+  - Stated rules: A scaling-in hedging method used historically. Mentioned in
+    connection with FTMO one-sided betting rules. Mentors state they "retired
+    the Phoenix because it was creating tax issues."
+  - Confidence level: Very Low.
+
+714 Method
+
+  - Stated rules: Mentioned by name only as a "messiah strategy." One mentor
+    jokes about an elevator pitch. No rules given.
+  - Confidence level: Very Low.
+
+Linda Theory / Linda Move
+
+  - Stated rules: Mentioned as "a very perfect Linda move" on NASDAQ. No rules
+    given.
+  - Confidence level: Very Low.
+
+B R A I N Strat
+
+  - Stated rules: Mentioned as being combined with the OES strategy, but "few
+    people can maintain the link." No rules given.
+  - Confidence level: Very Low.
+
+VW Squeeze / Squizzle Pattern
+
+  - Stated rules: Mentioned as a coiling/consolidation squeeze pattern before a
+    breakout on indices. No rules given.
+  - Confidence level: Low.
+
+Uterus Pattern / Urus Pattern
+
+  - Stated rules: Pattern mentioned on US30/NASDAQ that "might potentially break
+    out." Likely a transcription error for a chart pattern or car joke.
+  - Confidence level: Very Low.
+
+1-2-3 Trade Management
+
+  - Stated rules: Risk 1 unit, move stop to break even at 1 unit of profit, let
+    the trade run for 3 units of profit ("one, two, three. One, two, one. Break
+    even and then you let the one two three happen").
+  - Confidence level: Medium (as a management rule).
+
+Gap Strat / Mind the Gap
+
+  - Stated rules: Trade entering on Friday targeting unfilled price gaps. No
+    rules given.
+  - Confidence level: Low.
+
+Retake, 15-Minute Shuffle, $5 Grid (Initial), Cribbo Trade
+
+  - Stated rules: Mentions of older concepts, video titles, or community
+    nicknames. All rules missing.
+  - Confidence level: Very Low.
+
+4 to 4:30 Strat
+
+  - Stated rules: Mentioned on NASDAQ. One report says wait for breakout and
+    retest between 4:00 and 4:30. Another says do not wait for a retest, just
+    take the breakout and rip. Time zone, stops, and targets missing.
+  - Confidence level: Low (Direct Conflict).
+
+Falling Knife Strat
+
+  - Stated rules: Reversal play on London lows. Step 1: London creates a low.
+    Step 2: The low is swept. Step 3: Price moves strongly away from the low and
+    closes back inside the London opening range. Enter long. Stops and targets
+    missing.
+  - Confidence level: Low.
+
+Session Low Reversal / Buy Reversal
+
+  - Stated rules: At session low, wait for a bearish candle down that looks like
+    a minor break of structure (trapping breakout traders), followed immediately
+    by a bullish engulfing candle. Enter long.
+  - Confidence level: Low.
+
+Intra-Range Trade
+
+  - Stated rules: If the opening range is 100 pips or wider, traders are
+    permitted to trade inside the range. If under 100 pips, wait for an external
+    breakout. Enter when a candle breaks outside and closes back inside,
+    followed by a rejection test.
+  - Confidence level: Low to Medium.
+
+Shuffling of Assets
+
+  - Stated rules: Macro bias concept: long-term Gold investors rotating profits
+    into US equities. Used to maintain bullish indices and bearish Gold bias.
+  - Confidence level: Low.
+
+Santa Rally / Seasonal Equities
+
+  - Stated rules: Historical tendency for equities to rally during the last week
+    of December and the first week of January.
+  - Confidence level: Low (Seasonal Tendency).
+
+90-Day Plan (Marketing Banter)
+
+  - Explicitly flagged as a running joke and scam trope mocked by the mentors.
+    Not a trading strategy.
+
+Set and Forget (Joke)
+
+  - Explicitly flagged as a joke: "You set and you forget to place your stop
+    loss." Not a trading strategy.
+
+Trading with Faith (Non-Trading Routine)
+
+  - Dedicated devotional, Scripture reading, and prayer sessions conducted prior
+    to trading streams. Non-trading content.
+
+Strategy Selection Guide
+
+This guide compiles every rule, heuristic, and metric stated across the reports
+for selecting strategies, evaluating market conditions, and determining when to
+stand aside.
+
+How to Tell a Trending Day from a Ranging Day
+
+The reports establish clear objective criteria and judgment calls to distinguish
+market regimes:
+
+Objective Structural Rules
+
+  - Acceptance Outside Value Area: If price breaks and sustains a candle close
+    outside the previous day's Value Area (VAH or VAL), the market is in a
+    trending regime. If price remains within the Value Area, it is in a ranging
+    regime.
+  - Pivot Expansion: If price breaks through Daily S1 or Daily R1 and holds the
+    retest, the probability of a trending day is high, sequentially targeting
+    S2/S3 or R2/R3. If price oscillates around the central Daily Pivot, expect a
+    range-bound day.
+  - Average Daily Range (ADR) Expansion: If price breaks the first ADR / first
+    standard deviation and holds, expect a trend day expanding into Two Standard
+    Deviations.
+  - The 200 EMA Alignment: When price is cleanly separated above or below
+    the 200 EMA across multiple timeframes (5-minute, 15-minute, 1-hour), trend
+    rules apply.
+  - Historical Regime Alternation: "Big range days equal small range days. After
+    a massive expansion day, expect consolidation and range-bound chop. After
+    compressed small range days, expect an explosive trend day."
+
+Judgment Calls
+
+  - Candle Overlap: If candles are overlapping with prominent upper and lower
+    wicks, mentors declare "chop city" and treat the market as ranging.
+  - Volume Profile Structure: A smooth, bell-shaped volume profile with volume
+    evenly distributed represents a balanced, ranging day. A profile with
+    elongated low-volume valleys and displaced high-volume nodes represents a
+    trend day.
+
+How to Decide Which Strategy to Use
+
+  - When Trending:
+      - Use the 4-Hour Play / OES Continuation to enter with 4-hour structural
+        breaks.
+      - Use the 200 EMA + 9/25 Crossover system.
+      - Use the Daily S1/S2 or R1/R2 Pivot Break-and-Retest strategy.
+      - Use the All-Time High Breakout Play if price is in uncharted territory.
+      - Use the Pre-Market ORB (SuperTrend 1.6 Box) to catch opening trend
+        displacement.
+  - When Ranging / Balanced:
+      - Use the Grabber / Reverse Grabber Kick to trade liquidity sweeps of Asia
+        extremes back to Equilibrium (EQ).
+      - Use the Session Volume Profile / Value Area strategy (buy VAL, sell VAH,
+        target POC).
+      - Use the VWAP / VWOP Mean-Reversion strategy (fade extensions back to the
+        VWAP baseline).
+      - Use the $5 Grids on Gold to trade between fixed boundaries.
+  - When Trading Market Opens:
+      - Use the Pre-Market ORB on NASDAQ at the New York cash open.
+      - Use the Cracker on US30 at the New York open (respecting the 90-second
+        rule).
+      - Use the DAX 15-Minute Opening Range Strategy at the London open.
+
+Which Sessions, Instruments, and Days Suit Which Strategy
+
+  - Asia Session:
+      - Active between 1:00 a.m. and 6:00 a.m. SAST.
+      - Generally treated as a range-building consolidation period. Used to mark
+        reference highs, lows, and EQ.
+      - Mentors trade Gold and occasionally USDJPY or AUD pairs; US indices are
+        avoided.
+  - London Session:
+      - Active between 8:30 a.m. and 11:30 a.m. SAST.
+      - Prime instruments: Gold (XAUUSD) and the DAX (German 30/40).
+      - Mentors explicitly establish a personal standing rule: "I do not trade
+        US indices in London; London is chop for indices. New York is where it's
+        at."
+  - New York Session:
+      - Active between 15:00 and 17:30 SAST (15:30 cash open).
+      - Prime instruments: US30, NASDAQ, and Gold.
+      - High-momentum breakout and continuation strategies (Cracker,
+        Pre-ORB, 513) thrive on New York opening volume.
+  - Day of the Week Biases:
+      - Mondays: Characterized by lower volume, false moves, or
+        opposite-direction traps ("Monday and Tuesday give you the opposite
+        move"). Multiple mentors maintain a standing journal rule to avoid
+        trading Mondays or reduce risk by 50%.
+      - Wednesdays: Identified as prime continuation days where weekly trends
+        expand.
+      - Thursdays: Highest statistical win-rate day quoted by mentors (e.g.,
+        "80% win rate on Thursdays").
+      - Fridays: Characterized by end-of-week profit taking, pullbacks, and
+        erratic month-end flows. Mentors enforce strict discipline, taking quick
+        scalps or standing aside to protect weekly profits ("Don’t spoil a
+        beautiful week on a Friday").
+
+When to Stand Aside Completely
+
+Traders and automated robots must stand aside under the following documented
+conditions:
+
+  - When price is trapped in the middle of a range, middle of the Asia range, or
+    directly on the Point of Control.
+  - On major bank holidays (US and UK bank holidays feature no streams and dead
+    volume).
+  - During high-impact macroeconomic releases (CPI, NFP, PPI, FOMC rate
+    decisions) on prop-firm accounts that prohibit news trading.
+  - When daily price action consists of overlapping, low-volume doji candles.
+  - When two consecutive stop losses have been hit in a session.
+  - If a trader is experiencing emotional distress, fatigue, or attempting to
+    revenge trade.
+  - "If there is no setup according to the playbook, sit on your hands. A
+    no-trade day is a winning day."
+
+General Rules and Tips
+
+This section compiles all universal risk, position sizing, execution, and
+psychological rules that appear across multiple reports.
+
+Risk Limits and Position Sizing Rules
+
+  - The 2% Prop-Firm Cap: Total open risk across any single instrument must
+    never exceed 2% of account equity on live funded accounts.
+  - Daily Drawdown Defense: Never exceed a 4% to 5% daily equity drawdown limit.
+    Hitting daily limits results in immediate platform disqualification.
+  - Conservative Default Risk: Mentors advise standard account risk
+    of 0.25%, 0.5%, or 1.0% per trade. New traders or traders in a drawdown
+    slump are instructed to drop risk to 0.25% to stay in the game.
+  - Small Personal Account Exception: On small personal accounts (e.g., 500
+    to 1,000 South African Rand), mentors note that traders realistically
+    risk 5% to 10% to build capital, but warn against scaling this habit to
+    funded accounts.
+  - Lot Size Calculation Formula: Position sizing must always be mathematically
+    calculated from the stop-loss distance: Dollar Risk Amount ÷ Stop Loss in
+    Points = Total Lot Size. When scaling into three positions, divide the lot
+    size by 3 and execute equal lots. Never maintain the same lot size when
+    switching to a wider stop loss.
+  - Contract Multiplier Awareness: Always account for broker contract size
+    specifications (e.g., Gold is standard 100 oz per lot; index CFD contract
+    sizes vary between 1, 10, and 100 per lot across brokers like XM, FTMO, and
+    Vault Markets).
+
+Daily Trade Limits and the "Two-Bullet" Rule
+
+  - The Two-Bullet Rule: Mentors operate with a strict maximum of two trades per
+    session (or two trades per day).
+  - Execution Protocol: If Trade 1 wins, the session is completed and profits
+    are banked ("one and done"). If Trade 1 loses, one more trade ("bullet two")
+    is permitted if a valid setup presents itself. If Trade 2 loses, terminate
+    trading immediately, close the terminal, and walk away.
+  - No Double Dipping: Never re-enter the same instrument in the same session
+    after being stopped out unless a formal opposite-side breakout setup
+    triggers.
+
+Trade Management and Breakeven Standards
+
+  - The 80% Breakeven Rule: In standard structural trades, move the stop loss to
+    break even once price covers 80% of the distance to the take-profit target.
+  - The 1:1 Breakeven Rule: In 1:2 or multi-target trades, move the stop loss to
+    break even immediately upon achieving a 1:1 risk-to-reward ratio.
+  - Partial Profit Taking: Close 50% to 80% of position volume at structural
+    boundaries (TP1, Point of Control, or Daily Flip) and let a 20% runner ride
+    with a risk-free stop.
+  - Stop Loss Integrity: Never widen a stop loss after entry. A wider stop loss
+    equals a zero stop loss. Never move stops prematurely ("like a pansy")
+    before structural thresholds are met.
+  - The 90-Second Rule (Cracker): In momentum scalps, if the position is not in
+    profit within 90 seconds, close immediately at market.
+
+Prop-Firm Compliance Guidelines
+
+  - News Trading Restrictions: On funded prop accounts, no market executions are
+    permitted within a 6-minute window (3 minutes before and 3 minutes after
+    red-folder economic news). Mentors recommend a 10-minute buffer (5 minutes
+    before and after).
+  - Holding Time Rules: Certain prop firms mandate holding positions for a
+    minimum of 10 minutes (prohibiting hyper-scalping).
+  - Consistency Rules: On platforms with consistency rules (e.g., 20% or 40%), a
+    trader's single largest winning day cannot account for more than the
+    specified percentage of total profit.
+  - Inactivity Clauses: Accounts must have active executions at least once
+    every 30 to 35 calendar days to prevent automated deactivation.
+  - Platform Hedging Prohibition: Never execute opposing positions on the same
+    instrument across two separate accounts under the same IP address.
+
+Mindset, Psychology, and Process
+
+  - Process Over Outcome: "Don't trade your P&L; trade the setup. You cannot
+    trade yesterday's P&L."
+  - Discipline: "The struggle is the signal. If you can't explain your trade to
+    someone else, you don't have a strategy."
+  - Emotional Detachment: Treat winning trades and losing trades with the exact
+    same emotional neutrality. Losses are simply the business cost of executing
+    an edge.
+  - Chart Time Discipline: "Don't sit in front of the charts all day. If you
+    stare at charts all day, you will eventually manufacture a trade that isn't
+    there."
+  - Independent Execution: Never copy trades blindly from streams or social
+    media channels. "Learn to become your own signal provider."
+
+Contradictions Across Strategy Sections
+
+  - Stop Loss vs. No Stop Loss: Bonang's Mathematics rejects the use of stop
+    losses in favor of equity scaling, directly contradicting the universal
+    prop-firm rule requiring hard stop losses on execution.
+  - Partials vs. Full TP: The MFX (Type setups) and general trade management
+    rules mandate taking partial profits and moving to break even, whereas
+    Bonang's Mathematics explicitly forbids partials ("TP is non-negotiable; you
+    don't do partials").
+  - Scalping vs. Position Holding: Miles (MFX) enforces taking 10 pips within 5
+    minutes, while swing mentors advocate holding Gold longs over weeks through
+    deep drawdowns.
+  - Breakeven Timing: General rules cite moving to break even at 80% of target
+    distance, while other sessions specify moving to break even at exactly 1:1
+    or 1R.
+
+Open Questions
+
+This section compiles every missing parameter, ambiguous definition, and
+unresolved question that must be mathematically defined before a software
+developer could program an automated trading robot.
+
+OES / OBS / 4-Hour Play Family
+
+  - What are the exact three mechanical conditions or "boxes" that must be
+    checked before execution?
+  - What does the acronym OES (or OBS/EES) stand for?
+  - In the 5-minute opening range model, what is the exact rule if both the high
+    and the low of the 5-minute candle are broken within the same subsequent
+    candle?
+  - What is the standardized stop-loss distance on Gold: a fixed 50 pips, a
+    structural zone boundary, or a 100-pip buffer?
+  - What is the exact time zone and server time for identifying the
+    opening 5-minute candle?
+
+The Cracker / Crack Attack
+
+  - What is the exact directional rule relative to the 200 EMA: does a 1-minute
+    candle close above the 200 EMA trigger a buy or a sell?
+  - What is the exact mathematical formula used to establish the pre-market
+    trigger lines ("buys above here, sells below there")?
+  - Does the 90-second exit rule measure exact elapsed clock time from order
+    fill, or does it require waiting for the 90-second mark of a candle?
+  - What is the precise instrument universe: is it restricted strictly to US30,
+    or does it include NASDAQ and Gold?
+
+Grabber / Reverse Grabber Family
+
+  - What is the exact mathematical definition of the Equilibrium (EQ) level: is
+    it 50% of the prior daily range, 50% of the Asia session range, or 50% of a
+    specific 4-hour candle?
+  - What specific chart timeframe (1-minute, 5-minute, or 15-minute) must print
+    the candle close back inside the Asia range?
+  - What is the minimum and maximum permissible penetration depth (in
+    pips/points) for a valid sweep before it is considered an invalid trend
+    breakout?
+  - What constitutes an objective confirmation candle closing away from the EQ?
+
+Bonang’s Mathematics / Hybrid Math Strategy
+
+  - What is the exact mathematical formula used to derive Current Value (CV),
+    Previous Value (PRV), and the daily Take Profit (TP)?
+  - What is the authoritative institutional data source used for session close
+    numbers?
+  - What are the quantitative boundary formulas defining a "Daily Trading Zone"
+    versus an "Illegal Move"?
+  - How can an automated robot manage risk without a stop loss while complying
+    with prop-firm daily drawdown caps?
+  - What are the exact mathematical triggers for adding Trade 2 and Trade 3
+    during scaling?
+
+Opening Range Breakout (ORB) / Power Ranger Family
+
+  - What is the standardized duration of the opening range: 30 minutes
+    pre-market, 15 minutes cash open, or 5 minutes?
+  - What is the exact server clock time and time zone for drawing the pre-market
+    box?
+  - What specific ATR period accompanies the factor 1.6 setting on the
+    SuperTrend indicator?
+  - Does the Power Ranger require a 5-minute candle to touch the broken boundary
+    during the retest, or can the retest occur without physical contact?
+
+Average Daily Range (ADR) & Standard Deviation Scaling Model
+
+  - What is the exact candle-close confirmation rule required to execute scaled
+    Entries 1, 2, and 3?
+  - How is the stop loss handled if price only fills Entry 1 before reaching
+    the 75% ADR target?
+  - What is the exact formula for standard deviation bands: statistical standard
+    deviation of daily closes, or simple multiples of the 20-day ADR?
+  - What is the exact lot size adjustment formula for Gold contract multipliers
+    across different broker feeds?
+
+513 Strategy / Method
+
+  - What are the mathematical formulas defining each of the "Five Lines"?
+  - What specific timeframe candle close confirms entry at the 513 levels?
+  - Is entry executed via pending limit orders or market execution upon touching
+    the lines?
+  - What is the exact stop-loss distance for each individual instrument?
+
+200 EMA Rule & Moving Average Strategies
+
+  - Which timeframe's 200 EMA governs directional bias when the 5-minute chart
+    conflicts with the 1-hour or daily chart?
+  - What is the exact candle close condition required across the moving averages
+    to confirm a 9/25 crossover entry?
+  - Does the 200 EMA calculate from Close or OHLC/4?
+
+Asia Range / Asia High-Low Play Family
+
+  - What are the definitive start and end hours for the Asian range across all
+    daylight saving time shifts?
+  - What is the minimum breakout distance beyond the Asia high/low required to
+    trigger an entry?
+  - What exact candle-close timeframe is required for the Outside-Inside-Outside
+    (OI OI) setup?
+
+Pivots System
+
+  - What exact pivot formula is utilized: Standard Floor Pivots, Fibonacci
+    Pivots, or Camarilla Pivots?
+  - What timeframe candle close confirms that a pivot level has "held" as
+    support or resistance?
+
+Volume Profile & Point of Control
+
+  - What volume threshold or percentage delta confirms that an "iceberg" has
+    held or absorbed price?
+  - What specific lookback period defines the Session Volume Profile: cash
+    market hours or the full 24-hour electronic session?
+
+Type Setups & MFX Scalping
+
+  - What are the exact visual and mathematical definitions of Type 1 (omitted
+    from transcripts)?
+  - What is the maximum allowable body and wick size defining a Type 5 "weak
+    pause candle"?
+  - In GBPJPY scalps, under what exact conditions should a position be held
+    beyond the 10-pip TP1 target?
+
+Iron 2000 Indicator
+
+  - What are the underlying mathematical formulas, periods, and parameters
+    embedded within the Iron 2000 indicator script?
+  - What are the precise algorithmic filter settings (Filter ON vs. Filter OFF)?
+
+ICT / SMC Concepts & Inverse Fair Value Gap
+
+  - What is the minimum pip/point gap size required to constitute a valid Fair
+    Value Gap on index charts?
+  - Does an IFVG polarity flip require a 2-minute candle body close beyond the
+    gap, or does a wick touch suffice?
+
+$5 Grids Strategy
+
+  - What specific candlestick pattern confirms rejection at a $5 grid line
+    before entering?
+
+Ranking of Strategies by Completeness and Precision
+
+This ranking assesses every strategy documented in the reports based strictly on
+the completeness, precision, and objectivity of its execution rules (entry
+triggers, stop loss, take profit, and trade management). Strategies ranked at
+the top have clear mathematical or mechanical rules ready for automated
+algorithmic coding, while strategies at the bottom consist of conceptual
+commentary, discretionary advice, or marketing humor.
+
+1. Opening Range Breakout (ORB) / Pre-ORB / SuperTrend Box
+
+  - Why: Exceptionally clear mechanical parameters: 30-minute pre-market box,
+    breakout close execution, SuperTrend factor 1.6 trailing stop, immediate
+    invalidation cut upon candle close inside box, and strict two-bullet daily
+    maximum.
+  - Status: Ready to be automated once server open time zone is confirmed.
+
+2. Average Daily Range (ADR) & Standard Deviation Scaling Model
+
+  - Why: Fully articulated mathematical framework: 20-day historical ADR
+    lookback, stop loss strictly fixed to ADR × 1.25, take profit strictly fixed
+    to 75% of ADR, equal lot sizing across a three-position scale-in, and
+    mathematically defined standard deviation targets.
+  - Status: Ready to be automated once entry candle triggers are standardized.
+
+3. $5 Grids Strategy (Gold)
+
+  - Why: Completely objective price geometry: fixed
+    5.00 horizontal grid intervals on Gold, entries near grid lines, stop losses placed beyond the 50% midpoint (2.50
+    / 25-35 pips), and fixed 50-pip (1:1) take profits.
+  - Status: Ready to be automated once a baseline entry confirmation candle is
+    selected.
+
+4. Fibonacci Scale-In / Four Quadrants Method
+
+  - Why: Exact mathematical position-sizing model: Fibonacci tool configured to
+    four equal 25% quadrants between entry and structural stop, equal lot sizes
+    per entry, decreasing risk progression (1%, 0.75%, 0.5%, 0.25%), and hard
+    stop at 100% Fib.
+  - Status: Ready to be automated as an execution engine.
+
+5. Type Candlestick Setups & MFX Scalping (GBPJPY / Gold)
+
+  - Why: Highly precise mechanical scalp rules: fixed 30-pip stop on GBPJPY,
+    fixed 60-pip stop on Gold, fixed 10-pip TP1 ("10 is 10"), option to
+    close 50% at 6 pips, and automated breakeven at TP1.
+  - Status: Ready to be automated once Type 2, 4, and 5 candle anatomy triggers
+    are coded.
+
+6. Pivots System (Daily S1/S2 and R1/R2 Break-and-Retest)
+
+  - Why: Objective mathematical level calculations: standard floor pivots,
+    sequential target progression (S1 break targets S2; R1 break targets R2),
+    and standardized breakeven rules at 80% to target.
+  - Status: Ready to be automated once the retest confirmation candle close is
+    defined.
+
+7. Grabber / Reverse Grabber Kick Family
+
+  - Why: Structured 3-step sequence: range retest, sweep beyond boundary, candle
+    close back inside range, and entry on rejection/hold at the 50% Equilibrium
+    (EQ). Features standard 30-pip stops and 1:2 targets.
+  - Status: Requires coding the EQ calculation and sweep depth thresholds before
+    automation.
+
+8. 200 EMA Rule & 9/25 Crossover Strategy
+
+  - Why: The 200 EMA provides an objective binary filter (Above = Buys only;
+    Below = Sells only). The 9/25 crossover variant contains mechanical
+    crossover entries, structural stops, 2R profit targets, and dynamic trailing
+    along the 9 MA.
+  - Status: Ready to be automated as a trend filter or standalone crossover
+    system.
+
+9. Daily Flip & Range Continuation
+
+  - Why: Highly objective reference line (daily open price) and clear
+    directional bias rules (trade above = bullish, trade below = bearish).
+    Target levels utilize prior daily boundaries.
+  - Status: Requires formalizing the bounce/rejection candle trigger.
+
+10. Power Ranger / 15-Minute Cash Open ORB
+
+  - Why: Clear range definition (first 15 minutes of open) and 5-minute retest
+    requirement targeting 1:3 R:R.
+  - Status: Lacks precise stop placement formulas and exact entry order
+    buffering.
+
+11. All-Time High (ATH) Breakout Play
+
+  - Why: Unambiguous rule (never short ATH; buy breakout close above bodily ATH
+    with 30-pip stops and 50-pip targets).
+  - Status: Needs objective volume delta filters to prevent automated execution
+    on false wick breaks.
+
+12. Volume Profile, POC, & Value Area Strategy
+
+  - Why: Mathematically sound Auction Market Theory levels (70% Value Area, POC
+    volume peak). Clear mean-reversion targets (VAH to POC, VAL to POC).
+  - Status: Lacks mechanical entry trigger criteria at the boundaries.
+
+13. VWAP / VWOP Trading Framework
+
+  - Why: Timeframe-independent volume-weighted benchmark with clear
+    break-and-retest continuation and mean-reversion rules, plus a 13-minute
+    stagnation exit rule.
+  - Status: Anchor priority rules and entry confirmation candles require
+    standardization.
+
+14. Inverse Fair Value Gap (IFVG) / ICT Concepts
+
+  - Why: Clear 2-minute chart execution rules on FVG polarity flips following
+    liquidity sweeps, targeting 1:2 R:R.
+  - Status: Needs algorithmic codification of what constitutes an institutional
+    displacement gap.
+
+15. The Cracker / Crack Attack
+
+  - Why: Has strict mechanical rules (60-pip stop, 120-pip target, 90-second
+    exit timer).
+  - Status: Cannot be automated until the fundamental conflict regarding 200 EMA
+    direction (buy vs. sell on close above) and the mathematical formulas for
+    pre-open barrier levels are resolved.
+
+16. OES / OBS / 4-Hour Play Family
+
+  - Why: Extremely popular across sessions, but suffers from competing
+    descriptions (opening 5-minute fade vs. 4-hour zone trend continuation) and
+    proprietary withheld rules ("three mechanical boxes").
+  - Status: Incomplete for full robotic automation.
+
+17. 513 Strategy / Method
+
+  - Why: Has clear risk rules (max 3 positions, 1 direction, 75% ADR target, 2%
+    risk limit), but the underlying script that plots the five lines is
+    proprietary and undefined.
+  - Status: Incomplete until the mathematical formulas for the five lines are
+    disclosed.
+
+18. Iron 2000 / IN2K Indicator Strategy
+
+  - Why: Provides automated visual buy/sell alerts and dynamic TP levels on
+    chart terminals.
+  - Status: Cannot be custom-coded into an independent robot because the
+    underlying indicator source code is proprietary.
+
+19. Bonang’s Mathematics / Hybrid Math Strategy
+
+  - Why: Contains extensive conceptual rules (value-to-value, CV magnet, 5%
+    daily loss cap, non-negotiable TP targets), but completely rejects stop
+    losses and withholds the mathematical calculation formulas.
+  - Status: Unusable for a mechanical trading robot in its current form.
+
+20. Trend Line Break & Third Touch Strategy
+
+  - Why: Standard price-action concepts (3 touches, counter-trend line breaks),
+    but lacks objective mathematical criteria for anchoring swing points.
+  - Status: Too discretionary for robotic execution without extensive
+    algorithmic geometry rules.
+
+21. Specific Instrument Macro Plays (Gold Swing, BTC 44,222, DXY)
+
+  - Why: Broad macro-economic targets and position-trader swing holdings without
+    standardized entry, stop-loss, or management rules.
+  - Status: Discretionary swing ideas; not robot-ready.
+
+22. Automated EAs (Gold Sentinel, Asian EA, NAS Investor)
+
+  - Why: Performance statistics and portfolio rules are cited, but complete
+    source code is commercial and proprietary.
+  - Status: External software products; cannot be replicated from text.
+
+23. Named But Incompletely Defined Setups (Puff Adder, Senate Tech, Tory Trades, BDH, GlobeEx, T Triple S, McNugget, CRT, Phoenix, 714, Linda Theory, etc.)
+
+  - Why: Mentioned only by name, as isolated trade observations, or with vast
+    structural gaps in entry, stop, and target rules.
+  - Status: Completely impossible to automate.
+
+24. Banter, Jokes, and Devotionals (90-Day Plan, Set and Forget, Trading with Faith)
+
+  - Why: Joking remarks, satirical banter, or non-trading devotional routines.
+  - Status: Excluded entirely from automation.

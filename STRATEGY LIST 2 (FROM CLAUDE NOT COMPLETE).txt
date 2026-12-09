@@ -1,0 +1,488 @@
+# Pass 1: Strategy Index (draft for your review)
+
+Built from all six files. Nothing here is a trading rule yet. This is only the list of distinct strategy families, their aliases, and where the files disagree on what a name even means. Entry criteria come in Pass 2.
+
+Coverage marks (A–F) show which files discuss the family, based on keyword counts, so treat them as a guide and not a proof.
+Files: **A** = 1ST_2GS_STRATEGY_LIST, **B** = 2GS_STRATEGIES_FROM_TRANSCRIPTS, **C** = MERGED_STRATS_FROM_TRANSCRIPTS, **D** = Master_Playbook_All_Strats_Merged, **E** = NOTEBOOK_LM_STRATEGY_EXTRACTION, **F** = STTRATEGY_LIST.
+
+## 1. Core families (to get full entry checklists in Pass 2)
+
+| ID | Family | Aliases found | Files | Preliminary status |
+|---|---|---|---|---|
+| F01 | **Grabber family** | Grabber, A-Tier Grabber, Reverse Grabber / Grabber Kick, EQ Grabber, Vienna Grabber, Grubber Kick (US30 3-rule box), Prophetic EQ, Grabber Sell | B C D E F | Best-agreed family. Core: Asia sweep, close back inside, EQ hold or rejection. |
+| F02 | **Asia range plays** | Asia High/Low, Asia sweep/fakeout, Asia breakout continuation, Asia High/Low + EQ, Asia low retest | A B C D E F | Very heavily discussed. Needs splitting into sweep/fakeout vs breakout. |
+| F03 | **OES / OBS / 4-Hour Play** | OES, OBS, OS, EES, "O yes", OES Special, One Entry System, 4-Hour Strat/Zones, Mechanical Three-Box, 4-Hour Flip and Retest | A B C D E F | Three different meanings (see section 2). |
+| F04 | **Power Ranger / Intra-Range** | Power Ranger, Black/Red Ranger, Intra-Range 100-pip range trade | B C D E F | File C calls it the only fully mechanical setup. |
+| F05 | **ORB / Pre-ORB / Opening Range** | 5M, 15M, 30M ORB, Pre-ORB with SuperTrend, SuperTrend/TikTok Box, Opening Range Framework, ORB reversal | A B C D E F | Well specified; durations and SuperTrend settings need reconciling. |
+| F06 | **Cracker** | Cracker, Crack Attack, Sniper Cracker, Cracker Extended, Teemo Cracker/Kibonaki, 70-Point Bang | A B C D E F | Conflicting definitions (see section 2). |
+| F07 | **200 EMA and moving averages** | 200 EMA rule, 5M 200 EMA "50 is 50", Gold 200 EMA, 9/25 EMA crossover, Genesis Wave, multi-timeframe 200 EMA | A B C D E F | Heavily covered; EMA settings stated in file C. |
+| F08 | **513** | 513, 513 Method/Entry/Script, 513A, Project 5130 | A B C D E F | Two different meanings (see section 2). |
+| F09 | **Daily Flip / daily bias / range fill** | Daily Flip, Daily Open Level, Range Fill, Gap Fill | A B C D E F | Well covered. |
+| F10 | **Pivots** | Daily, weekly, monthly, yearly R1/R2/S1/S2, S1→S2 break-retest, macro pivot bounce | A B C D E F | Well covered. |
+| F11 | **Volume profile / POC / Value Area / EQ** | Session volume profile, Value Area fade, VA breakout, trade away from POC, POC rejection, weekly POC | A B C D E F | Well covered. |
+| F12 | **VWAP / VWOP** | VWAP, VWOP, anchored VWAP, weekly VWAP, VWAP tick, VW Squeeze/Squizzle | A B C D E | VWOP and Squizzle are likely speech-to-text oddities; check. |
+| F13 | **ADR and standard deviation** | ADR pullback scale-in (3 positions), 2-SD extension, ADR Pivot System | B C D E F | Well specified. |
+| F14 | **Bonang value-to-value** | BFI, PRV, CV, TP, Mets, "1+1=TP", Key Zone | A B C D E F | Math-based; formulas may be incomplete. |
+| F15 | **All-Time High plays** | ATH breakout, ATH no-volume / weekly R1 rejection, ATH continuation, liquidity purge | B C D E | Two opposite versions (breakout vs rejection). |
+| F16 | **Prior-level sweeps and traps** | PDH/PDL failed breakout trap, previous daily high/low sweep reversal, session low reversal, wick fill, first pullback after trend | A B C E F | Medium coverage. |
+
+## 2. Where the files disagree on what a name means
+
+These need your decision or a "both" label in the final file. I will not pick one.
+
+1. **513.** File D says it is a scale-in method on five key daily levels with a maximum of three positions. Files A and E say it is a 5/13 EMA crossover plus pivot or Daily Flip confluence.
+2. **OES.** Meaning 1: fade the opening 5-minute candle (trade the opposite of whichever side breaks first). Meaning 2: 4-hour zone break and retest continuation. Meaning 3: a three-box mechanical checklist. Files A and E also expand OES as "Order Flow" strategy, which may be a guess by the AI that wrote the summary.
+3. **Cracker.** File D: a 1-minute New York open scalp with a 90-second invalidation rule. File F: three versions (200 EMA fade, 200 EMA continuation, wick breakout). File E: an opening-bell momentum burst with a 20–30 point stop. File A: an opening-range counter-sweep. File C: name only, no rules.
+4. **ATH plays.** File C has an ATH no-volume rejection at weekly R1, while files D and E have ATH breakout continuation.
+5. **Heat Seeker.** Appears in files B and C only, and file C says the name appears with no rules.
+
+## 3. Lower-evidence strategies (mostly one or two files)
+
+| Name | Files | Note |
+|---|---|---|
+| Iron 2000 / I2K / IN2K / Trade Filter indicator | B D E | Needs a proprietary indicator; probably not codable from transcripts. |
+| ICT / IFVG, Outside-Inside-Outside (OI OI) | D, F | Single-file detail. |
+| $5 Grids (Gold), Fibonacci scale-in, trend line third-touch, type candlestick / MFX scalping | D (mostly) | Not corroborated elsewhere. |
+| Gold Sentinel, KGO Liquidity Model, Big Dreamhouse (BDH), B R A I N Strat, Triple S, Santa Rally, One Trade Only | B (some C) | Mostly one file; BDH also in C and D. |
+| Heat Seeker | B, C | Name only. |
+
+## 4. Not strategies: route to the general rules section
+
+News avoidance and NFP rules, prop-firm drawdown, payout and one-sided-betting rules, "one true opportunity per day", ATR-based stop sizing, "don't marry a bias", emotionless / mechanical execution, and the faith and psychology material.
+
+## 5. Not strategies: use as test examples, not rules
+
+File C holds many individual trade examples by mentor (for example "Bonang's US30 Multiple-TP Sell", "Chris's Gold Long", "Keegan's US30 Short"). These are specific trades, not standing rules. In Pass 2 I'll use them only to check that the merged rules reproduce what happened.
+
+## 6. Questions for you before Pass 2
+
+1. Are the conflicts in section 2 real differences between mentors or years, or did the AI summaries mislabel things? If you know, tell me. If not, I'll keep both versions labelled.
+2. Should I include the lower-evidence strategies in section 3 in the final file, or only the 16 core families? My suggestion: include all, tagged by how many files agree.
+3. Do you want the mentors' names attached to rules (Chris, Keegan, Bonang, Ed)? Some files separate them, and rules may differ by mentor.
+
+
+
+
+# Pass 2: Merged Entry Criteria (draft)
+
+Aliases are treated as one strategy (for example Cracker = Crack Attack = Sniper Cracker; Grabber = A-Tier Grabber = Vienna Grabber). Entry criteria come first in every section, then pre-trade conditions, in-trade rules and exits.
+
+**How to read the tags**
+- **[SOLID]** stated the same way in all the files I read for that family.
+- **[VARIANT]** the files give different versions. Every version is kept and labelled. Nothing is picked for you.
+- **[ONE FILE]** stated in one file only.
+- **[GAP]** not stated anywhere. Left for backtesting.
+
+**Important caveat.** All six files are AI summaries of the same transcripts, and some were built from each other (the variants file and the master playbook share sources). Agreement between files is therefore weaker evidence than agreement between independent mentor sessions. Where a file counts sessions, I quote the count.
+
+Times are SAST where the files give them (London open 08:00–10:00, NY open 15:30–16:30).
+
+Files read in full for this pass: Master Playbook, Variants list, NotebookLM checklists, the Variants and pseudocode parts of the 1ST_2GS file. The two huge concatenated files (2GS_STRATEGIES and MERGED_STRATS) were only sampled by headings, so Pass 3 will check them against these entries.
+
+---
+
+## 1. Grabber (Grabber, Reverse Grabber / Grabber Kick, EQ Grabber, Vienna Grabber)
+
+**Instruments:** US30 and NAS100 most often; Gold, DAX, DXY also documented. **Timeframes:** 4H/daily for range and EQ; 15M/5M for sweep, close-back-inside and EQ tap; 1M occasionally.
+
+**Pre-trade (all must be true)**
+1. Range-bound or consolidation conditions, or right after an aggressive liquidity sweep that failed to continue. [SOLID]
+2. Not a strong one-way trend day where price never returns to equilibrium. [SOLID]
+3. Asia session high and low are marked; EQ (50% of the range) is marked. Asia hours: see conflict below. [SOLID, hours VARIANT]
+
+**Entry trigger (3-step sequence)**
+1. Price retests one of the Asia boundaries. [SOLID]
+2. Price sweeps beyond the Asia high or low, and a candle **closes back inside** the Asia range. A wick that stays outside does not count. [SOLID]
+3. EQ interaction decides the entry: [SOLID]
+   - **Standard Grabber (long):** after an Asia-low sweep and close back inside, price travels up to EQ. If EQ holds as support, enter long.
+   - **Standard Grabber (short):** mirror of the above, after an Asia-high sweep, if EQ holds as resistance.
+   - **Reverse Grabber / Grabber Kick:** after the sweep and close back inside, price rallies toward EQ and **rejects** under it. Enter short immediately on the rejection.
+   - **EQ Grabber (confirmation entry):** wait for the first confirming candle closing away from EQ before entering.
+
+**Grabber Sell (one file only)** [ONE FILE]: equal lows plus a close under EQ.
+
+**Grubber Kick, US30 3-rule box** [ONE FILE]: 15M for structure, 5M for execution; Asia range mapped 01:00–06:00 SAST; trade taken after 06:00; stop 30–35 points just beyond EQ (setup invalid if price re-crosses EQ).
+
+**Kill / cancel**
+- Price sweeps but keeps trading and closing outside the range. [SOLID]
+- Price trades through EQ with no rejection or confirmation candle. [SOLID]
+
+**During the trade**
+- Stop beyond the swing high (shorts) or swing low (longs) made by the sweep. [SOLID] Fixed sizes: 30 pips "normal" (4 sessions), 50–60 pips (3 sessions), 25 pips (trade-specific). [VARIANT]. NotebookLM: 30–40 pips on indices; its Asia-sweep card says 5–10 pips beyond the wick. [VARIANT]
+- Move to break-even at 1:1 or at 80% of the way to target. [SOLID, two triggers stated]
+- Partial at EQ or the first pivot, runner to the opposite boundary. [SOLID]
+
+**Exit / targets:** 1:1 first partial, 1:2 or 1:3 full. Structural targets: opposite Asia extreme, Daily S1/R1, previous daily high/low. [SOLID]
+
+**Risk:** 1–2% per trade, sized to the stop. [SOLID]
+
+**Gaps:** timeframe of the EQ confirmation candle; EQ definition when several ranges compete; minimum and maximum sweep depth. [GAP]
+
+---
+
+## 2. Asia Range Plays (sweep/fakeout, breakout continuation, OI-OI, Asia high/low + EQ)
+
+**Pre-trade**
+1. Trade London open or early New York, when volume expands out of the overnight range. [SOLID]
+2. Do not trade in the middle of the Asia range or during the Asia session itself. [SOLID]
+3. Skip if both Asia high and low have already been taken and price is chopping in the middle. [SOLID]
+4. Mark Asia high/low (highest and lowest wick), EQ, previous daily high/low, Daily Flip, daily pivots. [SOLID]
+5. Asia hours: 01:00–06:00 in 12 sessions, 00:00–05:00 in 2 sessions, ending 06:00 in 3 sessions. NotebookLM gives 00:00–08:00 SAST. [VARIANT]
+
+**Entry trigger: three versions, all kept** (session counts: continuation 14, fade 10)
+- **A. Breakout continuation:** a candle closes outside the range with volume. Close above Asia high: enter long (or wait for a retest of the high that holds as support). Close below Asia low: enter short (or retest of the low holding as resistance). [VARIANT]
+- **B. Sweep / fakeout mean reversion:** price breaks beyond the high or low, sweeps liquidity, fails to hold, and a candle closes back inside. Enter against the sweep, targeting EQ then the opposite Asia extreme. NotebookLM's checklist adds: M5 candle with a solid body back inside the range. [VARIANT]
+- **C. Outside-Inside-Outside (OI-OI):** candle 1 closes outside, candle 2 closes back inside, candle 3 closes outside again. Execute in the direction of candle 3. [ONE FILE]
+
+**During the trade**
+- Stop outside the breakout/sweep structure. Examples: 30 pips on index scalps, 50 pips Gold, 100 pips Gold in wide ranges. [VARIANT]
+- Break-even at EQ or at 80% of the way to target. If a breakout entry closes back inside the range, close it immediately. [SOLID]
+
+**Targets:** continuation: Daily R1/R2, previous daily high, 75% of ADR. Fade: EQ, opposite Asia extreme, daily pivot. [SOLID]
+
+**Gaps:** minimum breakout volume; what counts as "close with volume". [GAP]
+
+---
+
+## 3. OES / OBS / 4-Hour Play (three different meanings)
+
+Names seen: OES, OBS, OS, EES, "O yes", OES Special, One Entry System, 4-Hour Strat/Zones, Mechanical Three-Box.
+
+**Pre-trade**
+- Use when 4H structure has broken cleanly, or at the London/NY open when volume drives price into key zones. [SOLID]
+- Skip choppy days, bank holidays, pre-market consolidation; skip if price re-enters the Asia range or fails to hold outside a 4H zone. US indices should be avoided in London. [SOLID]
+- Mark: the 4H candle that broke structure (high, low, EQ), 4H supply/demand zones ("the gold ones"), the first 5M candle's high/low, Asia high/low, previous daily high/low, Daily Flip, pivots, 200 EMA, session volume profile. [SOLID]
+
+**Entry trigger: three versions, all kept**
+- **A. Opening 5-minute candle fade** (4 sessions): mark the first 5M candle's high and low after the open. Whichever side breaks first, trade the opposite. Quote: "whichever side breaks first, you do the opposite." [VARIANT]. Note: the variants file instead describes entering short on a break of the high and long on a break of the low, which is the same fade stated differently from the breakout's point of view.
+- **B. 4H zone continuation** (12+ sessions): establish 4H bias; wait for price to test the 4H zone or break out of the Asia range; confirm with a 5M or 15M close outside the range or bouncing off the zone. Bullish close above the level: long. Bearish close below: short. NotebookLM's checklist: price inside a pre-marked 4H zone, 5M order flow confirms rejection or break-retest, 5M candle closes with full body. [VARIANT]
+- **C. Mechanical three-box:** three proprietary criteria on 4H and lower-timeframe alignment; execute when all three are ticked. [GAP: the three boxes are never stated.]
+
+**Kill:** price fails to break the marked candle within the session window; closes back inside the breakout range; volume stalls and candles overlap. [SOLID]
+
+**During the trade:** stop 50 pips (6 sessions; 52–54 on Gold for spread), structural zone placement (5 sessions), or 100–200 pips (3 sessions). [VARIANT] Break-even at +50 pips (NotebookLM), 1:1, or 80% to target. Targets: 1:1 scalp, 1:2 standard, Daily R1/R2/S1/S2 or ADR, 100–200 pips for runners.
+
+**Gaps:** the full meaning of the acronym (file disagreement: "Orderflow Execution Setup" vs "Order Flow Entry Strategy"); exact clock times; what happens if both ends of the 5M candle break quickly. [GAP]
+
+---
+
+## 4. Power Ranger / Intra-Range
+
+**Pre-trade:** NotebookLM says rangebound conditions with a range of at least 100 pips. [ONE FILE] Avoid high-impact news days and holidays; do not trade while price is trapped inside the box. [SOLID]
+
+**Entry trigger**
+1. Mark the high and low of the first 15 minutes of the cash open. [SOLID across Playbook, Variants, NotebookLM; range length VARIANT, see ORB]
+2. On the 5M chart, wait for a candle to break out and close outside the range. [SOLID]
+3. Wait for the next 5M candle to retest the broken boundary and close in the breakout direction. [SOLID]
+4. Place a buy stop above the retest candle's high (longs) or a sell stop below its low (shorts). NotebookLM: stop order 2 pips past the retest rejection. [SOLID, offset ONE FILE]
+
+**Kill:** candle closes back inside the range; range larger than 100 pips; price chops without breaking out. [SOLID, 100-pip cap stated once as a cancel rule]
+
+**During the trade:** stop below the retest candle structure or beyond the opposite side of the range; NotebookLM says a fixed 40 pips. Trade-specific stops cited on NAS: 60, 70, 94, 150 points. [VARIANT] Target 1:3 (NotebookLM: fixed 120 pips). Provisional 2R, ADR boundary, or points (e.g. 308) are discretionary. [SOLID for 1:3]
+
+**Red/Black Ranger variants:** rules unclear in all files. [GAP]
+
+---
+
+## 5. ORB / Pre-ORB (SuperTrend box)
+
+**Pre-trade:** use on high-volume days with explosive open expected (after data or earnings). Sit out high-impact news days, holidays, choppy low-volume days. [SOLID]
+
+**Entry trigger (Pre-market SuperTrend ORB)**
+1. Draw a box around the 30-minute range before the open. [VARIANT on duration]
+2. Wait for a candle to close outside the box. Close above: buy. Close below: sell. No retest needed. [SOLID]
+3. Stop on the SuperTrend line, factor 1.6. [SOLID]
+4. If the breakout candle closes back inside the box, kill the trade immediately. [SOLID]
+5. Two-bullet rule: if trade 1 is stopped or killed, take trade 2 only on a breakout to the opposite side. Maximum two trades per session; if trade 2 fails, stop for the day. [SOLID]
+
+**Range duration conflict:** 30-minute pre-market (6 sessions), 15-minute open range (5 sessions), 5-minute range (2 sessions). NotebookLM also lists 2M, 5M, 15M and a 2-candle confirmation version. [VARIANT]
+
+**Cancel:** opening range larger than 100 pips; price chops sideways inside. [SOLID]
+
+**During the trade:** trail the stop behind the SuperTrend on every candle close. Target left open: winners ran 3R to 9R. Risk 1% per trade, or 0.5–1% per bullet. [SOLID]
+
+**Gaps:** SuperTrend ATR period; whether wick or body defines the box; the 100-pip cap's units on indices. [GAP]
+
+---
+
+## 6. Cracker (Crack Attack, Sniper Cracker, Cracker Extended, KBO/Teemo Cracker)
+
+**Pre-trade**
+- Use at high-momentum opens, especially the NY open (15:30 SAST). [SOLID]
+- Skip choppy days, days ahead of CPI/NFP, bank holidays. Skip if price breaks the pre-market level before the open. [SOLID]
+- Built for US30; also taken on NAS and Gold in four sessions. [VARIANT]
+- Mark: 200 EMA on the 1M, Asia high/low, EQ, previous 1M candle's wick, the pre-market buy/sell trigger levels. [SOLID]
+
+**Entry trigger: versions kept**
+- **A. 1M close above the 200 EMA = sell (fade)** (2 sessions). [VARIANT, directly contradicts B]
+- **B. 1M close above the 200 EMA = buy (continuation)** (2 sessions). [VARIANT]
+- **C. Wick breakout:** price closes under the previous 1M candle's bottom wick, go long. [ONE FILE]
+- **D. Pre-market barrier:** levels set before the open ("buys above here, sells below there"). If price breaks and closes past the level at the open, take market orders in that direction. [SOLID]
+- Cracker Extended Edition is not a new entry. It is the same entry where the mentor breaks the 90-second rule and holds. [SOLID]
+
+**Cancel:** no breakout in the first 5 minutes of the open; trigger level invalidated before the open. [SOLID]
+
+**During the trade**
+- Fixed 60 pip / 60 point stop (the one number all files agree on). [SOLID] NotebookLM also lists 20–30 points for a "fast Cracker". [ONE FILE]
+- **90-second rule:** if the trade is not in profit within 90 seconds, exit at market. [SOLID] Unclear whether it means a candle close or elapsed clock time. [GAP]
+- Break-even at 80% of target. [SOLID]
+
+**Targets:** 1:1 (60 pips) or 1:2 (120 pips); or EQ, Asia lows, or closing at 20/50/60 pips. Max two trades per day (one file). **Risk:** 0.5–2% per trade, lots computed on the 60-pip stop. [SOLID]
+
+---
+
+## 7. 200 EMA and Moving Averages
+
+**Pre-trade filter (applies to every strategy)** [SOLID]
+- Price above the 200 EMA: longs only. Price below: shorts only.
+- Avoid when price chops across the EMA or sits in the corridor between the 200 EMA and the Daily Flip.
+
+**Entry trigger**
+1. Wait for a pullback that tests and rejects the 200 EMA (or Daily Flip, or POC). [SOLID]
+2. Enter in the trend direction on a confirming candle close. NotebookLM ("50 is 50", 5M): a solid-bodied M5 candle closing away from the EMA. [SOLID, candle type ONE FILE]
+3. **9/25 crossover version:** price above the 200 EMA, 9 crosses bullishly above 25, enter long on the cross (25 MA can serve as a retest entry). [ONE FILE]
+
+**During the trade:** stop beyond the 200 EMA or below swing structure, or trailed on SuperTrend 1.6; NotebookLM: 50 pips (100 if ATR above 4.0). Exit if price closes on the other side of the 200 EMA. 9/25 version: minimum 2R, break-even at 1R, trail on the 9. "50 is 50": take 50 pips (or Daily R1/R2), fewer than two trades per day. [VARIANT between files]
+
+**Settings:** Length 200, source OHLC4, offset 0, type EMA, stated in one session; others use plain Close. [VARIANT]
+
+**Conflict:** standing rule says never buy below or sell above the 200 EMA, yet mentors take counter-trend scalps back to it ("aggressive plays"). [VARIANT]
+
+---
+
+## 8. 513 (two different meanings)
+
+- **Version 1: five-level scale-in** (Playbook, Variants). Bias from the daily candle. Mark five levels: Daily Flip, Point of Control, Asia high, Asia low, ADR boundaries. Bearish: wait for price to trade up into Asia highs or POC, then sell on rejection or a close back below. Bullish: wait for a drop into Asia lows or POC, then buy on rejection or a close back above. Add positions 2 and 3 on further pullbacks, same lot size, maximum three. Stop beyond the ADR boundary from the first entry (50 pips Gold, 60 points US30, 100 pips Gold, 310 points = ADR × 1.25). Target 75% of ADR or opposite Asia extreme or POC. Break-even at 80% of the way or 1:1. [SOLID within these files]
+- **Version 2: 5/13 EMA cross** (NotebookLM, 1ST_2GS): 5 EMA crossing 13 EMA plus pivot or Daily Flip and 200 EMA confluence. NotebookLM: M5 entry, stop 40–60 pips or swing low, target 75% ADR. [VARIANT, details thin]
+
+Avoid on inside days when both Asia extremes are taken and price returns to the middle. Cancel if volume fails to appear at the level. [SOLID]
+
+---
+
+## 9. Daily Flip / Range Fill
+
+**Entry trigger** [SOLID]
+1. Mark the Daily Flip (daily open price). Get bias from higher-timeframe structure.
+2. Bullish: price above the Flip, pull back, Flip holds as support, enter long (targets: previous daily high or Asia high).
+3. Bearish: price below the Flip, pull back, Flip holds as resistance, enter short (targets: previous daily low or Asia low).
+4. **Flip invalidation:** if price trades cleanly through the Flip and holds on the other side, bias flips.
+5. **Range fill:** if price re-enters an earlier range, trade the re-entry direction toward the opposite boundary.
+
+**Avoid:** choppy trade across the daily open with overlapping dojis. **Stop:** beyond the Flip or swing structure, 30–60 pips in examples. **Management:** break-even at POC or session high/low break; close if the Flip fails and price accepts volume on the wrong side. [SOLID]
+
+---
+
+## 10. Pivots (daily, weekly, monthly, yearly)
+
+**Entry trigger (break and retest)** [SOLID]
+- **Bearish:** price breaks below Daily S1, pulls back to retest from below, S1 holds as resistance: short, target S2. If S2 breaks and holds, hold or re-enter for S3.
+- **Bullish:** price breaks above Daily R1, retests from above, R1 holds as support: long, target R2, then R3 and R4.
+- **Macro pivot bounce:** price tests a weekly pivot or monthly S1 and prints a clean reversal rejection; enter toward the central pivot or opposite level.
+
+**Avoid:** narrow, range-bound days around the central pivot. **Stop:** beyond the retested pivot or swing (30–60 pips in examples). **Target:** the next pivot level in sequence. Standard pivots are used in practice, despite debate about Fibonacci and Camarilla. [SOLID]
+
+---
+
+## 11. Volume Profile / POC / Value Area / EQ
+
+**Entry trigger**
+- **Mean reversion (ranging days):** price tests VAL, rejects and closes back inside: long toward POC then VAH. Mirror at VAH. [SOLID]
+- **Breakout (trending days):** price breaks cleanly above VAH or below VAL, retests the boundary, and it holds: enter in the breakout direction toward the next volume node. [SOLID]
+- **Trade away from POC:** price consolidates on POC, then breaks out and structure shifts away. [SOLID]
+- **Never open a new entry while price sits directly on the POC.** [SOLID]
+- **ORB reversal using value area** (variants file, 1ST_2GS): within London (08:00–10:00) or NY (15:30–16:30) open with a 15M opening range set; price sweeps Asia high/low, PDH/PDL or OR high/low at VAH/VAL, POC or 200 EMA; a 5M engulfing candle against the sweep closes back inside the value area with CVD absorption; enter at market against the sweep. Stop at the wick extreme plus 2–5; TP1 at POC (50%), TP2 at the opposite value-area edge. [ONE FILE for the CVD rule]
+
+**Stop:** outside the opposite value-area boundary or beyond the swing. **Target:** POC first, then VAH/VAL or the next node.
+
+---
+
+## 12. VWAP / VWOP
+
+**Entry trigger** [SOLID]
+- **Mean reversion:** in a range, price extended from VWAP prints a reversal candle; enter toward VWAP.
+- **Break and retest:** price breaks decisively above current-day or London VWAP, retests from above, VWAP holds: long toward session highs or the next pivot. Mirror for shorts.
+- **DAX rule:** if VWAP is inside the opening range, look for reversals; continuations only once VWAP sits outside it.
+
+**Stop:** beyond swing structure or the opening-range box or the far side of VWAP (47–90 points in DAX examples). **Target:** VWAP, session high, previous daily high, or opposite standard-deviation band. 1:1 is common on DAX scalps. VWOP is probably a transcription of VWAP. [VARIANT: spelling]
+
+---
+
+## 13. ADR and Standard Deviation Scale-In
+
+**Entry trigger** [SOLID]
+1. Decide daily bias.
+2. Measure the 20-day ADR and average wicks.
+3. Bullish: wait for a pullback from the open into the average bottom wick zone, POC, or Daily Flip.
+4. Three equal-size positions: #1 near POC or the wick zone, #2 on a further pullback (e.g. 50-point steps or the next level), #3 at the deepest projected wick. The effective entry is the average price.
+5. **Two-SD extension** (second entry or trail): once price holds the first ADR / first standard deviation, enter or trail toward the second SD (double ADR). [ONE FILE]
+
+**Cancel:** the daily candle closes against bias; price breaches the opposite ADR boundary; POC/Flip fail. Avoid when price is already at or beyond the full ADR, on compressed inside days, and before big releases like CPI unless risk is reduced.
+
+**Stop = ADR × 1.25** (8 sessions) or average bottom wick × 1.5 (1 session). **Target = 75% of ADR**, or second SD on trend days. Break-even on all positions after the average price is in profit and at the Flip or 80% to target. Total risk with all three fills must stay within the account limit. [VARIANT only on the multiplier]
+
+---
+
+## 14. Bonang Value-to-Value (CV / PRV / TP)
+
+**Pre-trade**
+- Calculate the day's CV, PRV, Key Zone, trading-zone boundaries and TP from the closing and open data. The formulas themselves are not given. [GAP]
+- Bias: whether value was added or subtracted (net change). [SOLID within these files]
+- Avoid the NY opening bell transition and "illegal moves" outside the calculated range. If the TP has been met, stop trading that day. [SOLID]
+
+**Entry trigger:** longs from the Key Zone, support or PRV at a discount, never from the highs. Shorts from the Key Zone, resistance, or when CV aligns with resistance, never from the lows. Limit orders or market on entry into the zone. Scale: trade 1 at the first boundary, trade 2 at the second zone, trade 3 at the final Key Zone. Pending limits at the opposite TP projection are common. [SOLID within Bonang's material]
+
+**Targets:** TP1 = CV or PRV; TP2 = the calculated daily level. Close fully; no partials. **Stops:** Bonang says he uses none; on prop firms that require one he places wide structural stops. [VARIANT, direct conflict with the general risk rules]
+
+---
+
+## 15. All-Time High Plays
+
+- **Pre-trade:** hyper-bullish, high-volume regime; **never short an ATH**; skip low-volume probes that wick straight back. [SOLID]
+- **Breakout momentum:** price breaks the ATH; a 1M or 5M candle closes above the bodily high and above Daily R3; enter long. [ONE FILE]
+- **Break and retest:** break the ATH, pull back to retest it from above, enter long when it holds as support. [SOLID]
+- **Rejection version (one file):** a low-volume ATH at weekly R1 is faded. This contradicts the breakout versions and is kept as a separate [VARIANT].
+- **Stop:** 30 pips on Gold, 30–40 points on indices, beneath the breakout structure or wick. **Targets:** 50-pip scalp; runner 150–200 pips or Daily R4.
+
+---
+
+## Not yet done in Pass 2
+
+Lower-evidence strategies (Iron 2000, IFVG, $5 grids, Fibonacci quadrants, trend-line third touch, candlestick/MFX scalps, Gold Sentinel, BDH, KGO model, B R A I N, Triple S), and the general rules (risk caps, daily limits, news, prop-firm, session times). The big concatenated files still need a systematic check against these entries; that happens in Pass 3.
+
+
+# Pass 3: Conflicts, Gaps, General Rules and Remaining Strategies
+
+Same tags as Pass 2: **[SOLID]**, **[VARIANT]**, **[ONE FILE]**, **[GAP]**. Same caveat: the files are AI summaries of the same transcripts and are not independent confirmation of each other.
+
+This pass checked the Pass 2 entries against the two big concatenated files. They largely agree with the other four on the main rules (60-pip Cracker stop and 120 TP, two trades a day, Asia-hour confusion). They also showed one error in my Pass 2 draft, listed first.
+
+---
+
+## 1. Corrections to Pass 2
+
+| What | Fix |
+|---|---|
+| Power Ranger and Intra-Range were merged in the draft | They are different setups. Power Ranger is breakout then retest. Intra-Range is a false-break fade (break out, close back inside, reject the top, sell). Pass2 section 4 is corrected and 4b added. |
+| The "100 pips" number | For Intra-Range it is a **minimum** range size (and the mentor calls it arbitrary). For ORB it is a **maximum** opening range, above which the setup is cancelled. Do not reuse one number for both. |
+| Power Ranger stop and target | The MERGED file says the stop is vague and the target is "hold till the cows come home". The other files say 40 pips and 1:3 (120 pips). Now shown as a variant. |
+
+---
+
+## 2. Conflict register (every disagreement, nothing resolved)
+
+| # | Strategy | Versions found | Support | Why it matters | Suggested backtest |
+|---|---|---|---|---|---|
+| C1 | Cracker | 1M close above 200 EMA = **sell** vs = **buy** | 2 sessions each | The entry direction is opposite | Test both on the same data and compare |
+| C2 | Cracker | Built for US30 only vs also taken on NAS and Gold | 1 report vs 4 sessions | Which instruments to run | Run on US30, NAS, Gold separately |
+| C3 | Cracker | 90-second exit rule vs a prop firm with a **10-minute minimum hold** | One prop rule vs strategy rule | The bot may break the prop firm's rules | Check the firm's rules before running; test 90s vs a hold-longer variant |
+| C4 | Asia range | Continuation breakout vs sweep-and-fade | 14 vs 10 sessions | Opposite trades on the same level | Code as two separate strategies; do not blend |
+| C5 | Asia hours | 01:00–06:00 vs 00:00–05:00 vs ending 06:00 vs 00:00–08:00 | 12, 2, 3 sessions; one file says 00:00–08:00 SAST | Changes the high and low, so every level moves | Test 01:00–06:00 first (most support; MERGED says UTC+2, which is SAST) |
+| C6 | Grabber | Stop 30 pips vs 50–60 pips vs 5–10 pips beyond the wick vs 30–35 (Grubber Kick) | 4 vs 3 sessions; others one file | Stop size drives risk and win rate | Test 30, 50 and wick+5–10 |
+| C7 | Grabber | Break-even at 1:1 vs at 80% to target | Both stated | Changes win rate and average win | Test both |
+| C8 | OES | Fade the first 5M candle's break vs follow with a 4H zone vs mechanical three-box | 4 sessions vs 12+ vs unknown | Three different strategies under one name | Code A and B separately; C cannot be coded |
+| C9 | OES | Stop 50 pips (52–54 on Gold) vs structural vs 100–200 pips | 6, 5, 3 sessions | Risk per trade | Test all three |
+| C10 | ORB | Range 30 min vs 15 min vs 5 min (also 2M, 2-candle) | 6, 5, 2 sessions | The box changes | Test 30M and 15M first |
+| C11 | ORB vs Power Ranger | Enter on first close outside the box vs wait for a retest | By design | Different trade counts | Test both |
+| C12 | 513 | Five-level scale-in vs 5/13 EMA cross | Playbook and Variants vs NotebookLM and 1ST_2GS | Two unrelated systems | Code both separately |
+| C13 | 513 stop | 50 pips vs 100 pips vs ADR × 1.25 (310 points) | 3, 2, 4 sessions | Risk per trade | Test ADR-based vs fixed |
+| C14 | ADR | Stop = ADR × 1.25 vs average bottom wick × 1.5 | 8 vs 1 session | Stop size | Use ADR × 1.25 as the main test |
+| C15 | 200 EMA | "Never trade against it" vs counter-trend scalps toward it | Rule vs practice | Whether to allow counter-trend trades | Test with and without |
+| C16 | 200 EMA | Source OHLC4 vs Close | 1 session vs default | Changes the line slightly | Test both |
+| C17 | 200 EMA "50 is 50" | Fixed 50-pip stop and target (100-pip stop if ATR above 4.0) vs structural stop | NotebookLM vs Playbook | Stop and target size | Test fixed 50/50 against structural |
+| C18 | Bonang | "I don't use stop losses" vs a hard stop required by prop firms vs one report giving stops of 46268 and 23482 | Both stated in the same reports | The bot must have a stop; Bonang's method conflicts with that | Backtest with a wide stop and a stop-free version, and flag the drawdown |
+| C19 | Bonang | Full exit at TP, no partials vs partials and break-even elsewhere | Both stated | Exit logic | Test both |
+| C20 | General | Move to break-even vs "moving to break-even saved two stops and took away 20 wins" | One mentor each | Whether to use break-even at all | Test with and without |
+| C21 | General risk | 2% per trade vs 1% vs 0.5% | Stated by different mentors | Position size | Choose after backtests |
+| C22 | News | "Don't trade NFP/FOMC" vs "sometimes trade news for fun" | Personal choice | Whether to block news | Block high-impact news by default |
+| C23 | ATH | Never short ATH, buy breakouts vs fade a low-volume ATH at weekly R1 | Playbook/NotebookLM vs MERGED | Opposite directions | Test long-only ATH and rejection fade separately |
+| C24 | ATH | One mentor hesitates on ATH breakouts, others trade them | Personal view | None for the bot | None |
+| C25 | Gold stops | 30 pips vs 55–60 pips (61 for spread) | 1 vs 5 sessions (candlestick family) | Stop size | Test 30 and 60 |
+| C26 | Cracker extended | Same entry, but hold past 90 seconds | Management only | Not a new entry | Test as a management variant |
+| C27 | Mentor style | "10 is 10" scalps (10-pip TP) vs 1:2 or 3R targets | Within one mentor's method vs others mock it | Target size | Test 10-pip TP separately |
+
+---
+
+## 3. Gaps: not stated anywhere, to backtest or ask the mentors
+
+Highest priority (entry cannot be coded without these):
+1. **OES three-box criteria**: never stated.
+2. **Bonang's formulas** for CV, PRV, Key Zone, trading zone and TP: never stated, so this strategy cannot be coded.
+3. **Cracker pre-market barrier lines** ("buys above here, sells below there"): how they are calculated is not stated.
+4. **Daily Flip, Cracker triggers and BFI scripts** are described as proprietary (NotebookLM): the settings are not in the transcripts.
+5. **EQ rule** when several competing ranges exist (Grabber).
+6. **Definition of "close"**: body close or wick close; the files assume body.
+7. **Sweep depth** minimum and maximum for Grabber and Asia fades.
+8. **Confirmation candle timeframe** for the EQ Grabber.
+9. **Volume**: tick, real, or relative volume (for "close with volume" and ATH rules).
+10. **SuperTrend ATR period** (only the factor 1.6 is stated).
+
+Medium priority: exact session clock times for each setup; the 90-second rule as clock time vs candle close; whether the two-trade daily limit is per strategy or per day; the exact meaning of "first pullback", "healthy pullback" and "holds"; stop and target for Red/Black Ranger, Grabber Sell, Intra-Range.
+
+---
+
+## 4. General rules (apply across strategies)
+
+**Risk and sizing**
+- Maximum 2% risk per trade (prop contract rule); one mentor advises 0.5% for breathing room; Cracker 0.5–2%; ORB 1%. [VARIANT]
+- Position size is computed from the stop distance. [SOLID]
+- Scale-in strategies use equal lot sizes, and total risk with all fills must stay inside the limit. [SOLID]
+
+**Trade limits**
+- Two trades a day; "two bullets a session and you call it". [SOLID]
+- One instrument, one strategy, one session. [SOLID in the big file; one mentor]
+- "One trade only, no double dip": win or lose, the first trade is the day's trade, because profit factor did not improve with a second. Whether a "trade" includes scale-ins is not defined. [ONE FILE]
+- One true opportunity per day / strict entry zone rule. [ONE FILE]
+
+**Stops**
+- Always use a stop loss; "no stop loss" is a rule violation; "a wider stop loss is equal to a zero stop loss". [SOLID except Bonang, see C18]
+- Gold stops need a 2–5 pip buffer for spread (for example 52–55 instead of 50). [ONE FILE]
+- ATR-based stop sizing exists as a rule in one file. [ONE FILE]
+
+**News**
+- Do not trade FOMC; do not trade NFP; sit out high-impact news. No trading in London on NFP day. [SOLID, one mentor trades news for fun]
+- Do not trade indices in London. [SOLID]
+- Prop-firm news windows and a "Friday pullback" meta-rule exist but are thin. [ONE FILE]
+
+**Prop-firm rules that affect a bot** (from MERGED, B and NotebookLM)
+- Daily drawdown measured on equity at rollover; a daily cap of $2,500 on one firm; a 2.5% profit cap on one firm; a 10-minute minimum hold on one firm; "one-sided betting" (FTMO) is forbidden; soft breaches for over-leverage. [ONE FILE each]
+
+**Sessions and times (SAST)**
+- Asia range 01:00–06:00 (most support, but see C5). London open 08:00–10:00. NY open 15:30 (13:30 UTC), NY window 15:30–16:30. London Fix 11:30. [SOLID for NY open; others as noted]
+
+**Management**
+- Break-even at 80% of the way to target, or at 1R (see C7, C20). [VARIANT]
+- Journaling: one mentor avoids Mondays and doubles down on Thursdays from journal data. [ONE FILE, a pattern to test, not a rule]
+
+**Psychology (not coded):** emotionless/mechanical execution, "don't marry a bias", demo mindset, faith and fasting material. Left out of the rule set.
+
+---
+
+## 5. The remaining strategies, classified
+
+| Strategy | Entry rules found | Can the bot use it? |
+|---|---|---|
+| **IFVG (ICT)** | Sweep a session high or low, displace and leave an FVG, price closes through the FVG, retest it, enter on the 2-minute chart at the retest. Stop at the order block or IFVG candle extreme (12 or 50 points quoted). Target 1:2, opposite liquidity, or EQ. [ONE FILE] | Yes, but needs an exact FVG and "violation" definition [GAP] |
+| **$5 Grids (Gold)** | Map $5 lines; rejection and hold at a line: long at support, short at resistance. Stop within half the grid interval ($2.50, about 25–35 pips). Target the next $5 line (50 pips), 1:1. [ONE FILE] | Yes, fully mechanical; "rejection and hold" needs a definition |
+| **Fibonacci quadrants scale-in** | Four equal-size entries at 0%, 25%, 50%, 75%; one stop at 100% (250 points US30, 165 NAS, 50 Gold). Target POC, Asia extreme, Daily Flip or ADR boundary. [ONE FILE] | Yes; how the original structural stop is chosen is not stated |
+| **Trend line third touch / counter-trend line break** | Third touch of a line with two confirmed touches, enter on a rejection candle; or draw a counter-trend line on the pullback and enter on the clean break. Stop beyond the third-touch swing. [ONE FILE] | Partly; body vs wick drawing is unresolved |
+| **Candlestick Types 2–5 / MFX scalping** | Type 2 pullback-and-hold rebreak; Type 3 engulfing after a sweep on 15M/30M; Type 4 30M close beyond a flat body with a stop order; Type 5 pause candle in liquidity. Stops: GBPJPY 30 pips, Gold 55–60. TP1 fixed 10 pips ("10 is 10"), further targets 20–125. One mentor's method (Miles). [ONE FILE] | Partly; "flat body" needs a definition |
+| **Session low reversal / Buy reversal** | Price dips under the session low (a minor structure break), then a bullish engulfing candle; enter on the engulfing. Stop not stated. [ONE FILE] | Entry yes; stop and target missing |
+| **PDH/PDL sweep reversal / failed breakout trap** | Sweep of the previous daily high or low, failure to hold, enter on the reversal. Variants file adds: close back inside the previous day's range with CVD buyer/seller injection. [Variants and B, vague] | Entry concept only |
+| **First pullback after a trend** | After a strong trend, buy the first pullback that holds support (or sell in a downtrend); enter on the hold or a candle close. Targets include Daily R1/R2, session high, VAH. [ONE FILE] | Needs a trend and pullback definition |
+| **Iron 2000 / IN2K / I2K indicator (Trade Filter)** | On the 1-minute chart, signal direction matched, market order at the close of the signal candle, trade filter ON. The reports say the tool is not fully defined, and its readings differ by broker. [VARIANT] | **No**: needs the proprietary indicator |
+| **Gold Sentinel / Gold Scalper / NAS Investor** | An EA or bot (linked to XM MT5), forward-tested; logic not stated. | **No**: not a manual strategy |
+| **KGO's Liquidity Model, Big Dreamhouse (BDH), B R A I N, Triple S, VW Squeeze, VWAP Tick** | Named only. BDH is a 15M counter-trend move acting as a magnet; Triple S uses "three lines"; no rules for any of them. | **No**: name only |
+| **Heat Seeker** | Name only. | **No** |
+| **Santa Rally / seasonal equities** | Seasonal idea; no entry rules. | No |
+| **Gap fill** | Expectation that gaps fill; no entry rules. | Needs rules |
+
+---
+
+## 6. What is left before the final file
+
+1. Your decision on the conflicts in section 2 (or I list all as "test both" in the final file).
+2. A final read of the two big files for strategy-specific numbers I have not yet matched (mostly trade examples by mentor).
+3. Assemble the final single file in the structure you asked for: per strategy, pre-trade, entry, during, post-trade, with the conflict and gap tags.
+
+Mentors' names are kept where the files separate them (Chris, Keegan, Bonang, Ed).
+

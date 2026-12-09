@@ -1,0 +1,1134 @@
+Understood — no defaults, no invented values, no filling gaps. Every field either comes from the source text or is explicitly marked as not stated. I'll split all 38 into separate templates. Given the length, I'll do this in **four batches** so nothing is compressed or rushed. Here is **Batch 1 of 4: entry variants 1–10** (liquidity-sweep and breakout families).
+
+Template structure per your instruction — entry condition expanded as fully as the source allows, strategy name, instruments, timeframe, and then the remaining fields only where stated.
+
+---
+
+## BATCH 1 of 4 — Entry variants 1–10
+
+---
+
+### VARIANT 1 — Grabber (Standard)
+
+**Aliases:** Grabber, A-Tier Grabber, Grabber Play, EQ Grabber (base form)
+**Source:** File 2 §3; overlaps File 1 Setup 1
+**Instruments (as stated):** US30 and NAS100 most frequently; Gold, DAX, DXY also documented. Source quote: "you can use the Grabber on anything."
+**Timeframes (as stated):** 4H and daily for range/equilibrium; 15M and 5M for sweep, close-back-inside, EQ tap; 1M occasionally for entries.
+**Sessions (as stated):** London and New York. Occurrences cited at 2:45 a.m., 6:00 a.m., and morning London open. No strict clock time mandated.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Range identification:** Identify the Asia session high and low.
+- **Step 2 — Retest:** Watch for price to retest one of the two Asia boundaries.
+- **Step 3 — Sweep:** Price must sweep beyond the Asia high or Asia low.
+- **Step 4 — Close back inside:** The candle must **physically close back inside** the Asia range. Source is explicit: "A pure wick that stays outside does not qualify; the candle must physically close back inside the Asia range." Quote: "A sweep has to mean that it closes back in."
+- **Step 5 — EQ interaction:** Following a sweep of Asia low and a close back inside, price trades up to the EQ (50% of the range). If it **holds support at the EQ**, enter long. (Mirror for a sweep of Asia high: price trades down to EQ, holds resistance, enter short.)
+- **Direction:** Long after Asia-low sweep + EQ support hold; short after Asia-high sweep + EQ resistance hold.
+
+**ENTRY CONFIDENCE:** High — 25+ sessions, 3-step sequence described with high structural consistency across both files.
+**CONFLICTS ON ENTRY:** None documented on the core sequence. File 2 notes one transcription error in a single session ("target being Asia lows first and then Asia highs" for a long) that contradicts 8 other sessions — flagged as verbal error, not a real variant.
+
+**STOP-LOSS (as stated):** Above the swing high (shorts) / below the swing low (longs) created by the sweep. Fixed variations: "normal 30 pip stop on a Grabber" (multiple sessions); trade-specific 25, 50, or 60 pips also cited. File 2 conflict note: 30 pips in 4 sessions vs. 50–60 pips in 3 sessions.
+**POSITION SIZING (as stated):** 1%–2% per trade, scaled to stop distance (typically 30 pips on US30/NAS).
+**EXITS (as stated):** 1:1 R:R first partial; 1:2 or 1:3 full target. Structural targets: opposite Asia extreme, Daily S1/R1, previous daily high/low. Move SL to BE at 1:1 or 80% to target. Partial at EQ or first pivot, runner to opposite boundary.
+**RISK CAPS (as stated):** 1%–2% per trade (from general risk rules).
+**KILL CRITERIA (as stated):** Cancel if price sweeps but continues to trade and close outside the range. Invalidate if price trades through EQ without any rejection or confirmation candle away from the level.
+**GAPS (not stated in source):** Confirmation candle timeframe for the EQ hold; EQ reference range when multiple competing ranges exist; mathematical min/max permissible sweep depth.
+**STATUS:** Backtest-ready. Highest cross-source agreement in the corpus.
+
+---
+
+### VARIANT 2 — Reverse Grabber / Grabber Kick
+
+**Aliases:** Reverse Grabber, Reverse Grabber Kick, Grabber Kick
+**Source:** File 2 §3
+**Instruments (as stated):** Same as Variant 1 — US30, NAS100, Gold, DAX, DXY.
+**Timeframes (as stated):** 4H/daily for range and EQ; 15M/5M for sweep, close-inside, EQ rejection; 1M occasionally.
+**Sessions (as stated):** London and New York, same as Variant 1.
+
+**ENTRY CONDITION (full):**
+- **Step 1–4:** Identical to Variant 1 — identify Asia H/L, retest a boundary, sweep beyond it, candle closes back inside the Asia range.
+- **Step 5 — EQ rejection instead of EQ hold:** Price sweeps Asia high (or low), closes back into the range, and rallies toward the EQ above. If price **rejects underneath the EQ**, enter short **immediately on the rejection**. Quote: "And if it rejects under the EQ, that is your entry point for a short."
+- **Direction:** Short on rejection under EQ after Asia-high sweep (mirror for long on rejection above EQ after Asia-low sweep).
+
+**ENTRY CONFIDENCE:** High — same 3-step foundation as Variant 1, described consistently.
+**CONFLICTS ON ENTRY:** None documented specific to this variant.
+
+**STOP-LOSS (as stated):** Above the swing high (shorts) / below the swing low (longs) created by the sweep. Same fixed-pip variations as Variant 1.
+**POSITION SIZING (as stated):** 1%–2% per trade, scaled to stop.
+**EXITS (as stated):** 1:1 first partial; 1:2/1:3 full. Structural targets same as Variant 1. Move SL to BE at 1:1 or 80% to target.
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Same as Variant 1 — cancel if price closes outside range; invalidate if EQ is traded through without rejection.
+**GAPS (not stated in source):** Confirmation candle timeframe for the EQ rejection; EQ reference range when competing ranges exist; sweep depth threshold.
+**STATUS:** Backtest-ready. Distinct from Variant 1 — the entry trigger is *rejection* at EQ, not *hold* at EQ.
+
+---
+
+### VARIANT 3 — EQ Grabber (Confirmation Entry)
+
+**Aliases:** EQ Grabber, Confirmation Entry
+**Source:** File 2 §3
+**Instruments (as stated):** Same as Variant 1.
+**Timeframes (as stated):** Same as Variant 1.
+**Sessions (as stated):** Same as Variant 1.
+
+**ENTRY CONDITION (full):**
+- **Step 1–4:** Identical sweep-and-close-back-inside sequence as Variant 1.
+- **Step 5 — Delayed confirmation:** Instead of entering on the EQ hold/rejection itself, **wait for the first confirming candle closing away from the EQ level** before entering. Source: "Confirmation Entry: Wait for the first confirming candle closing away from the EQ level before entering."
+- **Direction:** Same as Variant 1 (long after Asia-low sweep + EQ hold; short after Asia-high sweep + EQ hold/rejection depending on which sub-form).
+
+**ENTRY CONFIDENCE:** Medium — stated in source but the confirmation candle timeframe is not specified.
+**CONFLICTS ON ENTRY:** None documented, but the variant's relationship to Variants 1 and 2 is ambiguous in the source — it reads as a delayed-entry version of either.
+
+**STOP-LOSS (as stated):** Same structural placement rules as Variant 1.
+**POSITION SIZING (as stated):** 1%–2% per trade.
+**EXITS (as stated):** Same as Variant 1.
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Same as Variant 1.
+**GAPS (not stated in source):** **The precise timeframe required for the confirmation candle closing away from EQ** — this is explicitly listed in File 2 as missing. EQ reference range when multiple exist. Sweep depth threshold.
+**STATUS:** Backtest-ready but with a stated gap on confirmation timeframe. Distinct from Variants 1 and 2 because entry is delayed by one confirming candle.
+
+---
+
+### VARIANT 4 — Grubber Kick (US30 3-Rule Box)
+
+**Aliases:** Grubber Kick, "Grubber" (nickname), 3-Rule Box Strategy
+**Source:** File 1 (Grubber Kick section, presented by Keegan/Kees)
+**Instruments (as stated):** US30 (Dow Jones) — primary and only instrument named for this strategy.
+**Timeframes (as stated):** 15M for market structure and range mapping; 5M for execution and entry confirmation.
+**Sessions (as stated):** Asia range mapped 01:00–06:00 SAST; trade taken after the 06:00 window closes.
+
+**ENTRY CONDITION (full):**
+- **Rule 1 — Asia Range Test:** Price must interact with or test either the Asia High or Asia Low after the 06:00 window closes.
+- **Rule 2 — Liquidity Sweep (Fakeout):** Price aggressively punches/breaks through the Asia High or Asia Low to trap retail traders, followed immediately by a sharp rejection closing back **inside** the range.
+- **Rule 3 — EQ Level Test:** Price travels to test the **EQ (Equilibrium) line**, holding support or resistance at the EQ level before triggering the expansion move.
+- **Execution detail:** Drop to the 5M chart once the sweep occurs and price approaches EQ. Do **not** enter mid-candle. Wait for price to test the EQ line and confirm with a **second candle closure** holding above EQ (for longs) or below EQ (for shorts). Entry triggers when a confirming candle or engulfing structure closes in the intended direction.
+- **Direction:** Long on Asia-low sweep + EQ hold above; short on Asia-high sweep + EQ hold below.
+
+**ENTRY CONFIDENCE:** High — fully specified in File 1 with explicit rule sequence.
+**CONFLICTS ON ENTRY:** None documented. Note: this variant appears in File 1 only and is not corroborated in File 2 — treat as single-source.
+
+**STOP-LOSS (as stated):** Fixed tight stop of **30–35 pips/points**, placed strictly beyond the invalidation point (just underneath EQ for longs, above EQ for shorts). If price re-crosses EQ, setup invalidated.
+**POSITION SIZING (as stated):** Not stated in File 1 beyond the fixed stop distance.
+**EXITS (as stated):** TP1 = opposing Asia High/Low (move SL to BE on hit). TP2 = Daily Pivot R1 (bullish) or S1 (bearish). TP3 = Daily Pivot R2 (bullish) or S2 (bearish) if R1/S1 breaks and holds. **Never hold for R3 or S3** — "two-round" exit constraint. R:R cited as 1:6 to 1:10+.
+**RISK CAPS (as stated):** Not stated beyond the fixed stop.
+**KILL CRITERIA (as stated):** Setup invalidated if price re-crosses EQ.
+**GAPS (not stated in source):** Position sizing formula; max trades per day; daily drawdown cap.
+**STATUS:** Backtest-ready but single-source (File 1 only). Entry logic is among the most fully specified in the corpus.
+
+---
+
+### VARIANT 5 — ORB Reversal (Opening Range Liquidity Sweep & Value Area Reversal)
+
+**Aliases:** ORB Reversal, Opening Range Liquidity Sweep & Value Area Reversal
+**Source:** File 1 Setup 1
+**Instruments (as stated):** NASDAQ 100 (primary per File 1 top-10 list); also SPY, US30.
+**Timeframes (as stated):** 15M for Opening Range establishment; 5M for engulfing close confirmation; 1M also referenced for execution.
+**Sessions (as stated):** London Open (08:00–10:00 SAST) and NY Open (15:30–16:30 SAST).
+
+**ENTRY CONDITION (full):**
+- **Precondition A — Session time:** Must be within London Open (08:00–10:00 SAST) or NY Open (15:30–16:30 SAST).
+- **Precondition B — Opening Range established:** 15M Opening Range must be set.
+- **Precondition C — Sweep:** Price action must sweep one of: Asia High/Low, PDH/PDL, or OR High/Low.
+- **Precondition D — Sweep location:** The sweep must land at one of: Value Area High/Low, Point of Control, or 200 EMA.
+- **Confirmation:** On the 5M timeframe, candle must close as an **engulfing in the opposite direction** of the sweep, **AND** price must close back **inside** the Value Area, **AND** CVD delta must show absorption detected.
+- **Direction:** Enter market order in the **reverse direction of the sweep**.
+
+**ENTRY CONFIDENCE:** High — fully specified IF/THEN in File 1 pseudocode.
+**CONFLICTS ON ENTRY:** None documented. Appears in File 1 only as a named setup — File 2 covers overlapping concepts under Grabber and Asia Range but does not name ORB Reversal separately.
+
+**STOP-LOSS (as stated):** Sweep wick extremum + buffer of 2–5 pips/points.
+**POSITION SIZING (as stated):** Not stated in the pseudocode beyond the stop placement.
+**EXITS (as stated):** TP1 = Point of Control (close 50% of position). TP2 = opposite Value Area extreme (close remaining 50%).
+**RISK CAPS (as stated):** Not stated specific to this setup.
+**KILL CRITERIA (as stated):** Not explicitly stated in the pseudocode beyond the confirmation conditions.
+**GAPS (not stated in source):** Position sizing formula; max trades; daily cap; explicit kill condition if confirmation fails after entry.
+**STATUS:** Backtest-ready but single-source (File 1 only).
+
+---
+
+### VARIANT 6 — PDH/PDL Failed Breakout Trap
+
+**Aliases:** PDH/PDL Failed Breakout Trap, PDH/PDL Liquidity Trap, Failed Breakout
+**Source:** File 1 Setup 3
+**Instruments (as stated):** Not named specifically in the pseudocode — applies to instruments that have PDH/PDL levels (indices, Gold per broader File 1 context).
+**Timeframes (as stated):** 15M or 5M for the close-back-inside confirmation.
+**Sessions (as stated):** Not stated in the pseudocode.
+
+**ENTRY CONDITION (full):**
+- **Precondition A — Breakout:** Price action must break out of PDH (Previous Daily High) or PDL (Previous Daily Low).
+- **Precondition B — Distance limit:** Distance beyond PDH/PDL must be ≤ the liquidity buffer.
+- **Confirmation:** Candle on 15M or 5M must close back **inside the previous day's range**.
+- **Confirmation (volume):** Delta volume must show **seller injection** (if failing above PDH) — i.e., aggressive buyers absorbed and sellers stepping in.
+- **Direction:** Enter market order **opposite to the breakout** (short after failed PDH break; long after failed PDL break).
+
+**ENTRY CONFIDENCE:** High — fully specified IF/THEN in File 1.
+**CONFLICTS ON ENTRY:** None documented. Single-source (File 1 only).
+
+**STOP-LOSS (as stated):** Failed breakout high/low peak.
+**POSITION SIZING (as stated):** Not stated in the pseudocode.
+**EXITS (as stated):** Take profit = Previous Day Point of Control (POC) or opposite VAL/VAH.
+**RISK CAPS (as stated):** Not stated specific to this setup.
+**KILL CRITERIA (as stated):** Not explicitly stated beyond the confirmation conditions.
+**GAPS (not stated in source):** The exact "liquidity buffer" distance is not quantified; position sizing; max trades; daily cap; kill condition.
+**STATUS:** Backtest-ready but single-source and with an unquantified buffer parameter.
+
+---
+
+### VARIANT 7 — Asia Range Fakeout / Sweep Mean-Reversion
+
+**Aliases:** Asia Range Fakeout, Asia Fakeout, Asia Range Sweep Mean-Reversion
+**Source:** File 2 §9
+**Instruments (as stated):** Gold, US30, NASDAQ, DAX, GBPUSD, EURUSD.
+**Timeframes (as stated):** Asia range defined by Asian trading hours; execution on 15M, 5M, 1M.
+**Sessions (as stated):** London open and early New York. Asia range hours: 01:00–06:00 SAST (12 sessions), midnight–05:00 (2 sessions), ending 06:00 (3 sessions) — source conflict on exact window.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Range:** Identify Asia high and low.
+- **Step 2 — Sweep:** Price breaks beyond Asia high or low, sweeps liquidity, and fails to sustain momentum.
+- **Step 3 — Close back inside:** Wait for a candle to close **back inside the Asia range**.
+- **Step 4 — Entry:** Enter in the **opposite direction of the sweep**, targeting EQ and the opposite Asia extreme.
+- **Direction:** Short after Asia-high sweep + close back inside; long after Asia-low sweep + close back inside.
+
+**ENTRY CONFIDENCE:** High — supported by 10 sessions per File 2 (mean-reversion fade).
+**CONFLICTS ON ENTRY:** File 2 documents a source conflict: breakout continuation supported by 14 sessions vs. mean-reversion fade supported by 10 sessions. This variant is the fade side of that conflict.
+
+**STOP-LOSS (as stated):** Outside the breakout/sweep structure. Trade-specific: 30 pips for index scalps, 50 pips on Gold, 100 pips on Gold wide-range setups.
+**POSITION SIZING (as stated):** 1%–2% per trade.
+**EXITS (as stated):** EQ, opposite Asia extreme, or Daily Pivot. Move SL to BE at EQ or 80% to target. Exit immediately if a breakout trade closes back inside Asia range (applies to the continuation variant).
+**RISK CAPS (as stated):** 1%–2% per trade, respecting daily drawdown limits.
+**KILL CRITERIA (as stated):** Exit immediately if price breaks back inside Asia range after a breakout entry. Cancel if volume dries up and candles overlap inside the boundaries.
+**GAPS (not stated in source):** Exact time-zone alignment during DST transitions; minimum volume delta threshold to validate a breakout.
+**STATUS:** Backtest-ready. Note: overlaps conceptually with Variant 1 (Grabber) — the difference is Grabber requires the EQ interaction as a separate step, while this variant enters directly on the close-back-inside. Backtest separately to see which confirmation layer adds edge.
+
+---
+
+### VARIANT 8 — Outside-Inside-Outside (OI OI)
+
+**Aliases:** Outside-Inside-Outside, OI OI Strat
+**Source:** File 2 §9
+**Instruments (as stated):** Gold, US30, NASDAQ, DAX, GBPUSD, EURUSD (same list as Asia Range family).
+**Timeframes (as stated):** Execution on 15M, 5M, 1M.
+**Sessions (as stated):** London open and early New York.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — First close outside:** A candle closes **outside** the Asia range.
+- **Step 2 — Close back inside:** The subsequent candle closes **back inside** the Asia range.
+- **Step 3 — Third close outside:** The third candle closes **back outside** the Asia range.
+- **Step 4 — Entry:** Execute **immediately** in the direction of the final outside close.
+- **Direction:** Follows the direction of the third (final outside) candle close.
+
+**ENTRY CONFIDENCE:** Medium — stated in File 2 but as one of three Asia Range variations; session count not separately given.
+**CONFLICTS ON ENTRY:** None documented specific to this variant.
+
+**STOP-LOSS (as stated):** Outside the breakout/sweep structure (inherited from Asia Range family). Trade-specific examples same as Variant 7.
+**POSITION SIZING (as stated):** 1%–2% per trade (inherited).
+**EXITS (as stated):** Daily R1/R2, previous daily highs, or 75% ADR (breakout continuation targets inherited from Asia Range family).
+**RISK CAPS (as stated):** 1%–2% per trade (inherited).
+**KILL CRITERIA (as stated):** Exit immediately if price breaks back inside Asia range after entry (inherited).
+**GAPS (not stated in source):** Whether the three candles must be consecutive; whether the third close requires volume confirmation; exact session count for this variant.
+**STATUS:** Backtest-ready but single-source (File 2 only) and with a structural ambiguity (consecutive candles?) that must be resolved from the source video.
+
+---
+
+### VARIANT 9 — OES Opening 5-Minute Candle Fade
+
+**Aliases:** OES Opening Reversal, OES 5-Minute Fade, 4-Hour Play (opening variant)
+**Source:** File 2 §1 (4 sessions support the fade model)
+**Instruments (as stated):** Gold primary; also NAS100, US30, DAX.
+**Timeframes (as stated):** 5M for the opening candle and breakout; 1M occasionally for entry triggers.
+**Sessions (as stated):** London and New York opens. Alerts cited at 6:35 a.m. "2 hours before the open" for 4H game plan.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Mark opening range:** Mark the high and low of the **first 5-minute candle after market open**.
+- **Step 2 — First break:** If price breaks the high first, **enter short** on the break. If price breaks the low first, **enter long** on the break.
+- **Direction:** **Fade** the first breakout of the opening 5M candle.
+
+**ENTRY CONFIDENCE:** Medium — 4 sessions support this model per File 2, but File 2 explicitly documents a direct conflict with the 4H Zone Continuation model (12 sessions).
+**CONFLICTS ON ENTRY:** File 2 states: "The 5-minute opening rule says to fade the breakout... whereas the 4-hour zone rule says to follow the breakout with trend continuation. Across the reports, 4 sessions detail the opening reversal model, while over 12 sessions describe the trend continuation model." This is a documented direct contradiction — treat Variant 9 and Variant 10 as separate strategies, not one strategy with an option.
+
+**STOP-LOSS (as stated):** File 2 lists OES stop versions: Version 1 structural zone placement (5 sessions); Version 2 fixed 50 pips, adjusted to 52/54 for gold spread (6 sessions); Version 3 wider 100/150/200 pips (3 sessions). No stop version is specific to the opening fade.
+**POSITION SIZING (as stated):** 1%–2% per instrument (prop-firm); 0.5%–1% personal; up to 5% aggressive scaling on small personal accounts.
+**EXITS (as stated):** 1:1 R:R for quick scalp; 1:2 standard structural; Daily R1/R2/S1/S2 or ADR for zone targets; 100–200 pips cited for extended runners. Move SL to BE at 80% to target or 1:1. Partial profits at 1:1 or structural pivot in 1:2/1:3 setups.
+**RISK CAPS (as stated):** 1%–2% per instrument.
+**KILL CRITERIA (as stated):** Cancel pending order if price fails to break the designated candle within the session window. Exit if price re-enters and closes back inside the breakout range. Exit if volume stalls and candles overlap.
+**GAPS (not stated in source):** Exact clock times and time zones for session execution (File 2 flags this as missing). Precise invalidation if both high and low of the 5M candle break in rapid succession (File 2 flags this as missing). The specific stop version for this variant.
+**STATUS:** Backtest-ready but with documented conflict against Variant 10 and missing invalidation logic for a double-break.
+
+---
+
+### VARIANT 10 — OES 4H Zone Continuation
+
+**Aliases:** OES / OBS / 4-Hour Play, 4-Hour Strat, 4-Hour Zones, Mechanical Three-Box (separate variant, see #11), OES Continuation
+**Source:** File 2 §1 (12 sessions support continuation); File 1 Setup 6
+**Instruments (as stated):** Gold primary; also NAS100, US30, DAX.
+**Timeframes (as stated):** 4H for bias, zones, and the structural breakout candle; 5M and 15M for entry confirmation and candle closes; 1M occasionally for immediate entry triggers.
+**Sessions (as stated):** London and New York. File 2 notes US indices should be avoided during the London session.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Bias:** Establish 4H directional bias. Mark the 4H candle that broke structure — its high, low, and EQ (50% midpoint).
+- **Step 2 — Zones:** Mark 4H supply/demand zones ("the gold ones").
+- **Step 3 — Trigger:** Wait for price to test the 4H OBS zone **OR** break above/below the Asia range.
+- **Step 4 — Confirmation:** Confirm a **5M or 15M candle close** outside the range or bouncing off the zone. If the candle closes bullish above the level, enter long; if bearish below, enter short.
+- **Direction:** **Follow** the breakout / continuation direction (opposite of Variant 9's fade logic).
+
+**ENTRY CONFIDENCE:** Medium — 12 sessions support continuation per File 2, but the direct conflict with Variant 9 is documented and unresolved.
+**CONFLICTS ON ENTRY:** Same as Variant 9 — documented fade vs. continuation conflict. File 2 also notes "the precise identity of the three mechanical boxes" is missing (that's Variant 11). The full meaning of the OES/OBS/EES acronym is missing.
+
+**STOP-LOSS (as stated):** File 2 lists three versions (structural, 50-pip, 100–200-pip) without assigning one to this variant specifically. File 1's pseudocode specifies: stop below the 4H order block low + buffer (for longs).
+**POSITION SIZING (as stated):** 1%–2% per instrument; 0.5%–1% personal.
+**EXITS (as stated):** File 1: TP1 = 1:2 R:R; TP2 = session high/low. File 2: 1:1 scalp to 1:2 standard; Daily R1/R2/S1/S2 or ADR; move BE at 80% or 1:1; partial at 1:1 or pivot. Exit if candle closes back inside the broken range or inside Asia range.
+**RISK CAPS (as stated):** 1%–2% per instrument.
+**KILL CRITERIA (as stated):** Exit if candle closes back inside the broken range or inside the Asia range. Skip setup if price breaks back inside Asia range or fails to hold outside a 4H zone.
+**GAPS (not stated in source):** Exact clock times/time zones (File 2 flags as missing). Which stop version applies to this variant. Whether the 4H zone retest and the Asia range break are treated as the same setup or two separate setups.
+**STATUS:** Backtest-ready but with documented conflict against Variant 9 and an unresolved stop version.
+
+---
+
+**End of Batch 1.** Eleven variants delivered (1–10 plus the note that #11 is separate). Next batch covers 11–20: OES Mechanical Three-Box, OES alias family, Pre-Market SuperTrend ORB, Power Ranger, SuperTrend Box alias, 15/30/5-minute ORB duration variants, Cracker Fade, Cracker Continuation, Cracker Wick Breakout, Cracker Pre-Market Barrier.
+
+Say "continue" and I'll produce Batch 2 in the same format. If any field in Batch 1 needs to be expanded further — for example, you want the exact quotes from the source for each entry step — tell me and I'll add them.
+
+
+
+
+## BATCH 2 of 4 — Entry variants 11–20
+
+---
+
+### VARIANT 11 — OES Mechanical Three-Box
+
+**Aliases:** OES Mechanical Three-Box, Three-Box Strategy, "three boxes that ever get ticked"
+**Source:** File 2 §1
+**Instruments (as stated):** Gold primary; also NAS100, US30, DAX (same as OES family).
+**Timeframes (as stated):** 4H for bias and box criteria; lower timeframe for alignment. Source does not name the lower timeframe specifically.
+**Sessions (as stated):** London and New York (inherited from OES family).
+
+**ENTRY CONDITION (full):**
+- **Step 1:** Wait for three proprietary criteria ("boxes") to be checked on the 4H and lower timeframe alignment.
+- **Step 2:** Once checked, execute immediately.
+- Source quote: "It's full of mechanical. It's if I've got three boxes that ever get ticked, if those boxes get ticked, I enter stop loss is this side, TP is this size."
+- **Direction:** Not stated in source — the direction depends on what the three boxes define, which is not disclosed.
+
+**ENTRY CONFIDENCE:** Not rateable — entry logic is deliberately withheld. File 2 explicitly flags: "The precise identity of the 'three mechanical boxes' that must be ticked" is still missing.
+**CONFLICTS ON ENTRY:** None documented because the criteria are unknown.
+
+**STOP-LOSS (as stated):** "Stop loss is this side" — relative to entry, not quantified. No distance or method stated.
+**POSITION SIZING (as stated):** Not stated specific to this variant.
+**EXITS (as stated):** "TP is this size" — not quantified.
+**RISK CAPS (as stated):** Not stated.
+**KILL CRITERIA (as stated):** Not stated.
+**GAPS (not stated in source):** Everything mechanical — the three box criteria, direction logic, stop distance, TP size.
+**STATUS:** **Not backtestable.** Requires source-video re-review to identify the three boxes. Do not include in the backtest batch until resolved.
+
+---
+
+### VARIANT 12 — OES Special / OES One Entry System / EES / "O yes"
+
+**Aliases:** OES Special, OES One Entry System, EES, OBS, OS, "O yes"
+**Source:** File 2 §1
+**Instruments (as stated):** Same as OES family — Gold, NAS100, US30, DAX.
+**Timeframes (as stated):** Same as OES family — 4H, 5M, 15M, 1M.
+**Sessions (as stated):** Same as OES family.
+
+**ENTRY CONDITION (full):**
+- Source does not differentiate the entry logic for this name from Variants 9 and 10. File 2 lists these as "interchangeable or transcription-garbled names" within the OES family, not as separate strategies.
+- No distinct entry sequence is stated under any of these names.
+
+**ENTRY CONFIDENCE:** Not rateable — the name exists but the entry logic is either identical to Variants 9/10 or is a transcription error.
+**CONFLICTS ON ENTRY:** File 2 names this as a naming conflict within the OES family, not an entry-logic conflict.
+
+**STOP-LOSS (as stated):** Not stated separately.
+**POSITION SIZING (as stated):** Not stated separately.
+**EXITS (as stated):** Not stated separately.
+**RISK CAPS (as stated):** Not stated.
+**KILL CRITERIA (as stated):** Not stated.
+**GAPS (not stated in source):** Whether this is a genuinely separate strategy or an alias of Variants 9/10.
+**STATUS:** **Not a separate strategy.** Filed for completeness so you don't double-count it in the backtest budget. Do not build a template for this unless the source video reveals a distinct entry rule.
+
+---
+
+### VARIANT 13 — Pre-Market SuperTrend ORB (Pre-ORB)
+
+**Aliases:** Pre-ORB, Pre-Market ORB, Pre-Market SuperTrend ORB, SuperTrend Box
+**Source:** File 2 §5
+**Instruments (as stated):** NAS100 (explicitly backtested and optimized on NASDAQ only per File 2, not US30). Also applied to US30, DAX, Gold, SPY.
+**Timeframes (as stated):** 30-minute pre-market range for the box; 5M or 2M for confirming breakouts; 15M for higher-level management.
+**Sessions (as stated):** New York cash open (15:30 SAST / 9:30 a.m. EST) and London cash open (9:00 a.m. SAST / 8:00 a.m. London). The box is drawn during the 30 minutes immediately preceding the market open.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Box:** Draw a rectangle box enclosing the high and low of the **30-minute pre-market range** (the half-hour immediately preceding the market open).
+- **Step 2 — Breakout close:** Wait for a candle to **close outside the box**.
+- **Step 3 — Entry:** If a candle closes **above** the box, execute a **buy**. If a candle closes **below** the box, execute a **sell**.
+- **Step 4 — Stop placement:** Place the stop loss on the **SuperTrend line (factor 1.6)**.
+- **Step 5 — Invalidation:** If the breakout candle closes back inside the box, kill the trade immediately.
+- **Two-Bullet Rule:** If Trade 1 is stopped or killed, wait for a breakout to the **opposite side** of the box and execute Trade 2. Maximum two trades per session.
+- **Direction:** Follow the breakout direction (continuation).
+
+**ENTRY CONFIDENCE:** High — fully specified in File 2 with mechanical steps.
+**CONFLICTS ON ENTRY:** File 2 documents a range-duration conflict across the ORB family: 30-minute pre-market range supported by 6 sessions; 15-minute open range supported by 5 sessions; 5-minute range supported by 2 sessions. This variant is the 30-minute version. Also: the SuperTrend Pre-ORB executes immediately on breakout without waiting for a retest, whereas the Power Ranger (Variant 14) mandates a retest — that's a separate variant, not a conflict on this one.
+
+**STOP-LOSS (as stated):** SuperTrend line (factor 1.6), trailed dynamically. Alternatively placed just outside the opposite boundary of the pre-market box.
+**POSITION SIZING (as stated):** 1% per trade. If allocating across two bullets, 0.5%–1% per bullet. On small personal accounts, 5% risk is mentioned.
+**EXITS (as stated):** Target left open — trade is trailed behind the SuperTrend line until stopped out, allowing winners to run for 3R, 5R, 7R, 8R, or 9R. Discretionary: 2R provisional target, ADR boundary, or specific points (e.g., 308 points).
+**RISK CAPS (as stated):** Maximum 2 bullets per session. If both fail, stop trading for the day.
+**KILL CRITERIA (as stated):** Exit immediately if any candle closes back inside the box after entry. Cancel the setup if the opening range is excessively large (greater than 100 pips) or if price chops sideways within the range without breaking out.
+**GAPS (not stated in source):** Exact server open time and time zone for drawing the pre-market box (File 2 flags this as missing). Standardized rule for determining whether the opening range is "too wide" (File 2 flags as missing — only "greater than 100 pips" is cited). Precise SuperTrend ATR length to accompany factor 1.6 — source cites both ATR length 10 and default.
+**STATUS:** Backtest-ready. Second-highest priority after Grabber.
+
+---
+
+### VARIANT 14 — Power Ranger
+
+**Aliases:** Power Ranger, 15-Minute ORB (Power Ranger form)
+**Source:** File 2 §5
+**Instruments (as stated):** NAS100 (same ORB family context). Also applied to US30, DAX, Gold, SPY.
+**Timeframes (as stated):** First 15 minutes of the cash session for the range; 5M for breakout, retest, and entry.
+**Sessions (as stated):** New York cash open and London cash open (same as Variant 13).
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Range:** Mark the high and low of the **first 15 minutes of the cash open**.
+- **Step 2 — Breakout close:** On the 5M chart, wait for a candle to break out and **close outside** the range.
+- **Step 3 — Retest:** Wait for the **subsequent 5M candle** to retest the broken range boundary and **close in the breakout direction**.
+- **Step 4 — Order placement:** Place a **buy stop order above the retest candle high** (for longs) or **sell stop below** (for shorts).
+- **Direction:** Follow the breakout direction, but entry is delayed until the retest confirms.
+
+**ENTRY CONFIDENCE:** High — fully specified in File 2.
+**CONFLICTS ON ENTRY:** File 2 documents that the SuperTrend Pre-ORB (Variant 13) executes immediately on breakout without waiting for a retest, whereas Power Ranger mandates the retest. This is a design difference, not a contradiction — they are separate strategies.
+**Note:** File 2 quotes a stat: "Power Ranger has a 55% hit rate and 1:3 RR for the whole of 2024" and "average loss $100, average win $188." This is a mentor-quoted stat, not a rule.
+
+**STOP-LOSS (as stated):** Below the retest candle structure or beneath the opposite side of the 15-minute range.
+**POSITION SIZING (as stated):** 1% per trade (ORB family standard).
+**EXITS (as stated):** Standard structural target of **1:3 reward-to-risk**. Discretionary: 2R provisional, ADR boundary, specific points (e.g., 308 points).
+**RISK CAPS (as stated):** ORB family two-bullet rule applies (max 2 trades per session).
+**KILL CRITERIA (as stated):** ORB family kill rules apply — exit if candle closes back inside range; cancel if range too wide or price chops.
+**GAPS (not stated in source):** Exact server open time and time zone; whether the two-bullet rule applies identically to Power Ranger or only to the SuperTrend Pre-ORB.
+**STATUS:** Backtest-ready. Distinct from Variant 13 — the retest requirement is the defining difference.
+
+---
+
+### VARIANT 15 — SuperTrend Box / TikTok Box
+
+**Aliases:** SuperTrend Box, TikTok Box
+**Source:** File 2 §5
+**Instruments (as stated):** Same ORB family context.
+**Timeframes (as stated):** Same ORB family context.
+**Sessions (as stated):** Same ORB family context.
+
+**ENTRY CONDITION (full):**
+- Source does not state a distinct entry rule for this name. File 2 lists "SuperTrend Box" and "TikTok Box" as alternate names within the ORB family. No separate entry sequence is described.
+- The only associated mechanic is "box + SuperTrend trail," which is Variant 13's logic.
+
+**ENTRY CONFIDENCE:** Not rateable — no distinct entry logic in source.
+**CONFLICTS ON ENTRY:** Naming only.
+
+**STOP-LOSS (as stated):** Not stated separately.
+**POSITION SIZING (as stated):** Not stated separately.
+**EXITS (as stated):** Not stated separately.
+**RISK CAPS (as stated):** Not stated.
+**KILL CRITERIA (as stated):** Not stated.
+**GAPS (not stated in source):** Whether this is a distinct strategy or an alias of Variant 13.
+**STATUS:** **Not a separate strategy.** Filed for completeness — do not build a template unless the source video reveals distinct entry logic.
+
+---
+
+### VARIANT 16 — 15-Minute ORB (standalone duration variant)
+
+**Aliases:** 15-Minute ORB, 15-Minute Opening Range Breakout
+**Source:** File 2 §5 (duration conflict documentation)
+**Instruments (as stated):** NAS100, US30, DAX, Gold, SPY (ORB family).
+**Timeframes (as stated):** First 15 minutes of the cash session for the range; execution timeframe not separately stated from the ORB family (5M/2M per family context).
+**Sessions (as stated):** NY and London cash opens.
+
+**ENTRY CONDITION (full):**
+- File 2 documents the 15-minute duration as supported by 5 sessions, distinct from the 30-minute pre-market version (6 sessions) and the 5-minute version (2 sessions).
+- The entry logic is the same box-breakout-close-outside logic as Variant 13, but with a **15-minute range window at the cash open** rather than a 30-minute pre-market window.
+- File 2 does not specify whether this 15-minute version uses the immediate-execution rule (Variant 13) or the retest rule (Variant 14). The duration is the only documented difference.
+
+**ENTRY CONFIDENCE:** Medium — the duration is documented across 5 sessions, but the exact entry mechanics for this duration are not separately stated.
+**CONFLICTS ON ENTRY:** Duration conflict (30 vs. 15 vs. 5 minutes) — File 2 does not resolve which is correct, only that all three are cited.
+
+**STOP-LOSS (as stated):** Not stated separately for this duration. ORB family stop methods apply (SuperTrend 1.6, opposite boundary, or retest candle structure).
+**POSITION SIZING (as stated):** 1% per trade (ORB family standard).
+**EXITS (as stated):** ORB family targets — trailed SuperTrend (Variant 13 style) or 1:3 structural (Variant 14 style), plus ADR/point targets.
+**RISK CAPS (as stated):** ORB family two-bullet rule.
+**KILL CRITERIA (as stated):** ORB family kill rules — exit if candle closes back inside range.
+**GAPS (not stated in source):** Whether this duration uses immediate-execution or retest entry. Exact execution timeframe.
+**STATUS:** Backtest-ready as a duration parameter, but the entry mechanics must be resolved from source video before it can be treated as distinct from Variants 13/14.
+
+---
+
+### VARIANT 17 — 5-Minute ORB (standalone duration variant)
+
+**Aliases:** 5-Minute ORB, 5-Minute Opening Range Breakout
+**Source:** File 2 §5 (duration conflict documentation)
+**Instruments (as stated):** ORB family instruments.
+**Timeframes (as stated):** First 5 minutes of the cash session for the range; execution timeframe not separately stated.
+**Sessions (as stated):** NY and London cash opens.
+
+**ENTRY CONDITION (full):**
+- File 2 documents the 5-minute duration as supported by 2 sessions.
+- The entry logic is box-breakout-close-outside, with a **5-minute range window**.
+- File 2 does not state whether this version uses immediate execution or retest entry.
+
+**ENTRY CONFIDENCE:** Medium — duration documented across 2 sessions only; entry mechanics not separately specified.
+**CONFLICTS ON ENTRY:** Duration conflict (see Variant 16).
+
+**STOP-LOSS (as stated):** Not stated separately. ORB family stop methods apply.
+**POSITION SIZING (as stated):** 1% per trade (ORB family standard).
+**EXITS (as stated):** ORB family targets.
+**RISK CAPS (as stated):** ORB family two-bullet rule.
+**KILL CRITERIA (as stated):** ORB family kill rules.
+**GAPS (not stated in source):** Whether this duration uses immediate execution or retest entry. Exact execution timeframe.
+**STATUS:** Backtest-ready as a duration parameter; same caveat as Variant 16.
+
+---
+
+### VARIANT 18 — Cracker — 200 EMA Fade (Version A)
+
+**Aliases:** Cracker, Cracker Trade, Cracker Play, Cracker Bias, Crack Attack, Sniper Cracker
+**Source:** File 2 §2 (Version A supported by 2 sessions)
+**Instruments (as stated):** Explicitly built for US indices, specifically **US30** per File 2. Other sessions show mentors taking or monitoring it on NAS100 and Gold. One report states it was "built for US, not NAS"; four other sessions feature it on NASDAQ and Gold — instrument conflict documented.
+**Timeframes (as stated):** 1M for execution; 5M for trend alignment and reference structure.
+**Sessions (as stated):** Around market opens, particularly New York cash open (15:30 SAST / 9:30 a.m. EST). File 2 notes Fridays and Mondays historically produce higher loss rates for the Cracker and are frequently avoided.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Reference:** Plot the 200 EMA on the 1M chart. Mark Asia session high/low and EQ.
+- **Step 2 — Trigger:** Wait for the designated 1M candle to **close above the 200 EMA**.
+- **Step 3 — Entry:** If the candle **closes bullish above the 200 EMA**, execute a **SELL** order immediately on the close.
+- **Direction:** **Fade** — the close above 200 EMA triggers a short.
+- (Mirror for a close below: would trigger a buy — but the source does not state the mirror explicitly for Version A; it only states the sell trigger on a close above.)
+
+**ENTRY CONFIDENCE:** Low — 2 sessions support this version, and File 2 documents a direct contradiction with Version B (also 2 sessions).
+**CONFLICTS ON ENTRY:** **Direct and unresolved.** File 2 states: "One session explicitly states that a 1-minute close above the 200 EMA triggers a sell, while another states that a close above the 200 EMA triggers a buy. Supported by 2 sessions for Version A and 2 sessions for Version B." This is the single most serious entry conflict in the corpus.
+
+**STOP-LOSS (as stated):** Fixed **60 pips / 60 points** — the only stop distance confirmed consistently across both files.
+**POSITION SIZING (as stated):** 0.5%–2% account equity. Lot size calculated against the 60-pip risk amount.
+**EXITS (as stated):** 1:1 or 1:2 R:R, equating to **60-pip or 120-pip TP**. Secondary targets: EQ, Asia lows, or closing fully at 20/50/60 pips depending on momentum. Move SL to BE at 80% to target. **90-Second Rule:** if the trade is not in profit within 90 seconds of execution, exit immediately at market. Cancel all orders if no breakout within first 5 minutes of open.
+**RISK CAPS (as stated):** Standard 0.5%–2%. Max 2 trades/day (File 1). File 2 does not state a separate daily cap specific to Cracker.
+**KILL CRITERIA (as stated):** Exit immediately if 90 seconds elapse without profit. Cancel the setup if the pre-market level is breached or invalidated before the open. If no breakout occurs within the first 5 minutes of the open, cancel all orders.
+**GAPS (not stated in source):** Resolution of the 200 EMA directional trigger (Version A vs. B). The exact mathematical formula used to establish the pre-open buy and sell barrier lines (File 2 flags this as missing). Precise confirmation of whether the 90-second rule applies to candle close or elapsed clock time (File 2 flags this as missing).
+**STATUS:** Backtest-ready as a separate strategy, but the directional contradiction means you should backtest **Version A and Version B separately** and treat each as its own strategy. Do not merge.
+
+---
+
+### VARIANT 19 — Cracker — 200 EMA Continuation (Version B)
+
+**Aliases:** Same Cracker name family
+**Source:** File 2 §2 (Version B supported by 2 sessions)
+**Instruments (as stated):** Same as Variant 18.
+**Timeframes (as stated):** 1M execution; 5M alignment.
+**Sessions (as stated):** Same as Variant 18.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Reference:** 200 EMA on 1M chart, Asia high/low, EQ.
+- **Step 2 — Trigger:** Wait for the designated 1M candle to **close above the 200 EMA**.
+- **Step 3 — Entry:** If the candle **closes above the 200 EMA**, execute a **BUY** order immediately.
+- **Direction:** **Continuation** — the close above 200 EMA triggers a long (the exact opposite of Version A).
+
+**ENTRY CONFIDENCE:** Low — 2 sessions support this version; direct contradiction with Version A.
+**CONFLICTS ON ENTRY:** Same as Variant 18 — the directional contradiction is the defining conflict.
+
+**STOP-LOSS (as stated):** Fixed 60 pips (same as Version A).
+**POSITION SIZING (as stated):** 0.5%–2% (same).
+**EXITS (as stated):** 60/120 pip TP; 90-second rule; BE at 80% (same).
+**RISK CAPS (as stated):** Same.
+**KILL CRITERIA (as stated):** Same.
+**GAPS (not stated in source):** Same as Variant 18.
+**STATUS:** Backtest-ready as a separate strategy. Must be tested independently from Variant 18.
+
+---
+
+### VARIANT 20 — Cracker — Wick Breakout (Version C)
+
+**Aliases:** Same Cracker name family
+**Source:** File 2 §2
+**Instruments (as stated):** Same Cracker family context.
+**Timeframes (as stated):** 1M execution.
+**Sessions (as stated):** Around market opens, same as Cracker family.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Reference:** Previous 1-minute candle's bottom wick is marked.
+- **Step 2 — Trigger:** Price **closes underneath the previous candle's bottom wick**.
+- **Step 3 — Entry:** Execute a **long** position with a **60-pip stop**.
+- **Direction:** Long (fade the wick break to the downside).
+
+**ENTRY CONFIDENCE:** Low — stated as one of three Cracker entry versions; no session count given specifically for Version C.
+**CONFLICTS ON ENTRY:** File 2 lists this as a third version alongside A and B without resolving which is correct. It is not clear whether this is a variant of the same strategy or a separate setup.
+
+**STOP-LOSS (as stated):** 60 pips.
+**POSITION SIZING (as stated):** 0.5%–2% (Cracker family standard).
+**EXITS (as stated):** 60/120 pip TP; 90-second rule (presumed to apply, though File 2 does not state this explicitly for Version C); BE at 80%.
+**RISK CAPS (as stated):** Same as Cracker family.
+**KILL CRITERIA (as stated):** 90-second rule (if applicable); cancel if no trigger within first 5 min (Cracker family standard).
+**GAPS (not stated in source):** Whether the 90-second rule applies to Version C; whether the "bottom wick" reference candle is the immediate previous candle or a specific pre-open candle; whether the mirror (top wick) also triggers a short.
+**STATUS:** Backtest-ready but with more gaps than Versions A and B. Lower priority.
+
+---
+
+**End of Batch 2.** Ten variants delivered (11–20). Next batch covers 21–30: Cracker Extended Edition, Cracker Pre-Market Barrier Trigger, Asia Range Breakout Continuation, 513 Strategy Entry, Daily Flip Continuation, Range Fill, Pivot S1→S2/R1→R2 Break-Retest, Macro Pivot Bounce, 200 EMA Standalone Filter, 9/25 EMA Crossover.
+
+Say "continue" for Batch 3.
+
+
+## BATCH 3 of 4 — Entry variants 21–30
+
+---
+
+### VARIANT 21 — Cracker Extended Edition
+
+**Aliases:** Cracker Extended Edition, "DJs" (self-applied by mentors holding past 90s)
+**Source:** File 2 §2
+**Instruments (as stated):** Same Cracker family context — US30, NAS100, Gold.
+**Timeframes (as stated):** 1M execution; 5M alignment.
+**Sessions (as stated):** Around market opens, same as Cracker family.
+
+**ENTRY CONDITION (full):**
+- Source states this is **not a separate entry trigger**. File 2: "'Cracker Extended Edition' refers to discretionary instances where mentors violate the 90-second rule and hold the trade for extended targets."
+- The entry trigger is identical to Variants 18/19/20 (whichever Cracker version the mentor used). The difference is **management only** — holding past 90 seconds instead of cutting.
+- **Direction:** Same as the underlying Cracker version used.
+
+**ENTRY CONFIDENCE:** Low — this is a management variant, not an entry variant. File 2 does not state which entry version (A, B, or C) the Extended Edition applies to.
+**CONFLICTS ON ENTRY:** None specific — inherits the A/B/C conflict.
+
+**STOP-LOSS (as stated):** 60 pips (Cracker family standard).
+**POSITION SIZING (as stated):** 0.5%–2% (Cracker family standard).
+**EXITS (as stated):** Extended targets beyond 60/120 pips — "150-pip runner; 400-point win" cited as trade-specific examples. The 90-second rule is **deliberately violated**.
+**RISK CAPS (as stated):** Same as Cracker family.
+**KILL CRITERIA (as stated):** The 90-second rule is waived; no replacement kill criterion stated.
+**GAPS (not stated in source):** Which entry version it applies to; what replaces the 90-second rule as an exit discipline; whether there is any maximum hold time.
+**STATUS:** **Not a separate strategy.** Filed for completeness — do not build a separate backtest template. Note it as a management flag on whichever Cracker version you backtest.
+
+---
+
+### VARIANT 22 — Cracker Pre-Market Barrier Trigger
+
+**Aliases:** Cracker (general signal trigger form), "buys above here, sells below there"
+**Source:** File 2 §2
+**Instruments (as stated):** Same Cracker family — US30 primarily.
+**Timeframes (as stated):** 1M execution.
+**Sessions (as stated):** Around market opens, particularly NY cash open.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Pre-market levels:** Mentors identify pre-market levels before the open — quote: "buys above here, sells below there."
+- **Step 2 — Trigger:** If price **breaks and closes past the trigger level** at the open, execute market orders in that direction.
+- **Direction:** Follow the break direction (not fade).
+
+**ENTRY CONFIDENCE:** Medium — stated in File 2 as the "General Signal Trigger" but the exact formula for establishing the barrier lines is not given.
+**CONFLICTS ON ENTRY:** File 2 flags that the exact mathematical formula used to establish the pre-open buy and sell barrier lines is missing. This variant is directional-follow, which sits in tension with Version A's fade logic — but File 2 treats it as a separate trigger type rather than a contradiction of A/B/C.
+
+**STOP-LOSS (as stated):** Not stated separately for this trigger — Cracker family 60-pip stop is the only stated stop.
+**POSITION SIZING (as stated):** 0.5%–2% (Cracker family standard).
+**EXITS (as stated):** Cracker family targets — 60/120 pip; 90-second rule (stated for the Cracker generally).
+**RISK CAPS (as stated):** Cracker family — max 2 trades/day (File 1).
+**KILL CRITERIA (as stated):** Cancel if no breakout in first 5 minutes; cancel if pre-market level invalidated before open.
+**GAPS (not stated in source):** The exact mathematical formula for the pre-open barrier lines (File 2 flags as missing). Whether the 90-second rule applies to this trigger.
+**STATUS:** Backtest-ready as a separate Cracker variant, but the barrier formula gap means the entry cannot be coded until the source video is re-reviewed.
+
+---
+
+### VARIANT 23 — Asia Range Breakout Continuation
+
+**Aliases:** Asia Range Breakout, Asia Range Continuation, Asia Fakeout/Continuation (continuation side)
+**Source:** File 2 §9
+**Instruments (as stated):** Gold, US30, NASDAQ, DAX, GBPUSD, EURUSD.
+**Timeframes (as stated):** Asia range defined by Asian trading hours; execution on 15M, 5M, 1M.
+**Sessions (as stated):** London open and early New York. Asia range hours conflict: 01:00–06:00 SAST (12 sessions), midnight–05:00 (2 sessions), ending 06:00 (3 sessions).
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Range:** Identify Asia high and low.
+- **Step 2 — Breakout close:** Wait for a candle to **close outside the range with volume**.
+- **Step 3 — Entry (two documented forms):**
+  - **Form A — Immediate:** If a candle closes **above Asia high**, enter **long**. If below Asia low, enter **short**.
+  - **Form B — Retest:** Wait for a **retest of the broken Asia high/low that holds** as support/resistance, then enter in the breakout direction.
+- **Direction:** Follow the breakout direction (continuation).
+
+**ENTRY CONFIDENCE:** High on the continuation side — supported by 14 sessions per File 2 (vs. 10 for the fade side, Variant 7).
+**CONFLICTS ON ENTRY:** File 2 documents the breakout vs. fade conflict: continuation 14 sessions vs. mean-reversion 10 sessions. This variant is the continuation side. Also, Forms A and B are both documented — source does not state which is preferred.
+
+**STOP-LOSS (as stated):** Outside the breakout structure. Trade-specific: 30 pips for index scalps; 50 pips on Gold; 100 pips on Gold wide-range setups.
+**POSITION SIZING (as stated):** 1%–2% per trade.
+**EXITS (as stated):** Daily R1/R2, previous daily highs, or 75% ADR. Move SL to BE at EQ or 80% to target. Exit immediately if a breakout trade closes back inside Asia range.
+**RISK CAPS (as stated):** 1%–2% per trade, respecting daily drawdown limits.
+**KILL CRITERIA (as stated):** Exit immediately if price breaks back inside the Asia range after a breakout entry. Cancel if volume dries up and candles overlap inside the boundaries.
+**GAPS (not stated in source):** Exact time-zone alignment during DST; minimum volume delta threshold to validate a breakout (File 2 flags both). Whether Form A or Form B is the canonical version.
+**STATUS:** Backtest-ready. Test Form A and Form B separately.
+
+---
+
+### VARIANT 24 — 513 Strategy Entry
+
+**Aliases:** 513, 513 Method, 513 Strategy, 513 Entry, 513 Script, 513 Flowchart, Project 5130, 513A, "Five Lines, One Direction, Maximum Three Positions"
+**Source:** File 2 §7
+**Instruments (as stated):** Gold (XAUUSD), US30, NASDAQ (NAS100), DAX (German 30/40).
+**Timeframes (as stated):** Daily chart for bias and the 5 key lines; 1H, 15M, 5M for entry zones and execution.
+**Sessions (as stated):** London and New York sessions, Monday–Friday. No specific entry clock time mandated.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Bias:** Establish daily bias from daily candle structure (bullish or bearish).
+- **Step 2 — Mark 5 lines:** Daily Flip, Point of Control, Asia High, Asia Low, Average Daily Range boundaries.
+- **Step 3 — Directional entry logic:**
+  - **If Bearish:** Wait for price to trade **higher first into Asia highs or the Point of Control**. Execute **sell entries on rejection or on a candle close back below the level**.
+  - **If Bullish:** Wait for price to trade **lower first into Asia lows or the Point of Control**. Execute **buy entries on rejection or on a candle close back above the level**.
+- **Step 4 — Scaling:** Enter Position 1 at the initial level. If price pulls back further into the zone, add Position 2 and Position 3. Identical lot sizes across all three. Maximum three positions.
+- **Direction:** Trade only in the direction of the daily bias, entering at the opposite-side level (sell into Asia high/POC on bearish bias; buy into Asia low/POC on bullish bias).
+
+**ENTRY CONFIDENCE:** Medium — conceptual framework consistent across 20+ sessions, but the exact proprietary script formula is withheld.
+**CONFLICTS ON ENTRY:** Stop-loss sizing varies across sessions: 50 pips (3 sessions), 100 pips (2 sessions), ADR-based 310 points (4 sessions). Breakeven trigger: 80% to target (4 sessions) vs. after 1:1 (2 sessions). Entry logic itself is consistent.
+
+**STOP-LOSS (as stated):** Outside the Average Daily Range boundary, measured from the first entry. Trade-specific examples: 50-pip stop on Gold; 60-point stop on US30; 100-pip stop on Gold; 310 points based on ADR × 1.25.
+**POSITION SIZING (as stated):** Calculated assuming all three positions get filled. Max 2% per instrument; 5% max daily account loss.
+**EXITS (as stated):** 75% of ADR standard. Structural targets: opposite Asia extreme, POC, or specific point targets (200 or 225 points). Move SL to BE at 80% to target or 1:1. If short and price holds above PDH or daily flip, close immediately at BE or slight loss.
+**RISK CAPS (as stated):** 2% per instrument; 5% max daily account loss; "Rule of the day is two trades."
+**KILL CRITERIA (as stated):** Exit early if price breaches the key level and holds on the opposite side. Cancel if both Asia highs and lows are taken and price chops inside the middle of the range. Cancel if volume fails to materialize upon testing the level.
+**GAPS (not stated in source):** The exact mathematical formula the proprietary 513 script uses to calculate the five lines (File 2 flags as missing). Precise candle-close timeframe required to confirm entry at the levels. Specific rules on order type (limit vs. market).
+**STATUS:** Backtest-ready for the conceptual framework, but the five-line calculation cannot be coded until the script formula is recovered. Entry logic itself is fully stated.
+
+---
+
+### VARIANT 25 — Daily Flip Continuation
+
+**Aliases:** Daily Flip, Daily Flip Level, Daily Open Level, Daily Bias Rule
+**Source:** File 2 §10
+**Instruments (as stated):** Universal — Gold, US30, NASDAQ, DAX, currency pairs.
+**Timeframes (as stated):** Daily chart for marking the Daily Flip (daily candle open/body); 5M and 15M for monitoring reactions and execution.
+**Sessions (as stated):** Established at the opening of each new daily candle (typically 00:00 server time / midnight). Operates across all subsequent sessions.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Mark:** Mark the Daily Flip at the exact opening price of the current daily candle.
+- **Step 2 — Bias:** Establish daily bias from higher-timeframe structure.
+- **Step 3 — Directional entry:**
+  - **If Bullish:** Price trades above the Daily Flip. Wait for a **pullback to test the Daily Flip**. If it **holds as support**, enter **long** targeting PDH or Asia high.
+  - **If Bearish:** Price trades below the Daily Flip. Wait for a **pullback to test the Daily Flip**. If it **holds as resistance**, enter **short** targeting PDL or Asia low.
+- **Step 4 — Invalidation flip:** If price trades cleanly through the Daily Flip and holds on the opposite side, the intraday bias flips, and traders target the opposite spectrum of the chart.
+- **Direction:** Follow the daily bias, entering on a pullback to the Daily Flip that holds.
+
+**ENTRY CONFIDENCE:** High — appears in nearly every session across both files. Confidence level stated as High in File 2.
+**CONFLICTS ON ENTRY:** None on definition. File 2 notes that in practice mentors occasionally trade counter-trend pullbacks into the Daily Flip before trading away from it.
+
+**STOP-LOSS (as stated):** Beyond the Daily Flip level or behind the local swing structure. Trade-specific examples: 30–60 pips.
+**POSITION SIZING (as stated):** 1%–2% per trade.
+**EXITS (as stated):** Structural targets: PDH, PDL, Asia highs/lows, Daily R1/S1. Move SL to BE once price reaches POC or breaks session highs/lows. Close/manage immediately if price fails to hold above/below the Daily Flip.
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Exit immediately if price breaks back across the Daily Flip against your position and begins accepting volume.
+**GAPS (not stated in source):** **Precise candle-close criteria (1M vs. 5M vs. 15M) required to confirm that the Daily Flip has held** — File 2 flags this as the one missing element.
+**STATUS:** Backtest-ready. Only gap is the confirmation timeframe.
+
+---
+
+### VARIANT 26 — Range Fill (Daily Flip Family)
+
+**Aliases:** Range Fill, Range Continuation
+**Source:** File 2 §10
+**Instruments (as stated):** Universal (Daily Flip family).
+**Timeframes (as stated):** Daily for range identification; 5M/15M for execution.
+**Sessions (as stated):** All trading sessions.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Range:** A previously established range is identified.
+- **Step 2 — Re-entry:** Price **re-enters** the range.
+- **Step 3 — Entry:** Execute in the **direction of the re-entry**, targeting the **complete fill of the range to the opposite boundary**.
+- **Direction:** Follow the re-entry direction, targeting opposite range boundary.
+
+**ENTRY CONFIDENCE:** Medium — stated in File 2 as part of the Daily Flip/range family, but with less elaboration than Variant 25.
+**CONFLICTS ON ENTRY:** None documented.
+
+**STOP-LOSS (as stated):** Not stated separately for Range Fill. Daily Flip family stop rules apply (beyond the flip or local swing; 30–60 pips examples).
+**POSITION SIZING (as stated):** 1%–2% per trade (Daily Flip family standard).
+**EXITS (as stated):** Opposite boundary of the range (the "full fill"). Move SL to BE at POC or session high/low break.
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Not stated specific to Range Fill.
+**GAPS (not stated in source):** How a "previously established range" is defined (which timeframe, how many candles); exact stop distance; kill criteria; confirmation timeframe.
+**STATUS:** Backtest-ready but under-specified. More gaps than Variant 25 — requires source-video re-review to define "range."
+
+---
+
+### VARIANT 27 — Pivot S1→S2 / R1→R2 Break-Retest
+
+**Aliases:** Pivot System, Pivot Ladder, Daily S1 to S2 Strategy, Daily R1 to R2 Strategy
+**Source:** File 2 §11
+**Instruments (as stated):** Gold, US30, NASDAQ, DAX, DXY, major Forex pairs.
+**Timeframes (as stated):** Pivot calculation: Daily, Weekly, Monthly, Yearly. Execution: 15M, 5M, 1M.
+**Sessions (as stated):** Pivots reset daily at the start of the trading day. Weekly pivots reset at Monday open. No specific clock times apply.
+
+**ENTRY CONDITION (full):**
+- **Bearish Continuation Sequence:**
+  1. Price **breaks below Daily S1**.
+  2. Wait for price to **pull back and retest Daily S1 from below**.
+  3. If Daily S1 **holds as resistance**, execute **short**.
+  4. Target Daily S2.
+- **Bullish Continuation Sequence:**
+  1. Price **breaks above Daily R1**.
+  2. Wait for price to **pull back and retest Daily R1 from above**.
+  3. If Daily R1 **holds as support**, execute **long**.
+  4. Target Daily R2.
+- **Continuation:** If Daily S2 breaks and holds as resistance, hold or re-enter short targeting Daily S3. Mirror for R2→R3→R4.
+- **Direction:** Follow the pivot break, entering on the retest that holds.
+
+**ENTRY CONFIDENCE:** High — 30+ sessions, core logic highly mechanical and uniform per File 2.
+**CONFLICTS ON ENTRY:** None on rules. File 2 notes mentors debate Standard vs. Fibonacci vs. Camarilla pivots but consistently execute Standard Daily Pivots.
+
+**STOP-LOSS (as stated):** Beyond the retested pivot level or behind the local swing high/low. Trade-specific examples: 30–60 pips.
+**POSITION SIZING (as stated):** 1%–2% per trade.
+**EXITS (as stated):** Strictly the next sequential pivot level (S2 on an S1 break; R2 on an R1 break). Move SL to BE at 80% to target or upon clearing intermediate session highs/lows. Trail behind each successively broken pivot.
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Invalidate the short if price breaks back above Daily S1 during the retest. Invalidate the long if price breaks back below Daily R1 during the retest.
+**GAPS (not stated in source):** **Exact candle-close timeframe required to confirm that a pivot level is holding** as support/resistance — File 2 flags this as the one missing element.
+**STATUS:** Backtest-ready. Only gap is the confirmation timeframe.
+
+---
+
+### VARIANT 28 — Macro Pivot Bounce
+
+**Aliases:** Macro Pivot Bounce, Weekly Pivot Play, Monthly Pivot Play, Yearly Pivot Play
+**Source:** File 2 §11
+**Instruments (as stated):** Gold, US30, NASDAQ, DAX, DXY, major Forex pairs.
+**Timeframes (as stated):** Pivot calculation: Weekly, Monthly, Yearly. Execution: 15M, 5M, 1M.
+**Sessions (as stated):** No specific clock times. Higher-timeframe pivots are static within their period.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Level test:** Price tests a **higher-timeframe pivot** (Monthly S1, Weekly Pivot, Yearly S1, etc.).
+- **Step 2 — Rejection:** The level displays a **clean reversal candle rejection**.
+- **Step 3 — Entry:** Enter targeting the **central pivot or opposite level**.
+- **Direction:** Reversal — bounce off the higher-timeframe pivot.
+
+**ENTRY CONFIDENCE:** Medium — stated in File 2 but with less session-count support than the daily S1→S2 / R1→R2 sequence (Variant 27).
+**CONFLICTS ON ENTRY:** None documented.
+
+**STOP-LOSS (as stated):** Beyond the retested pivot level or behind the local swing high/low (inherited from Pivot family; 30–60 pip examples).
+**POSITION SIZING (as stated):** 1%–2% per trade (Pivot family standard).
+**EXITS (as stated):** Central pivot or opposite level (inherited).
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Invalidate if the level fails to hold (inherited principle).
+**GAPS (not stated in source):** What constitutes a "clean reversal candle rejection" (candle pattern? wick size?); which higher-timeframe pivot takes priority when multiple are nearby; confirmation timeframe.
+**STATUS:** Backtest-ready but under-specified — "clean reversal candle" needs definition from source video.
+
+---
+
+### VARIANT 29 — 200 EMA Standalone Filter Entry
+
+**Aliases:** 200 EMA Rule, 200 EMA Filter, Daily Flip Filter
+**Source:** File 2 §8; File 1 §2
+**Instruments (as stated):** Universal — Gold, US30, NASDAQ, DAX, DXY, currency pairs. Quote: "the 200 EMA on gold is an absolute monster."
+**Timeframes (as stated):** Applied across all timeframes. Mentors favor the 5M for intraday stream execution, referencing 15M, 1H, 4H, and Daily 200 EMA for macro context.
+**Sessions (as stated):** All trading days and sessions. No specific clock times.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Filter:** Plot the 200 EMA. If price is **above** the 200 EMA, filter for **long setups only** — do not take shorts. If price is **below**, filter for **short setups only** — do not take longs.
+- **Step 2 — Pullback:** Wait for price to **pull back, test, and reject** the 200 EMA.
+- **Step 3 — Entry:** Enter in the trend direction **upon a confirming candle close**.
+- **Direction:** Follow the 200 EMA side (above = long only; below = short only).
+
+**ENTRY CONFIDENCE:** High as a directional filter (appears in nearly every session, uniform and unambiguous); Medium as a standalone entry system.
+**CONFLICTS ON ENTRY:** File 2 documents that while the standing rule says never buy below or sell above the 200 EMA, mentors in several sessions execute counter-trend scalps back toward the 200 EMA, labeled "aggressive plays." Also: calculation source conflict — one session specifies source as OHLC4, others use standard Close.
+
+**STOP-LOSS (as stated):** Beyond the 200 EMA, below swing structure, or trailed using the SuperTrend indicator (factor 1.6).
+**POSITION SIZING (as stated):** 1%–2% per trade.
+**EXITS (as stated):** Structural targets — Asia extremes, Daily Pivots, ADR. If price crosses and closes on the opposite side of the 200 EMA against the trade, exit immediately or manage aggressively.
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Exit or cancel if price closes on the opposite side of the 200 EMA, invalidating the directional premise.
+**GAPS (not stated in source):** **Hierarchy rules when lower-timeframe 200 EMA (5M) opposes higher-timeframe 200 EMA (1H/daily)** — File 2 flags this as missing. Exact candle-close confirmation requirements for the rejection.
+**STATUS:** Backtest-ready as a filter layer. As a standalone entry, it needs the confirmation candle timeframe resolved. Best used as a filter on top of Variants 1–28 rather than as a standalone strategy.
+
+---
+
+### VARIANT 30 — 9/25 EMA Crossover (with 200 EMA filter)
+
+**Aliases:** 9/25 Crossover, 200 EMA + 9/25 Crossover Trend Strategy, Dynamic EMA Cross
+**Source:** File 1 Setup 4; File 2 §8
+**Instruments (as stated):** Universal (200 EMA family context).
+**Timeframes (as stated):** 5M and 15M for the crossover; 200 EMA filter from the higher timeframe.
+**Sessions (as stated):** All trading sessions.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — 200 EMA filter:** Price must be **trading above the 200 EMA** (for longs).
+- **Step 2 — Crossover:** Wait for the **9 MA to cross bullishly above the 25 MA**.
+- **Step 3 — Entry:** Execute **long upon the crossover**. The 25 MA can be used as a **secondary retest entry**.
+- **Direction:** Follow the crossover, filtered by 200 EMA side.
+- (Mirror for shorts: price below 200 EMA + 9 MA crosses bearishly below 25 MA → short.)
+
+**ENTRY CONFIDENCE:** High — stated consistently in both files.
+**CONFLICTS ON ENTRY:** None documented specific to the crossover logic. The 200 EMA filter inherits its own conflicts (see Variant 29).
+
+**STOP-LOSS (as stated):** Below the local market structure low.
+**POSITION SIZING (as stated):** 1%–2% per trade (standard).
+**EXITS (as stated):** Minimum target of **2R** (1:2 R:R). Move SL to BE once the trade achieves **1R of profit**. Trail stops dynamically along the **9 MA** until closed.
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Not stated specific to the crossover beyond the 200 EMA exit rule (if price closes opposite side of 200 EMA, exit).
+**GAPS (not stated in source):** **Exact candle-close confirmation requirements for moving average crossover triggers** — File 2 flags this as missing. Whether the crossover must occur on a candle close or intrabar.
+**STATUS:** Backtest-ready but with the crossover-confirmation gap. Distinct from Variant 29 because the trigger is the crossover, not the 200 EMA rejection.
+
+---
+
+**End of Batch 3.** Ten variants delivered (21–30). Next batch covers 31–38: Genesis Wave/Strict Moving Averages alias, Value Area Mean Reversion, Value Area Breakout, Trade Away From POC, POC Rejection Entry, ADR Pullback Scale-In, ADR Two-Standard-Deviation Extension, Bonang CV-PRV Value-to-Value.
+
+Say "continue" for Batch 4.
+
+## BATCH 4 of 4 — Entry variants 31–38
+
+---
+
+### VARIANT 31 — Genesis Wave / Strict Moving Averages
+
+**Aliases:** Genesis Wave, Strict Moving Averages, "Bonang made 561,000 using strict moving averages"
+**Source:** File 2 §8
+**Instruments (as stated):** Not separately specified — falls under the 200 EMA / moving averages family (universal across Gold, US30, NASDAQ, DAX, DXY, currency pairs).
+**Timeframes (as stated):** Not separately stated.
+**Sessions (as stated):** Not separately stated.
+
+**ENTRY CONDITION (full):**
+- Source does not state a distinct entry rule under this name. File 2 lists "Genesis Wave" and "Strict Moving Averages" as alternate names within the 200 EMA family, with the only associated data being the mentor quote: "Bonang made 561,000 using strict moving averages."
+- No separate entry sequence is described. If any rule applies, it is the 200 EMA filter logic (Variant 29) and/or the 9/25 crossover logic (Variant 30).
+
+**ENTRY CONFIDENCE:** Not rateable — no distinct entry logic in source.
+**CONFLICTS ON ENTRY:** Naming only — File 2 presents this as an alias, not a distinct strategy.
+
+**STOP-LOSS (as stated):** Not stated separately.
+**POSITION SIZING (as stated):** Not stated separately.
+**EXITS (as stated):** Not stated separately.
+**RISK CAPS (as stated):** Not stated.
+**KILL CRITERIA (as stated):** Not stated.
+**GAPS (not stated in source):** Whether this is a genuine separate strategy or an alias of Variants 29/30.
+**STATUS:** **Not a separate strategy.** Filed for completeness. Do not build a separate template unless the source video reveals distinct entry logic.
+
+---
+
+### VARIANT 32 — Value Area Mean Reversion (VAL/VAH Fade)
+
+**Aliases:** Value Area Mean Reversion, VAL/VAH Fade, Session Volume Profile Reversion, "trading back to the point of control"
+**Source:** File 2 §12
+**Instruments (as stated):** Universal — Gold (XAUUSD), US30, NASDAQ, DAX, SPY, Crude Oil, Bitcoin.
+**Timeframes (as stated):** Session Volume Profile applied intraday (15M, 5M, 1M); Fixed Range Volume Profile across daily and weekly charts.
+**Sessions (as stated):** Active across all trading sessions. Volume profiles calculate dynamically across the session.
+
+**ENTRY CONDITION (full):**
+- **Precondition:** Ranging, consolidating, or balanced market regime.
+- **Long form — VAL test:**
+  1. Price tests **Value Area Low (VAL)**.
+  2. Price **rejects VAL and closes back inside** the Value Area.
+  3. Enter **long** targeting the **Point of Control (POC)** and then **Value Area High (VAH)**.
+- **Short form — VAH test:**
+  1. Price tests **Value Area High (VAH)**.
+  2. Price **rejects VAH and closes back inside** the Value Area.
+  3. Enter **short** targeting **POC** and **VAL**.
+- **Rule on POC:** Never initiate new entries while price sits directly on the POC — File 2: "Do not trade at POC because there is no statistical advantage."
+- **Direction:** Fade the Value Area boundary back toward POC.
+
+**ENTRY CONFIDENCE:** High — theory consistent, supported across the corpus.
+**CONFLICTS ON ENTRY:** None documented on theory. File 2 notes discretionary decisions arise on whether to trade mean reversion to POC or trade expansion away from POC (Variant 34) — these are treated as separate strategies, not a conflict.
+
+**STOP-LOSS (as stated):** Placed outside the opposite Value Area boundary, beyond the swing high/low, or trailed along low-volume valley edges.
+**POSITION SIZING (as stated):** 1%–2% per trade.
+**EXITS (as stated):** Primary target = POC. Secondary = VAH, VAL, or the next high-volume iceberg. Move SL to BE once price reaches POC. If the POC shifts position during the session, update targets immediately or close if price struggles to expand away from the new POC.
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Exit immediately if price breaks back inside the Value Area following an attempted breakout. Invalidate if volume dries up inside a valley or if price hovers indecisively on the POC.
+**GAPS (not stated in source):** Specific mathematical delta or volume thresholds required to validate that an iceberg has absorbed price (File 2 flags as missing). Exact candle-close rules for confirming Value Area rejection (File 2 flags as missing).
+**STATUS:** Backtest-ready but with the confirmation candle timeframe and iceberg-absorption threshold gaps. Distinct from Variant 33 (breakout) — this is the fade side.
+
+---
+
+### VARIANT 33 — Value Area Breakout (VAH/VAL Break-Retest)
+
+**Aliases:** Value Area Breakout, VAH/VAL Breakout, "trading away from the point of control"
+**Source:** File 2 §12
+**Instruments (as stated):** Universal — Gold, US30, NASDAQ, DAX, SPY, Crude Oil, Bitcoin.
+**Timeframes (as stated):** Session Volume Profile intraday (15M, 5M, 1M); Fixed Range Volume Profile daily/weekly.
+**Sessions (as stated):** All trading sessions.
+
+**ENTRY CONDITION (full):**
+- **Precondition:** Trending days where price breaks and accepts outside the Value Area.
+- **Step 1 — Breakout:** Price **breaks cleanly above VAH** or **below VAL**.
+- **Step 2 — Retest:** Wait for a **retest of the broken boundary**.
+- **Step 3 — Entry:** If the retest **holds outside** the Value Area, enter in the **breakout direction**, targeting the next volume node or iceberg.
+- **Direction:** Follow the breakout direction.
+
+**ENTRY CONFIDENCE:** High — stated consistently in File 2.
+**CONFLICTS ON ENTRY:** None documented. Distinct from Variant 32 (fade) by design.
+
+**STOP-LOSS (as stated):** Outside the opposite Value Area boundary, beyond the swing high/low, or trailed along low-volume valley edges.
+**POSITION SIZING (as stated):** 1%–2% per trade.
+**EXITS (as stated):** Next volume node or iceberg. If the POC shifts, update targets or close if price struggles to expand.
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Exit immediately if price breaks back inside the Value Area following the breakout entry.
+**GAPS (not stated in source):** Specific volume delta threshold to validate the breakout (File 2 flags as missing). Exact candle-close rules for confirming the retest holds outside.
+**STATUS:** Backtest-ready with the same confirmation gaps as Variant 32.
+
+---
+
+### VARIANT 34 — Trade Away From POC
+
+**Aliases:** Trade Away From POC, POC Expansion
+**Source:** File 2 §12
+**Instruments (as stated):** Universal — same list as Variants 32/33.
+**Timeframes (as stated):** Session Volume Profile intraday (15M, 5M, 1M); Fixed Range daily/weekly.
+**Sessions (as stated):** All trading sessions.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Consolidation:** Price consolidates around the POC, building volume.
+- **Step 2 — Breakout / structure shift:** Price **breaks out and structure shifts away from the POC**.
+- **Step 3 — Entry:** Execute in the **breakout direction**, accelerating through the low-volume "valleys."
+- **Direction:** Follow the expansion away from POC.
+
+**ENTRY CONFIDENCE:** Medium — stated in File 2 but with less elaboration than Variants 32/33.
+**CONFLICTS ON ENTRY:** None documented. Distinct from Variant 33 because the trigger here is the **structure shift away from POC** during consolidation, not the VAH/VAL break-retest.
+
+**STOP-LOSS (as stated):** Outside the opposite Value Area boundary, beyond the swing high/low, or trailed along low-volume valley edges (Volume Profile family standard).
+**POSITION SIZING (as stated):** 1%–2% per trade.
+**EXITS (as stated):** Next high-volume iceberg / volume node; valley targets.
+**RISK CAPS (as stated):** 1%–2% per trade.
+**KILL CRITERIA (as stated):** Invalidate if volume dries up inside a valley or if price hovers indecisively on the POC.
+**GAPS (not stated in source):** What defines "structure shift away from POC" (a candle close? a break of a prior swing? how many candles?); exact confirmation timeframe.
+**STATUS:** Backtest-ready but under-specified — the "structure shift" trigger needs definition from source video.
+
+---
+
+### VARIANT 35 — POC Rejection Entry (CVD Absorption)
+
+**Aliases:** POC Rejection, CVD Absorption Entry, Value Area Rejection with Delta
+**Source:** File 1 §2, §3 (used as a confirmation layer inside Setups 1, 5)
+**Instruments (as stated):** Implied across all File 1 setups that reference Volume Profile — NASDAQ, DAX, US30, Gold, SPY.
+**Timeframes (as stated):** Execution timeframes from the parent setup (1M/5M/15M); Volume Profile and CVD applied to the session.
+**Sessions (as stated):** Inherited from parent setup — London and NY opens primarily.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Level:** Price is at a Volume Profile level — POC, VAH, or VAL.
+- **Step 2 — CVD confirmation:** **Cumulative Volume Delta (CVD) shows absorption** — aggressive market orders driving price into the level have dried up or been absorbed by limit orders.
+- **Step 3 — Entry:** Enter on the **rejection candle close** at the level.
+- **Direction:** Fade the rejection — long at VAL/POC support, short at VAH/POC resistance.
+- **Source use:** In File 1, this is the CVD confirmation layer inside Setup 1 (ORB Reversal) and Setup 5 (Cracker). It is described as a component, not a standalone strategy.
+
+**ENTRY CONFIDENCE:** Medium — stated as a confirmation component in File 1, not as a standalone entry rule.
+**CONFLICTS ON ENTRY:** File 2 flags that the **specific mathematical delta or volume thresholds required to validate that an iceberg has absorbed price** are missing. "Absorption detected" is named but not quantified in either file.
+
+**STOP-LOSS (as stated):** Inherited from the parent setup (e.g., sweep wick extremum + buffer for Setup 1; 60 pips for Cracker).
+**POSITION SIZING (as stated):** Inherited from parent setup.
+**EXITS (as stated):** Inherited from parent setup — POC target, opposite Value Area extreme, etc.
+**RISK CAPS (as stated):** Inherited from parent setup.
+**KILL CRITERIA (as stated):** Inherited from parent setup.
+**GAPS (not stated in source):** The quantitative CVD/volume delta threshold for "absorption." Exact candle-close rules. Whether this can stand alone or only functions as a filter.
+**STATUS:** **Confirmation layer, not a standalone strategy.** Best treated as an add-on filter inside Variants 1, 5, 32, and 33. Do not backtest as a standalone unless the absorption threshold is defined.
+
+---
+
+### VARIANT 36 — ADR Pullback Scale-In (3 Positions)
+
+**Aliases:** Average Daily Range, ADR, ADR Strat, AVGLW Indicator, 75% ADR Model
+**Source:** File 2 §6
+**Instruments (as stated):** Gold (XAUUSD), US30, NASDAQ (NAS100).
+**Timeframes (as stated):** Daily for calculating 20-day ADR, average wicks, and daily flip; 1H, 15M, 5M for entry confluences and scaling.
+**Sessions (as stated):** Calculated daily from the daily open candle. No strict entry clock time mandated; trades typically initiated during London and New York sessions.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Bias:** Determine daily bias (bullish or bearish).
+- **Step 2 — Measure:** 20-day ADR and average wicks using the ADR indicator; mark daily flip, POC, and ADR boundaries.
+- **Step 3 — Directional pullback (bullish example):** Wait for price to **pull back from the open into the average bottom wick zone, point of control, or daily flip**.
+- **Step 4 — Scaling in (three positions, equal lot size):**
+  - **Position 1:** Enter near the point of control or average wick entry zone.
+  - **Position 2:** Enter if price pulls back further (e.g., in 50-point increments or at the next structural level).
+  - **Position 3:** Enter at the deepest projected wick level.
+  - All three positions use the **exact same lot size**. Effective entry price = average price of all filled entries.
+- **Direction:** Follow the daily bias, scaling into a pullback.
+
+**ENTRY CONFIDENCE:** High — 20+ sessions, formulas exceptionally consistent and fully detailed per File 2.
+**CONFLICTS ON ENTRY:** Stop multiplier conflict: one session cites Stop Loss = Average Bottom Wick × 1.5; 8 sessions establish Stop Loss = ADR × 1.25. Target sizing is discretionary from 1:2 R:R to full 100% ADR, though 75% ADR is primary.
+
+**STOP-LOSS (as stated):** **ADR × 1.25** (or Average Bottom Wick × 1.5 in the single-session alternate). Fixed, measured from the first entry, placed safely outside the full daily range. Quoted examples: 310, 393, 233 points on US30; 21.71 or 25 points on Gold.
+**POSITION SIZING (as stated):** Total risk across all scaled positions not to exceed 1%–2% of account equity (or max 5% daily drawdown). Formula: Total Dollar Risk ÷ Stop Loss in Points = Total Lots. Total Lots ÷ 3 = Lot Size per Position. Adjust for broker contract specifications (1:1, 1:10, 1:100 multipliers).
+**EXITS (as stated):** **Take Profit = 75% of ADR**. Extended trend-day target: if price holds the first ADR / first SD, target the **Second Standard Deviation (Double ADR)**. Structural targets: Daily R1/R2/S1/S2 or previous daily extremes. Move SL to BE on all positions once the average price moves into profit and reaches the daily flip or 80% to target. Partial profits at 75% ADR; trail remaining runners if SD extension expected.
+**RISK CAPS (as stated):** 1%–2% total across scaled positions; max 5% daily drawdown.
+**KILL CRITERIA (as stated):** Cancel if the daily candle closes against the established daily bias. Exit early if price breaches the opposite ADR boundary or if key structural levels (POC/daily flip) fail to hold.
+**GAPS (not stated in source):** Exact candle-close confirmation rule for executing each scaled entry. Precise standard deviation calculation formula (standard statistical dispersion vs. simple ADR multiples). Automated handling rules when only 1 of the 3 scaled orders is filled before price runs to target (File 2 flags all three).
+**STATUS:** Backtest-ready. The formulas (ADR × 1.25 stop, 75% ADR target, 3-position equal-lot scaling) are among the most complete in the corpus. The only operational gap is the partial-fill handling rule.
+
+---
+
+### VARIANT 37 — ADR Two-Standard-Deviation Extension
+
+**Aliases:** Two Standard Deviations Play, ADR Extension, Double ADR
+**Source:** File 2 §6
+**Instruments (as stated):** Gold, US30, NASDAQ (ADR family).
+**Timeframes (as stated):** Daily for SD bands; 1H/15M/5M for execution.
+**Sessions (as stated):** Same as ADR family.
+
+**ENTRY CONDITION (full):**
+- **Precondition:** Price has held the **first ADR / first standard deviation**.
+- **Step 1:** When price holds the first SD boundary, **enter or trail toward the Second Standard Deviation (Double ADR)**.
+- **Direction:** Follow the trend that held the first SD.
+- **Note:** File 2 presents this as an **extension entry / trailing entry**, not an initial entry. It layers on top of Variant 36 once the first target has been respected.
+
+**ENTRY CONFIDENCE:** Medium — stated in File 2 but with less elaboration than Variant 36.
+**CONFLICTS ON ENTRY:** None documented specific to this variant.
+
+**STOP-LOSS (as stated):** Inherited from Variant 36 (ADR × 1.25 or Average Bottom Wick × 1.5).
+**POSITION SIZING (as stated):** Inherited from Variant 36.
+**EXITS (as stated):** Second Standard Deviation (Double ADR) target. Discretionary targets extend up to full 100% ADR per File 2.
+**RISK CAPS (as stated):** Inherited from Variant 36.
+**KILL CRITERIA (as stated):** Inherited from Variant 36 — cancel if daily candle closes against bias; exit if opposite ADR boundary breached.
+**GAPS (not stated in source):** **Precise standard deviation calculation formula** (File 2 flags as missing). Exact confirmation that the first SD "held." Whether this is a separate entry or purely a trailing extension of Variant 36.
+**STATUS:** Backtest-ready as an extension layer on Variant 36. Not a standalone strategy.
+
+---
+
+### VARIANT 38 — Bonang CV-PRV Value-to-Value
+
+**Aliases:** Bonang's Mathematics, The Mathematics, The Maths, The Meds, MS, Mets, Hybrid Math Strategy, PRV-CV-TP, Value-to-Value, Bonang Financial Institute (BFI), Book of Experience, "1 + 1 = TP"
+**Source:** File 2 §4
+**Instruments (as stated):** US30, NASDAQ (NAS100), Gold (XAUUSD). US Dollar Index (USD/DXY) used for reference.
+**Timeframes (as stated):** H1 (1-hour) for structural calculations and projections. 15M, 5M, 1M for entry execution and scaling.
+**Sessions (as stated):** Calculations derived from New York session close at 11:00 p.m. SAST. Trading occurs across subsequent London and New York sessions. Mentors prefer trading the closed market data rather than volatile open data.
+
+**ENTRY CONDITION (full):**
+- **Step 1 — Calculate the day's mathematical parameters:** CV (Current Value), PRV (Previous Value / Previous Close), Key Zone, Trading Zone boundaries, TP (buy TP and sell TP), Projected/Overall Change.
+- **Step 2 — Establish directional bias** based on whether value was added or subtracted.
+- **Step 3 — Wait for price to reach the calculated area of interest:**
+  - **Longs:** Buy from the **Key Zone, support area, or PRV at a discount**. **Never buy from the highs.** Place buy limit orders or market execution upon entering the zone.
+  - **Shorts:** Sell from the **Key Zone, resistance area, or when CV aligns with resistance**. **Never sell from the lows.**
+- **Step 4 — Scale in:**
+  - Trade 1 at the initial boundary.
+  - Trade 2 if price draws down to the secondary zone.
+  - Trade 3 if it reaches the final Key Zone.
+- **Step 5 — Pending Orders:** Frequently place Sell Limits or Buy Limits at the opposite TP projection to catch mean reversion back to CV.
+- **Direction:** Buy at discount, sell at premium, targeting the calculated TP.
+
+**ENTRY CONFIDENCE:** **Not rateable — formula deliberately withheld.** File 2 explicitly states: "While the core philosophy (value-to-value, CV magnet, no stop loss, scaling) is repeated constantly, the underlying calculation formulas are deliberately withheld. Confidence level: Medium (high for concept, low for mechanical robot execution)."
+**CONFLICTS ON ENTRY:** Stop loss usage — Bonang repeatedly asserts "I don't use stop losses," while general prop-firm rules cited across the same reports mandate a hard stop loss. In 2 sessions Bonang provides specific stop-loss numbers to satisfy prop-firm platform requirements. Partials vs. full exit — mathematical rules mandate full exit at TP with no partials, whereas standard mentor rules across other strategies advocate moving to BE and taking partials.
+
+**STOP-LOSS (as stated):** "I don't use stop losses" — risk controlled through position sizing, account equity allocation, and mental exits ("I close when I see that I'm overwhelmed"). Prop-firm exception: wide structural stops outside the previous close, outside the Key Zone, or wide discretionary levels (e.g., 23482 or 46268).
+**POSITION SIZING (as stated):** The primary risk management tool. Lot sizes calculated small enough to survive deep adverse drawdown across multiple scaled entries. Daily loss caps: strict 4%–5% maximum daily loss on prop-firm accounts. Prop-firm rule: 2% max risk per instrument on funded live accounts.
+**EXITS (as stated):** Non-negotiable and strictly fixed to the mathematical calculation. TP 1 = CV or PRV. TP 2 = calculated daily expansion level (e.g., 24797.60 on NAS, 45270.47 on US30, 3599.21 on Gold). Once TP is reached, positions must be **closed fully — no partials**.
+**RISK CAPS (as stated):** 4%–5% maximum daily loss (prop-firm); 2% max per instrument.
+**KILL CRITERIA (as stated):** Exit immediately if the mathematical target is reached. Close manually if price breaches the Key Zone and initiates sustained "illegal moves" outside the trading range. Exit if the market transitions into new transactional data that invalidates the prior session's closed numbers.
+**GAPS (not stated in source):** **The mathematical formula used to calculate CV, PRV, and TP from market close data** (File 2 flags as missing). The precise definition and formula for "value added" and "value subtracted." Rules governing exact spacing and capital allocation for scaled-in entries (File 2 flags all three).
+**STATUS:** **Not mechanically backtestable.** The core formulas are withheld. Filed for completeness — do not include in the backtest batch unless the formulas are recovered from the source video or mentorship materials.
+
+---
+
+**End of Batch 4.**
+
+---
+
+## Consolidated status across all 38
+
+**Backtest-ready and distinct (build full templates / backtest these):**
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29 (as filter), 30, 32, 33, 34, 36, 37 (as extension)
+
+**Not separate strategies — do not double-count in the backtest budget:**
+12, 15, 21, 31
+
+**Confirmation layer, not standalone:**
+35
+
+**Not backtestable without source-video re-review:**
+11, 38
+
+**Count check:** 38 rows delivered. 29 backtest-ready/distinct, 4 aliases, 1 confirmation layer, 2 not backtestable, 2 duration/parameter variants of other strategies (16, 17 — these are backtest-ready but as parameters of Variants 13/14, not separate templates).
+
+---
+
+## What I did NOT do, per your instruction
+
+- **No defaults on confirmation timeframes.** Where the source doesn't state 1M/5M/15M, the template says "not stated in source" and the gap is flagged.
+- **No invented numeric values.** Where the source cites conflicting numbers (e.g., stop distances), both versions are listed with session counts.
+- **No filling of missing formulas.** Variants 11, 24 (partial), and 38 are flagged as not backtestable rather than guessed.
+- **No merging of variants that the source keeps separate.** Fade vs. continuation, 30/15/5-minute ORB, and Cracker A/B/C are kept as distinct rows even where it would be tidier to merge them.
+
+If you want, next I can produce a **single flat CSV-style table** of all 38 with columns: variant number, strategy name, instruments (as stated), timeframes (as stated), sessions (as stated), entry confidence, backtest status, and top gap — so you can paste it straight into a spreadsheet for your personal backtest scheduling. Or if you'd rather expand any specific variant (e.g., the five High-confidence ones) with the full source quotes per step, say which one.
