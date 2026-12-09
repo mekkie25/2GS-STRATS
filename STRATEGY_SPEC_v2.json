@@ -1,0 +1,604 @@
+{
+  "meta": {
+    "title": "2GS bot-ready strategy spec v2.0",
+    "generated": "2026-12-09",
+    "base": "MASTER STRATEGY 2.txt (v1.9) audited against the raw transcript (417 videos) and the Freebluff dossier PDF",
+    "corpus_facts": {
+      "videos": 417,
+      "text_is_duplicated_in_videos": 414,
+      "dated_titles_range": "2026-04-08 to 2026-09-16 (98 of 417 titles carry a date; 128 titles say 2026, 2 say 2025)",
+      "note": "Mention counts in v1.9 section 10 are 2x too high; video counts are right."
+    },
+    "status_legend": {
+      "CONFIRMED_AUDIT": "checked in the raw transcript during this audit; link given",
+      "CONFIRMED_V19": "checked against the transcript in v1.9's own search rounds; not re-checked here",
+      "VARIANT": "more than one value stated; test all as parameters",
+      "INFERRED": "a reasonable reading of the evidence; not stated as a rule",
+      "GAP": "not stated anywhere in the transcript; must be decided or tuned",
+      "UNSUPPORTED": "no support found in the transcript; do not build"
+    },
+    "build_tiers": {
+      "1": "The two strategies the mentors say they actually trade (liquidity model, open range). Build first.",
+      "2": "Real, well-covered, rules mostly known. Build as strategies or modules.",
+      "3": "Real but thin, optional, or inputs unavailable.",
+      "X": "Do not build (unsupported or undisclosed)."
+    }
+  },
+  "global": {
+    "sessions": {
+      "rule": "Anchor session times to exchange-local clocks with DST, not fixed SAST. The mentors quote SAST, and South Africa has no DST while the US and UK do.",
+      "new_york_cash_open": {
+        "anchor": "09:30 America/New_York",
+        "sast_during_us_dst": "15:30",
+        "sast_outside_us_dst": "16:30",
+        "status": "CONFIRMED_AUDIT",
+        "evidence": [
+          "https://youtu.be/H9cKCTubm_0?t=835"
+        ],
+        "note": "A mentor says the US daylight-saving change moved the NY session to 3:30 (SAST). All 'NY open 15:30' statements in the files were made between April and September 2026 (US DST). In December the NY open is 16:30 SAST."
+      },
+      "london_open": {
+        "anchor": "08:00 Europe/London",
+        "status": "INFERRED",
+        "note": "Files say 08:00-10:00 SAST. 08:00 London is 09:00 SAST in UK summer and 10:00 SAST in UK winter. Confirm the exact window with the mentors."
+      },
+      "asia_range": {
+        "default_window_sast": "01:00-06:00 (UTC+2)",
+        "status": "VARIANT",
+        "evidence": [
+          "https://youtu.be/k9ZKoYqSDDE?t=6405",
+          "https://youtu.be/EZ7g-5raVQk?t=2655",
+          "https://youtu.be/IrCyH6HZqWA?t=1611"
+        ],
+        "note": "Stated as 01:00-06:00 UTC+2 in several videos. One video has a viewer saying it becomes midnight after the clocks change, and the indicator was still set to 1-6; the mentor did not settle it. Expose the window as a parameter and test 01:00-06:00 and 00:00-05:00 SAST."
+      },
+      "no_trade_windows": "Mid-Asia; US indices in the London session (v1.9, SOLID); Gold in London is a no-go for one mentor (v1.9, ONE SOURCE)."
+    },
+    "risk": {
+      "default_risk_per_trade_pct": {
+        "value": 1.0,
+        "status": "CONFIRMED_AUDIT",
+        "evidence": [
+          "https://youtu.be/x_KGdDFsae8?t=2591"
+        ],
+        "note": "Mentor: if you decide to risk 1%, stick with it; maximum two trades per session. Other stated values: 0.5% (funded accounts, one mentor), 1-2% when up on the account."
+      },
+      "prop_contract_cap": {
+        "value": "2% per trade per instrument; can re-risk 2% after a loss",
+        "status": "CONFIRMED_AUDIT",
+        "evidence": [
+          "https://youtu.be/U_bPsqm1-2Q?t=2225",
+          "https://youtu.be/-yhHeTPjwco?t=1839"
+        ],
+        "note": "This is a prop contract rule, not mentor advice."
+      },
+      "prop_daily_drawdown": {
+        "value": "5% of start-of-day equity (Vault Fund example)",
+        "status": "CONFIRMED_AUDIT",
+        "evidence": [
+          "https://youtu.be/mpLP_GYlXDY?t=4411"
+        ],
+        "note": "Firm-specific. Check each firm's rules; one firm has a 10-minute minimum hold and a 6-minute news window (v1.9)."
+      },
+      "max_trades_per_day": {
+        "value": 2,
+        "status": "CONFIRMED_V19",
+        "note": "'Two bullets a session'. A second mentor says one trade only (VARIANT). ORB: second trade only on a break to the opposite side."
+      },
+      "one_instrument_one_strategy_one_session": "CONFIRMED_V19 (one mentor's rules)",
+      "stop_loss": "Always use one; never widen after entry (Freebluff, asked repeatedly on stream; not re-checked).",
+      "bonang_method": "Bonang sizes by daily limit with no stop loss (CV/PRV maths). No formulas in the transcript. Do not build."
+    },
+    "definitions": {
+      "close": {
+        "value": "candle BODY close; wicks may extend past",
+        "status": "CONFIRMED_V19"
+      },
+      "EQ": {
+        "value": "50% of the previous day's high-low range (session EQ optional)",
+        "status": "CONFIRMED_V19",
+        "open": "Grabber summaries use the Asia range midpoint. Test both as eq_reference."
+      },
+      "sweep": {
+        "value": "price trades beyond the level and a candle closes back inside; a wick alone does not count",
+        "status": "CONFIRMED_AUDIT",
+        "evidence": [
+          "https://youtu.be/e8JKxF2BjlQ?t=1484"
+        ],
+        "note": "Depth limits are a GAP; see v1.9 section 11.4 for tunable proposals."
+      },
+      "volume": {
+        "value": "judged by eye ('drive of volume'); no numeric threshold exists",
+        "status": "CONFIRMED_V19",
+        "implementation": "Use v1.9 section 11.2 (candle range vs average candle size) as a tunable proxy."
+      },
+      "hold_rejection_momentum": "No numbers in the transcript. Use v1.9 section 11 as proposals to tune."
+    },
+    "news": "Do not trade FOMC or NFP; no entries within about 3-5 minutes of a scheduled release (prop window 6 minutes). One mentor trades news for fun (VARIANT)."
+  },
+  "strategies": [
+    {
+      "id": "S01",
+      "name": "Grabber family (liquidity model)",
+      "tier": 1,
+      "buildable": true,
+      "aliases": [
+        "Grabber",
+        "A-Tier Grabber",
+        "Reverse Grabber / Grabber Kick",
+        "EQ Grabber",
+        "Grubber"
+      ],
+      "why_tier_1": "A mentor names 'KGO's liquidity model' and the open range as the two strategies they trade. That the liquidity model is the Grabber family is INFERRED from a worked example (sell, aim for Asia lows, 1:3).",
+      "evidence_core": [
+        "https://youtu.be/6Qxd6I8COnc?t=5703",
+        "https://youtu.be/W5Yt5o4byDA?t=2942"
+      ],
+      "instruments": [
+        "US30 (rules taught here)",
+        "NAS100",
+        "Gold",
+        "DAX",
+        "DXY"
+      ],
+      "timeframes": {
+        "structure": "4H/Daily/15M",
+        "entry": "5M",
+        "optional": "1M"
+      },
+      "session": "London open and New York open onward",
+      "setup": [
+        "Mark the Asia range and EQ",
+        "Price retests or sweeps one Asia extreme",
+        "A candle (5M) closes BACK INSIDE the range (body close); a wick that stays outside is not a sweep"
+      ],
+      "entry": {
+        "standard_long": "After an Asia-low sweep and close back inside, price rises to EQ; if EQ holds as support, buy. Mirror for shorts.",
+        "reverse_grabber_kick": "After the sweep and close back inside, price rallies toward EQ, rejects beneath it: sell at the rejection. Mirror for longs.",
+        "continuation_entry": "5M break and close through EQ in the trade direction is the entry ('a typical grabber kick, 30 pip stop').",
+        "status": "CONFIRMED_AUDIT",
+        "evidence": [
+          "https://youtu.be/kmA8faUG1Nw?t=542",
+          "https://youtu.be/e8JKxF2BjlQ?t=1484"
+        ]
+      },
+      "stop": {
+        "candidates": [
+          {
+            "value": "30 pips/points on indices",
+            "status": "CONFIRMED_AUDIT",
+            "evidence": [
+              "https://youtu.be/6sOFJbCaQJg?t=1183",
+              "https://youtu.be/kmA8faUG1Nw?t=542",
+              "https://youtu.be/i65fyX_y9yw?t=9968",
+              "https://youtu.be/HlImptdLsKE?t=1054"
+            ]
+          },
+          {
+            "value": "beyond the sweep swing extreme",
+            "status": "CONFIRMED_V19"
+          },
+          {
+            "value": "50-60 on Gold; wick + 5-10 pips",
+            "status": "VARIANT"
+          }
+        ],
+        "note": "Gold needs wider stops than indices."
+      },
+      "targets": {
+        "order": [
+          "Asia extreme (opposite side; a long Grabber targets Asia highs)",
+          "Daily pivot",
+          "EQ",
+          "Daily S1/R1 when the Asia extreme is not the natural magnet"
+        ],
+        "r_multiples": "1:1 first partial, 1:2 standard close-out, 1:3 for a full run",
+        "status": "CONFIRMED_AUDIT",
+        "evidence": [
+          "https://youtu.be/6sOFJbCaQJg?t=1183"
+        ]
+      },
+      "breakeven": {
+        "variants": [
+          "1:1",
+          "80% of the way to target",
+          "close beyond the daily pivot"
+        ],
+        "status": "VARIANT (all three stated by mentors; test each)"
+      },
+      "kill": [
+        "Price keeps closing outside the range after the sweep",
+        "Price trades through EQ with no rejection",
+        "No retest or no close back inside means no trade"
+      ],
+      "filters": [
+        "Counter-trend to the higher-timeframe bias means a smaller target (Asia highs) and not a runner (Freebluff, not re-checked)",
+        "Skip strong one-way trend days"
+      ],
+      "open_questions": [
+        "EQ reference range (previous day vs Asia range)",
+        "Minimum/maximum sweep depth",
+        "Confirmation timeframe if not 5M"
+      ]
+    },
+    {
+      "id": "S02a",
+      "name": "Power Ranger (15M opening range, 5M break and retest)",
+      "tier": 1,
+      "buildable": true,
+      "note": "A mentor calls the Power Ranger 'my version of the ORB'.",
+      "evidence_core": [
+        "https://youtu.be/EKmnr4tIj-c?t=2627",
+        "https://youtu.be/2Aat5Y4FFLQ?t=5782",
+        "https://youtu.be/iSQHoGUtiyo?t=3683"
+      ],
+      "instruments": [
+        "NAS100",
+        "US30",
+        "Gold (also run on the Asian open per v1.9)"
+      ],
+      "range": "High/low of the first 15 minutes after the open (NY cash open; v1.9 says also the Asian open)",
+      "entry": [
+        "5M candle closes outside the range",
+        "Next 5M candle retests the broken boundary and closes in the breakout direction",
+        "Enter with a stop order beyond the retest candle (v1.9) OR a limit order at the retest (seen in one live example)"
+      ],
+      "entry_order_type": {
+        "status": "VARIANT",
+        "evidence": [
+          "https://youtu.be/iSQHoGUtiyo?t=3683"
+        ]
+      },
+      "nas_confirmation": {
+        "rule": "For NAS require two candles: one gives direction, the second confirms. A single 1M candle can pretend to fake out and then continue.",
+        "status": "CONFIRMED_AUDIT",
+        "evidence": [
+          "https://youtu.be/QS670yNwWNs?t=3093"
+        ],
+        "note": "The same mentor says he has not yet worked out the exact rules for US30."
+      },
+      "stop": {
+        "candidates": [
+          {
+            "value": "40 pips (live NAS example)",
+            "evidence": [
+              "https://youtu.be/2Aat5Y4FFLQ?t=5782"
+            ]
+          },
+          {
+            "value": "50 pips (NAS example)",
+            "evidence": [
+              "https://youtu.be/iSQHoGUtiyo?t=3683"
+            ]
+          }
+        ],
+        "status": "VARIANT",
+        "note": "v1.9 marked 40/120 as RESOLVED. The transcript shows two different examples, so treat both as test values."
+      },
+      "targets": {
+        "candidates": [
+          "120 pips (3R on a 40 stop)",
+          "2.5R (on a 50 stop; to previous weekly high in that example)",
+          "1.5R (one day, discretionary)"
+        ],
+        "status": "VARIANT"
+      },
+      "breakeven": "About halfway to target in the 40/120 example (alarm set for it)",
+      "kill": [
+        "Closes back inside the range",
+        "Chop with no break",
+        "Price trapped inside the box"
+      ],
+      "range_size_switch": {
+        "rule": "Range >= 100 pips: trade the intra-range fade (S02c). Range < 100 pips: trade the breakout. Mentor skipped a 96-pip range for intra-range and looked for the Ranger instead.",
+        "status": "CONFIRMED_AUDIT",
+        "evidence": [
+          "https://youtu.be/TACSdQ_dukg?t=3501",
+          "https://youtu.be/iSQHoGUtiyo?t=3683"
+        ],
+        "note": "The 100 figure is arbitrary by the mentor's own admission."
+      },
+      "ranger_colours": {
+        "status": "GAP",
+        "note": "Four colours are named (green, red, black, white) but none is defined. Context hints only: 'green ranger activated on NAS... rules are rules' (mechanical entry, INFERRED to be the standard breakout-retest); 'a young black ranger would have worked if the range was a bit bigger' said just before the intra-range remark (INFERRED: black may be the range-fade variant).",
+        "evidence": [
+          "https://youtu.be/EKmnr4tIj-c?t=2393",
+          "https://youtu.be/TACSdQ_dukg?t=3655"
+        ]
+      },
+      "performance_claims": "'9R up for August'; can lose about 70% of trades and stay profitable (self-reported, unverified)."
+    },
+    {
+      "id": "S02b",
+      "name": "Pre-market ORB with SuperTrend (30-minute box)",
+      "tier": 1,
+      "buildable": true,
+      "evidence_core": [
+        "https://youtu.be/VQu6vbQ_c7I?t=3406",
+        "https://youtu.be/-nE6jJV5N4s?t=10063"
+      ],
+      "instruments": [
+        "Gold",
+        "indices (mentor's trade)"
+      ],
+      "box": {
+        "default": "The 30 minutes before the open",
+        "variants": "15 and 5 minutes also used (v1.9)"
+      },
+      "entry": "A candle closes outside the box: above = buy, below = sell. No retest. No 200 EMA filter.",
+      "stop": "On the SuperTrend line, factor 1.6.",
+      "supertrend": {
+        "factor": {
+          "value": 1.6,
+          "status": "CONFIRMED_AUDIT",
+          "evidence": [
+            "https://youtu.be/VQu6vbQ_c7I?t=3406",
+            "https://youtu.be/351_u2AbtS4?t=1794"
+          ]
+        },
+        "atr_length": {
+          "value": 10,
+          "status": "CONFIRMED_AUDIT for one mentor (factor 1.25, ATR length 10); INFERRED as the default for the ORB, where only the factor is stated",
+          "evidence": [
+            "https://youtu.be/-nE6jJV5N4s?t=10063"
+          ]
+        },
+        "note": "v1.9 listed the ATR period as a gap. 10 is the common TradingView default."
+      },
+      "target": "Open. Trail the stop behind the SuperTrend each candle close. Winners ran 7-9R.",
+      "kill": [
+        "A candle closing back inside the box kills the trade",
+        "No volume after the break: kill quickly",
+        "Flat SuperTrend = low probability, skip"
+      ],
+      "limits": "One bullet if you win, two if the first fails (second only on a break to the other side).",
+      "stats": "Win rate about 48%, winners 7-9R, losers cut short (self-reported).",
+      "open_questions": [
+        "Box from wicks or bodies",
+        "Exact definition of 'volume' after the break"
+      ]
+    },
+    {
+      "id": "S02c",
+      "name": "Intra-range fade",
+      "tier": 2,
+      "buildable": true,
+      "evidence_core": [
+        "https://youtu.be/TACSdQ_dukg?t=3501"
+      ],
+      "precondition": "Opening range >= 100 pips",
+      "entry": "A candle breaks out and closes back inside the range; the next candle tests and rejects the extreme; enter on the rejection.",
+      "target": "The opposite end of the range.",
+      "stop": {
+        "status": "GAP",
+        "note": "Not found in the transcript. Freebluff suggests about 30 pips; I could not find that statement."
+      },
+      "frequency": "Rare: 5 mentions in 4 videos. The 95% hit-rate claim is an aside and unverified."
+    },
+    {
+      "id": "S03",
+      "name": "Asia plays: first-break direction and fake-out fade",
+      "tier": 2,
+      "buildable": true,
+      "evidence_core": "v1.9 sections 3.2, 3.3 and 9c item 1 (CONFIRMED_V19)",
+      "rule_of_the_day": "Whichever Asia extreme price breaks first after the Asia session, price tends to trade in that direction for the day. A fake-out (break that is reclaimed) is the exception and gets the fade.",
+      "continuation": "Body close outside the range with volume; enter or wait for a retest that holds. Close back inside = exit at once.",
+      "fade": "Sweep then close back inside; target EQ then the opposite extreme; a normal 25-30 pip trade, safer entry waits for a second candle.",
+      "stops": {
+        "values": "30 (index scalps) / 50 / 100 (Gold)",
+        "status": "VARIANT"
+      },
+      "open_questions": [
+        "Sweep depth limits",
+        "Volume definition"
+      ]
+    },
+    {
+      "id": "S04",
+      "name": "Pivot break-and-retest (S1->S2, R1->R2)",
+      "tier": 2,
+      "buildable": true,
+      "conditional": "Needs at least one other confluence (your ruling in v1.9).",
+      "rule": "Break below Daily S1, retest from below, S1 holds as resistance: short to S2. Mirror for R1.",
+      "evidence": "v1.9 section 3.12 (CONFIRMED_V19)",
+      "pivot_type": "Standard daily/weekly/monthly/yearly (no Fibonacci or Camarilla found)"
+    },
+    {
+      "id": "S05",
+      "name": "513 (ADR three-position scale-in)",
+      "tier": 2,
+      "buildable": true,
+      "what_it_is": "Bias from the daily candle; five lines (Daily Flip, POC, Asia high, Asia low, ADR boundaries); up to three equal-size positions; ADR-based stop and 75% ADR target.",
+      "evidence": [
+        "https://youtu.be/i65fyX_y9yw?t=31337",
+        "https://youtu.be/1WHHS1WAkpI?t=2057",
+        "https://youtu.be/wj5NlP_vYnI?t=3491"
+      ],
+      "note": "The ADR acts like a pivot level; a 'calculator' is used for position sizing across the scale-in.",
+      "REMOVE": "v1.9 'Version 2: 5/13 EMA cross'. The transcript has no mention of a 5 EMA or 13 EMA (0 hits)."
+    },
+    {
+      "id": "M1",
+      "name": "Module: ADR (stops, targets, do-not-enter filter)",
+      "tier": 2,
+      "module": true,
+      "rules": [
+        "Stop = ADR x 1.25 (8 sessions)",
+        "Target = 75% of ADR; 2 standard deviations on trend days",
+        "Do not enter when price is already at or beyond full ADR",
+        "ADR levels act like pivots (holding the first ADR points toward 2 SD)"
+      ],
+      "evidence": "v1.9 sections 2.3 and 9c (CONFIRMED_V19)"
+    },
+    {
+      "id": "M2",
+      "name": "Module: Daily Flip (daily open) and bias",
+      "tier": 2,
+      "module": true,
+      "rules": [
+        "Flip = the daily open",
+        "Hold above = bullish bias, below = bearish",
+        "Chop across the open with no volume = skip"
+      ],
+      "evidence": "v1.9 section 2.1 (CONFIRMED_V19)"
+    },
+    {
+      "id": "M3",
+      "name": "Module: POC / value area / VWAP (confluence only)",
+      "tier": 2,
+      "module": true,
+      "rules": [
+        "Never start a new entry while price sits on the POC",
+        "VAH/VAL rejection that closes back inside: fade to POC",
+        "VWAP is a break level and first target; no standalone rules exist"
+      ],
+      "evidence": "v1.9 sections 2.3, 3.13, 3.14 (CONFIRMED_V19)"
+    },
+    {
+      "id": "M4",
+      "name": "Module: 200 EMA (direction filter)",
+      "tier": 2,
+      "module": true,
+      "rules": [
+        "Above = longs, below = shorts",
+        "NOT used on the pre-market ORB",
+        "Source OHLC4 vs close is a VARIANT"
+      ],
+      "evidence": "v1.9 section 2.1"
+    },
+    {
+      "id": "S06",
+      "name": "Cracker (legacy)",
+      "tier": 3,
+      "buildable": false,
+      "status": "Superseded by the mentor who built it. 'It still works... but what we've been using now moving forward is a higher win rate.' The daily call and two price levels come from a proprietary indicator (five-plus versions) that was never released.",
+      "evidence": [
+        "https://youtu.be/Rn5j-kPGM28?t=2989",
+        "https://youtu.be/hbWENXlT4LM?t=2170"
+      ],
+      "what_is_known": "Fixed 60 stop, 90-second rule, 1M/5M close through the day's level, call set before the open.",
+      "blocker": "The two daily levels cannot be reproduced. Build only if you can obtain them as inputs."
+    },
+    {
+      "id": "S07",
+      "name": "OES / OBS / 4-hour play",
+      "tier": 3,
+      "buildable": false,
+      "status": "Members-only. 'You'll learn what OBS stands for' in the paid group. Entry criteria never stated.",
+      "evidence": [
+        "https://youtu.be/Emdt8NMD8Dk?t=4951",
+        "https://youtu.be/6z0sZmnuRQo?t=1448",
+        "https://youtu.be/bsywKNPE_ks?t=4053"
+      ],
+      "partial_hints": [
+        "4H play validity is judged on candle BODIES re-entering the range",
+        "The fake-out is described as 'technically the entry' for the 4H play",
+        "Zones are pre-marked, alerts set, and some days have none"
+      ],
+      "frequency": "171 mentions in 70 videos, so it is important to them. Worth getting the rules from the mentors."
+    },
+    {
+      "id": "S08",
+      "name": "Three-box mechanical strategy",
+      "tier": "X",
+      "buildable": false,
+      "status": "Never enumerated. Described as: if the three boxes tick, enter, stop is this side, TP is this size. Treated as a different strategy from the Power Ranger (Freebluff conflates them; INFERRED only).",
+      "evidence": [
+        "https://youtu.be/Rn5j-kPGM28?t=2989"
+      ]
+    },
+    {
+      "id": "S09",
+      "name": "$5 Grids (Gold)",
+      "tier": 3,
+      "buildable": true,
+      "rule": "Round $5 levels; rejection and hold = trade; stop up to $2.50 (about 25-35 pips); target the next $5 line. 'Rejection and hold' needs a definition.",
+      "evidence": [
+        "https://youtu.be/irwpiARue4E?t=2967"
+      ],
+      "frequency": "31 mentions in 18 videos"
+    },
+    {
+      "id": "S10",
+      "name": "All-time-high breakout/hold",
+      "tier": 3,
+      "buildable": true,
+      "rule": "Never short an ATH; hold above previous daily high is bullish; wait for a hold at new highs.",
+      "evidence": "v1.9 sections 3.9, 9d"
+    },
+    {
+      "id": "S11",
+      "name": "IFVG (inverse fair value gap)",
+      "tier": 3,
+      "buildable": false,
+      "status": "Appears mostly as an 'ICT trader' style the mentors compare against their own, not a core strategy.",
+      "evidence": [
+        "https://youtu.be/QS670yNwWNs?t=4484"
+      ]
+    },
+    {
+      "id": "S12",
+      "name": "Candlestick types 3 and 5 (Miles's method)",
+      "tier": 3,
+      "buildable": false,
+      "status": "Real but thin (5 videos). Needs definitions of 'pause candle' and 'wick fill'.",
+      "evidence": [
+        "https://youtu.be/JGk-aS1i5WA?t=2166"
+      ]
+    },
+    {
+      "id": "S13",
+      "name": "OI-OI (outside-inside-outside)",
+      "tier": 3,
+      "buildable": true,
+      "rule": "Close outside the Asia range, back inside, then outside again; enter in the direction of the third close.",
+      "evidence": [
+        "https://youtu.be/-yhHeTPjwco?t=5082"
+      ],
+      "frequency": "One video, one mention. Low priority."
+    }
+  ],
+  "do_not_build": [
+    {
+      "item": "9/25 EMA crossover with 200 EMA filter",
+      "reason": "No support in the transcript (0 hits for '25 EMA')."
+    },
+    {
+      "item": "513 'Version 2' (5/13 EMA cross)",
+      "reason": "No support (0 hits for '5 EMA' or '13 EMA')."
+    },
+    {
+      "item": "Genesis Wave / strict moving averages",
+      "reason": "11 mentions in 5 videos; no rules stated beyond the name."
+    },
+    {
+      "item": "'10 is 10' fixed 10-pip TP1",
+      "reason": "Mostly banter or speech noise ('ten is ten'); the real rule is '50 is 50' / '100 is 100'."
+    },
+    {
+      "item": "VWAP as a standalone strategy",
+      "reason": "Mentors use VWAP as a level and target only."
+    },
+    {
+      "item": "Bonang CV/PRV value-to-value",
+      "reason": "No formulas given."
+    },
+    {
+      "item": "Iron 2000, Gold Sentinel",
+      "reason": "Proprietary indicator / EA with no disclosed rules."
+    },
+    {
+      "item": "1ST 2GS STRATEGY LIST 'non-negotiables' (CVD absorption, Thursday 80% / Monday 40% edge, London Fix window)",
+      "reason": "Generic or one-mentor observations presented as rules. CVD/delta appears in only 8 videos; Mon/Thu is one mentor's personal journal."
+    }
+  ],
+  "still_unrecoverable_from_transcripts": [
+    "Three-box checklist and Ranger colour criteria",
+    "OES/OBS entry criteria",
+    "Cracker daily levels",
+    "Numeric daily loss limit for the mentors' own trading (only prop limits exist)",
+    "Intra-range stop",
+    "Sweep depth limits",
+    "Exact London session window and the Asia window under DST"
+  ]
+}
